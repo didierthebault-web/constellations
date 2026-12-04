@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:54340/constellations/",
+  "passed": true,
+  "separateImageRequestsBlocked": true,
+  "coverViews": [
+    "introduction",
+    "panneau exploration",
+    "notice",
+    "collection"
+  ],
+  "animationCompleted": true,
+  "errors": []
+}
