@@ -1,0 +1,27 @@
+{
+  "baseURL": "http://127.0.0.1:5199/constellations/",
+  "date": "2026-12-04T11:05:30.670Z",
+  "passed": 19,
+  "tests": [
+    "Couverture originale chargée",
+    "Particle Burst complet et 36 contributions / 4 parties / numéro",
+    "Sélection clavier des 36 notices et liens PDF exacts",
+    "Déploiement local des relations",
+    "Parcours concept vers contributions associées",
+    "Recherche multichamp, accents et combinaison de termes",
+    "Filtre des parties",
+    "Filtres de types, statut et densité",
+    "Réseau des acteurs",
+    "Zoom, ajustement et libellés",
+    "Catalogue textuel exhaustif",
+    "10 exports téléchargés",
+    "GraphML XML valide",
+    "Correction locale persistante après rechargement",
+    "Import JSON du corpus et restauration",
+    "Import invalide rejeté",
+    "Préférence de réduction des animations",
+    "Mobile 390 × 844 et catalogue utilisable",
+    "Absence d’erreur JavaScript"
+  ],
+  "errors": []
+}

@@ -1,0 +1,2 @@
+import fs from'node:fs/promises';import path from'node:path';
+const root=path.resolve(import.meta.dirname,'..');const dist=path.join(root,'dist');await fs.mkdir(dist,{recursive:true});for(const [src,dest]of[['index.html','index.html'],['src','src'],['public/data','data'],['public/assets','assets']])await fs.cp(path.join(root,src),path.join(dist,dest),{recursive:true});await fs.writeFile(path.join(dist,'.nojekyll'),'');console.log('Application statique construite dans '+dist);

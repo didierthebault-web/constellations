@@ -1,0 +1,19 @@
+import{stats}from'./model.js';
+export function download(name,content,type='application/json'){const url=URL.createObjectURL(content instanceof Blob?content:new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+export function csv(rows){if(!rows.length)return'\ufeff';const keys=[...new Set(rows.flatMap(r=>Object.keys(r)))];const cell=v=>'"'+String(typeof v==='object'?JSON.stringify(v):v??'').replace(/"/g,'""')+'"';return'\ufeff'+[keys.map(cell).join(';'),...rows.map(r=>keys.map(k=>cell(r[k])).join(';'))].join('\r\n')}
+const xml=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+export function graphml(c){const nodes=c.graph.nodes.filter(n=>n.status!=='rejected');const ids=new Set(nodes.map(n=>n.id));return'<?xml version="1.0" encoding="UTF-8"?>\n<graphml xmlns="http://graphml.graphdrawing.org/xmlns">'+[['label','node'],['type','all'],['status','all'],['justification','edge'],['source_url','edge'],['pdf_page','edge']].map(([k,f])=>`<key id="${k}" for="${f}" attr.name="${k}" attr.type="string"/>`).join('')+'<graph id="CR149" edgedefault="directed">'+nodes.map(n=>`<node id="${xml(n.id)}"><data key="label">${xml(n.label)}</data><data key="type">${xml(n.type)}</data><data key="status">${xml(n.status)}</data></node>`).join('')+c.graph.edges.filter(e=>e.status!=='rejected'&&ids.has(e.source)&&ids.has(e.target)).map(e=>`<edge id="${xml(e.id)}" source="${xml(e.source)}" target="${xml(e.target)}"><data key="type">${xml(e.type)}</data><data key="status">${xml(e.status)}</data><data key="justification">${xml(e.justification)}</data><data key="source_url">${xml(e.documentSource.url)}</data><data key="pdf_page">${xml(e.documentSource.pdfStart)}</data></edge>`).join('')+'</graph></graphml>'}
+export function exportData(kind,c,svg){
+ if(kind==='json')download('constellations-CR149.json',JSON.stringify(c,null,2));
+ if(kind==='articles')download('CR149-notices.csv',csv(c.articles),'text/csv;charset=utf-8');
+ if(kind==='authors')download('CR149-auteurs.csv',csv(c.authors),'text/csv;charset=utf-8');
+ if(kind==='concepts')download('CR149-concepts.csv',csv(c.entities.concept),'text/csv;charset=utf-8');
+ if(kind==='nodes')download('CR149-noeuds.csv',csv(c.graph.nodes),'text/csv;charset=utf-8');
+ if(kind==='edges')download('CR149-relations.csv',csv(c.graph.edges),'text/csv;charset=utf-8');
+ if(kind==='graphml')download('CR149.graphml',graphml(c),'application/graphml+xml');
+ if(kind==='audit')download('CR149-audit.json',JSON.stringify({...c.audit,currentStats:stats(c),validationLog:c.validationLog},null,2));
+ if(kind==='svg'||kind==='png'){
+  const copy=svg.cloneNode(true);copy.setAttribute('xmlns','http://www.w3.org/2000/svg');copy.setAttribute('width','1600');copy.setAttribute('height','1360');const style=document.createElementNS('http://www.w3.org/2000/svg','style');style.textContent='text{font-family:Arial,sans-serif}.edge{fill:none;stroke-opacity:.35}.node-label{font-size:14px;paint-order:stroke;stroke:#fff;stroke-width:5px}.part-label{font-size:20px;font-weight:bold}.liminary{font-size:13px}.dim{opacity:.15}';copy.prepend(style);const bg=document.createElementNS('http://www.w3.org/2000/svg','rect');bg.setAttribute('width','100%');bg.setAttribute('height','100%');bg.setAttribute('fill','white');copy.insertBefore(bg,copy.children[1]);const text=new XMLSerializer().serializeToString(copy);
+  if(kind==='svg')download('CR149-vue.svg',text,'image/svg+xml');else{const img=new Image(),url=URL.createObjectURL(new Blob([text],{type:'image/svg+xml'}));img.onload=()=>{const canvas=document.createElement('canvas');canvas.width=1600;canvas.height=1360;canvas.getContext('2d').drawImage(img,0,0);canvas.toBlob(blob=>download('CR149-vue.png',blob,'image/png'));URL.revokeObjectURL(url)};img.src=url}
+ }
+}

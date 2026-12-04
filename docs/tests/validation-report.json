@@ -1,0 +1,12 @@
+{
+  "baseURL": "http://127.0.0.1:5199/constellations/",
+  "date": "2026-12-04T11:05:09.310Z",
+  "tests": [
+    "Rejet d’une relation et exclusion effective du graphe",
+    "Fusion contrôlée, redirection et dédoublonnage des relations",
+    "Repositionnement au clavier",
+    "Déplacement du graphe à la souris"
+  ],
+  "passed": 4,
+  "errors": []
+}

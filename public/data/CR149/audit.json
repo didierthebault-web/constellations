@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-04",
+  "stats": {
+    "contributions": 34,
+    "editorialUnits": 36,
+    "authors": 74,
+    "institutions": 103,
+    "concepts": 46,
+    "disciplines": 29,
+    "projects": 53,
+    "methods": 24,
+    "nodes": 370,
+    "edges": 1078,
+    "attestedNodes": 271,
+    "attestedRelations": 475,
+    "proposedNodes": 99,
+    "proposedRelations": 603,
+    "humanValidated": 0,
+    "technicalErrors": 0,
+    "anomalies": 0
+  },
+  "checks": [
+    {
+      "name": "Identifiants de nœuds uniques",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Identifiants de relations uniques",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Intégrité référentielle",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Sources et justifications des relations",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Absence de nœuds orphelins",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Sommaire complet",
+      "passed": true,
+      "details": "[8, 8, 9, 9] ; éditorial et préface inclus séparément"
+    },
+    {
+      "name": "Conformité de la transcription éditoriale",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Résumés de 80 à 150 mots",
+      "passed": true,
+      "details": "[]"
+    },
+    {
+      "name": "Pagination valide",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Ancres PDF exactes",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Inventaire des 156 pages",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Absence de page sans classification",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Aucun identifiant externe inventé",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Aucune proposition validée automatiquement",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Tous les auteurs présents dans les pages signées",
+      "passed": true,
+      "details": "[]"
+    },
+    {
+      "name": "Correspondance de chaque folio imprimé 1–152",
+      "passed": true,
+      "details": "Folios contrôlés ; huit pages d’ouverture sans chiffre imprimé, pagination déduite des folios adjacents : [8, 9, 40, 41, 70, 71, 110, 111]. Écarts inexpliqués : []"
+    }
+  ],
+  "anomalies": [],
+  "partCounts": [
+    8,
+    8,
+    9,
+    9
+  ],
+  "limits": [
+    "Les contrôles automatiques vérifient la structure, les signatures et les folios ; ils ne constituent pas une validation intellectuelle humaine.",
+    "Les résumés sont produits par IA et doivent être relus.",
+    "Concepts, disciplines, méthodes et liens de projets sont proposés par repérage lexical. Les occurrences dans les notes et bibliographies peuvent produire des rapprochements à rejeter.",
+    "Les référentiels sont une première extraction : les variantes institutionnelles et les entités absentes du vocabulaire local doivent être revues.",
+    "Les bibliographies, notes et légendes sont extraites avec coordonnées dans le dossier privé. Les notices publiques en donnent les localisateurs, sans transcription intégrale.",
+    "Aucun alignement RAMEAU, BnF, VIAF ou ISNI n’est revendiqué.",
+    "La conformité RGAA exige un audit indépendant.",
+    "Les corrections sont locales à ce navigateur ; elles ne sont pas synchronisées."
+  ],
+  "coverage": {
+    "extractedPdfPages": 156,
+    "editorialUnits": 36,
+    "humanReviewed": 0,
+    "fullTextPublic": false
+  },
+  "topConcepts": [
+    {
+      "label": "Indisciplinarité",
+      "count": 36
+    },
+    {
+      "label": "Corps et mouvement",
+      "count": 22
+    },
+    {
+      "label": "Interdisciplinarité",
+      "count": 20
+    },
+    {
+      "label": "Expérience sensible",
+      "count": 19
+    },
+    {
+      "label": "Apprentissage expérientiel",
+      "count": 13
+    },
+    {
+      "label": "Patrimoine",
+      "count": 12
+    },
+    {
+      "label": "Transdisciplinarité",
+      "count": 11
+    },
+    {
+      "label": "Paysage",
+      "count": 11
+    },
+    {
+      "label": "Émotions",
+      "count": 9
+    },
+    {
+      "label": "Genre",
+      "count": 8
+    },
+    {
+      "label": "Coopération",
+      "count": 8
+    },
+    {
+      "label": "Frontières disciplinaires",
+      "count": 7
+    },
+    {
+      "label": "Réflexivité",
+      "count": 7
+    },
+    {
+      "label": "Santé",
+      "count": 6
+    },
+    {
+      "label": "Recherche-création",
+      "count": 6
+    },
+    {
+      "label": "Intelligence artificielle",
+      "count": 6
+    },
+    {
+      "label": "Matérialité",
+      "count": 5
+    },
+    {
+      "label": "Voix",
+      "count": 5
+    },
+    {
+      "label": "Médiation scientifique",
+      "count": 4
+    },
+    {
+      "label": "Résilience",
+      "count": 4
+    },
+    {
+      "label": "Vulnérabilités",
+      "count": 4
+    },
+    {
+      "label": "Performance",
+      "count": 4
+    },
+    {
+      "label": "Sérendipité",
+      "count": 4
+    },
+    {
+      "label": "Science ouverte",
+      "count": 4
+    },
+    {
+      "label": "Changement climatique",
+      "count": 3
+    },
+    {
+      "label": "Soin",
+      "count": 3
+    },
+    {
+      "label": "Ruralités",
+      "count": 3
+    },
+    {
+      "label": "Savoirs situés",
+      "count": 3
+    },
+    {
+      "label": "Écritures alternatives",
+      "count": 3
+    },
+    {
+      "label": "Neuroplasticité",
+      "count": 2
+    },
+    {
+      "label": "Zoosémiotique",
+      "count": 2
+    },
+    {
+      "label": "Patrimoine culturel immatériel",
+      "count": 2
+    },
+    {
+      "label": "Conservation-restauration",
+      "count": 2
+    },
+    {
+      "label": "Métadonnées",
+      "count": 2
+    },
+    {
+      "label": "Éducation artistique et culturelle",
+      "count": 2
+    },
+    {
+      "label": "Design textile",
+      "count": 1
+    },
+    {
+      "label": "Droit d’auteur",
+      "count": 1
+    },
+    {
+      "label": "Authenticité",
+      "count": 1
+    },
+    {
+      "label": "Données liées",
+      "count": 1
+    },
+    {
+      "label": "Muséobanque",
+      "count": 1
+    },
+    {
+      "label": "Archives participatives",
+      "count": 1
+    },
+    {
+      "label": "Sentience",
+      "count": 1
+    },
+    {
+      "label": "Habitabilité",
+      "count": 1
+    },
+    {
+      "label": "Capabilités",
+      "count": 1
+    },
+    {
+      "label": "Combustion",
+      "count": 1
+    },
+    {
+      "label": "Cabaret",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "constellations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"node scripts/serve.cjs", "build":"node scripts/build.mjs", "test":"node tests/data.test.mjs", "test:browser":"node tests/browser.cjs"},
+  "description":"L’atlas des savoirs de Culture et Recherche — corpus pilote n°149"
+}

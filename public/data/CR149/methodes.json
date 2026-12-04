@@ -1,0 +1,1657 @@
+[
+  {
+    "id": "method-772c6953848b",
+    "type": "method",
+    "label": "Observation",
+    "variants": [
+      "observation"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p004",
+      "CR149-p040",
+      "CR149-p045",
+      "CR149-p048",
+      "CR149-p070",
+      "CR149-p074",
+      "CR149-p085",
+      "CR149-p089",
+      "CR149-p104",
+      "CR149-p113",
+      "CR149-p128",
+      "CR149-p143"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 7,
+        "pdfEnd": 7,
+        "printedStart": 5,
+        "printedEnd": 5,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=7",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 43,
+        "pdfEnd": 43,
+        "printedStart": 41,
+        "printedEnd": 41,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=43",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 48,
+        "pdfEnd": 48,
+        "printedStart": 46,
+        "printedEnd": 46,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=48",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 50,
+        "pdfEnd": 50,
+        "printedStart": 48,
+        "printedEnd": 48,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 51,
+        "pdfEnd": 51,
+        "printedStart": 49,
+        "printedEnd": 49,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=51",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 72,
+        "pdfEnd": 72,
+        "printedStart": 70,
+        "printedEnd": 70,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=72",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 77,
+        "pdfEnd": 77,
+        "printedStart": 75,
+        "printedEnd": 75,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=77",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 90,
+        "pdfEnd": 90,
+        "printedStart": 88,
+        "printedEnd": 88,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=90",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 94,
+        "pdfEnd": 94,
+        "printedStart": 92,
+        "printedEnd": 92,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=94",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 108,
+        "pdfEnd": 108,
+        "printedStart": 106,
+        "printedEnd": 106,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=108",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 118,
+        "pdfEnd": 118,
+        "printedStart": 116,
+        "printedEnd": 116,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=118",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 132,
+        "pdfEnd": 132,
+        "printedStart": 130,
+        "printedEnd": 130,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=132",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 146,
+        "pdfEnd": 146,
+        "printedStart": 144,
+        "printedEnd": 144,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=146",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-ce95d05b5bc3",
+    "type": "method",
+    "label": "Coconstruction",
+    "variants": [
+      "coconstruction",
+      "coconstruire"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p004",
+      "CR149-p021",
+      "CR149-p045",
+      "CR149-p064",
+      "CR149-p123",
+      "CR149-p136",
+      "CR149-p143"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 7,
+        "pdfEnd": 7,
+        "printedStart": 5,
+        "printedEnd": 5,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=7",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 29,
+        "pdfEnd": 29,
+        "printedStart": 27,
+        "printedEnd": 27,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=29",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 48,
+        "pdfEnd": 48,
+        "printedStart": 46,
+        "printedEnd": 46,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=48",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 66,
+        "pdfEnd": 66,
+        "printedStart": 64,
+        "printedEnd": 64,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 125,
+        "pdfEnd": 125,
+        "printedStart": 123,
+        "printedEnd": 123,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 143,
+        "pdfEnd": 143,
+        "printedStart": 141,
+        "printedEnd": 141,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=143",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 146,
+        "pdfEnd": 146,
+        "printedStart": 144,
+        "printedEnd": 144,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=146",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-1b4565a6c29a",
+    "type": "method",
+    "label": "Designbuild",
+    "variants": [
+      "designbuild"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p004",
+      "CR149-p094"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 7,
+        "pdfEnd": 7,
+        "printedStart": 5,
+        "printedEnd": 5,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=7",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 96,
+        "pdfEnd": 96,
+        "printedStart": 94,
+        "printedEnd": 94,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 97,
+        "pdfEnd": 97,
+        "printedStart": 95,
+        "printedEnd": 95,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=97",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 98,
+        "pdfEnd": 98,
+        "printedStart": 96,
+        "printedEnd": 96,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=98",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 99,
+        "pdfEnd": 99,
+        "printedStart": 97,
+        "printedEnd": 97,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=99",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-cfd9cee7da5b",
+    "type": "method",
+    "label": "Expérimentation matérielle",
+    "variants": [
+      "expérimentation",
+      "expérimentations"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p004",
+      "CR149-p008",
+      "CR149-p015",
+      "CR149-p018",
+      "CR149-p032",
+      "CR149-p040",
+      "CR149-p045",
+      "CR149-p048",
+      "CR149-p052",
+      "CR149-p061",
+      "CR149-p070",
+      "CR149-p085",
+      "CR149-p089",
+      "CR149-p094",
+      "CR149-p098",
+      "CR149-p123",
+      "CR149-p132",
+      "CR149-p136",
+      "CR149-p143",
+      "CR149-p147"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 7,
+        "pdfEnd": 7,
+        "printedStart": 5,
+        "printedEnd": 5,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=7",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 10,
+        "pdfEnd": 10,
+        "printedStart": 8,
+        "printedEnd": 8,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 17,
+        "pdfEnd": 17,
+        "printedStart": 15,
+        "printedEnd": 15,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 21,
+        "pdfEnd": 21,
+        "printedStart": 19,
+        "printedEnd": 19,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=21",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 34,
+        "pdfEnd": 34,
+        "printedStart": 32,
+        "printedEnd": 32,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 44,
+        "pdfEnd": 44,
+        "printedStart": 42,
+        "printedEnd": 42,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=44",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 45,
+        "pdfEnd": 45,
+        "printedStart": 43,
+        "printedEnd": 43,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=45",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 50,
+        "pdfEnd": 50,
+        "printedStart": 48,
+        "printedEnd": 48,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 52,
+        "pdfEnd": 52,
+        "printedStart": 50,
+        "printedEnd": 50,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=52",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 53,
+        "pdfEnd": 53,
+        "printedStart": 51,
+        "printedEnd": 51,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=53",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 54,
+        "pdfEnd": 54,
+        "printedStart": 52,
+        "printedEnd": 52,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 56,
+        "pdfEnd": 56,
+        "printedStart": 54,
+        "printedEnd": 54,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=56",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 64,
+        "pdfEnd": 64,
+        "printedStart": 62,
+        "printedEnd": 62,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=64",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 73,
+        "pdfEnd": 73,
+        "printedStart": 71,
+        "printedEnd": 71,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=73",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 75,
+        "pdfEnd": 75,
+        "printedStart": 73,
+        "printedEnd": 73,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=75",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 87,
+        "pdfEnd": 87,
+        "printedStart": 85,
+        "printedEnd": 85,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 89,
+        "pdfEnd": 89,
+        "printedStart": 87,
+        "printedEnd": 87,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=89",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 93,
+        "pdfEnd": 93,
+        "printedStart": 91,
+        "printedEnd": 91,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=93",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 98,
+        "pdfEnd": 98,
+        "printedStart": 96,
+        "printedEnd": 96,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=98",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 100,
+        "pdfEnd": 100,
+        "printedStart": 98,
+        "printedEnd": 98,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 101,
+        "pdfEnd": 101,
+        "printedStart": 99,
+        "printedEnd": 99,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=101",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 102,
+        "pdfEnd": 102,
+        "printedStart": 100,
+        "printedEnd": 100,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=102",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 103,
+        "pdfEnd": 103,
+        "printedStart": 101,
+        "printedEnd": 101,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=103",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 104,
+        "pdfEnd": 104,
+        "printedStart": 102,
+        "printedEnd": 102,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=104",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 105,
+        "pdfEnd": 105,
+        "printedStart": 103,
+        "printedEnd": 103,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=105",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 125,
+        "pdfEnd": 125,
+        "printedStart": 123,
+        "printedEnd": 123,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 126,
+        "pdfEnd": 126,
+        "printedStart": 124,
+        "printedEnd": 124,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=126",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 135,
+        "pdfEnd": 135,
+        "printedStart": 133,
+        "printedEnd": 133,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=135",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 139,
+        "pdfEnd": 139,
+        "printedStart": 137,
+        "printedEnd": 137,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=139",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 143,
+        "pdfEnd": 143,
+        "printedStart": 141,
+        "printedEnd": 141,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=143",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 145,
+        "pdfEnd": 145,
+        "printedStart": 143,
+        "printedEnd": 143,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 146,
+        "pdfEnd": 146,
+        "printedStart": 144,
+        "printedEnd": 144,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=146",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 148,
+        "pdfEnd": 148,
+        "printedStart": 146,
+        "printedEnd": 146,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=148",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 151,
+        "pdfEnd": 151,
+        "printedStart": 149,
+        "printedEnd": 149,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=151",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-3a096452ac6e",
+    "type": "method",
+    "label": "Recherche par le design",
+    "variants": [
+      "recherche par le design"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p008",
+      "CR149-p132"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 10,
+        "pdfEnd": 10,
+        "printedStart": 8,
+        "printedEnd": 8,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 11,
+        "pdfEnd": 11,
+        "printedStart": 9,
+        "printedEnd": 9,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=11",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 12,
+        "pdfEnd": 12,
+        "printedStart": 10,
+        "printedEnd": 10,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=12",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 134,
+        "pdfEnd": 134,
+        "printedStart": 132,
+        "printedEnd": 132,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-b8a679130703",
+    "type": "method",
+    "label": "Expérimentation à l’échelle 1",
+    "variants": [
+      "échelle 1",
+      "échelle  1",
+      "échelle réelle"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p008",
+      "CR149-p094",
+      "CR149-p098"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 10,
+        "pdfEnd": 10,
+        "printedStart": 8,
+        "printedEnd": 8,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 98,
+        "pdfEnd": 98,
+        "printedStart": 96,
+        "printedEnd": 96,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=98",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 100,
+        "pdfEnd": 100,
+        "printedStart": 98,
+        "printedEnd": 98,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 103,
+        "pdfEnd": 103,
+        "printedStart": 101,
+        "printedEnd": 101,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=103",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 104,
+        "pdfEnd": 104,
+        "printedStart": 102,
+        "printedEnd": 102,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=104",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 105,
+        "pdfEnd": 105,
+        "printedStart": 103,
+        "printedEnd": 103,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=105",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-df03533b7f85",
+    "type": "method",
+    "label": "Entretiens",
+    "variants": [
+      "entretiens individuels",
+      "entretiens",
+      "entretien"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p011",
+      "CR149-p033",
+      "CR149-p045",
+      "CR149-p057",
+      "CR149-p061",
+      "CR149-p064",
+      "CR149-p078",
+      "CR149-p082",
+      "CR149-p085",
+      "CR149-p094",
+      "CR149-p098"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 15,
+        "pdfEnd": 15,
+        "printedStart": 13,
+        "printedEnd": 13,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=15",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 38,
+        "pdfEnd": 38,
+        "printedStart": 36,
+        "printedEnd": 36,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=38",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 60,
+        "pdfEnd": 60,
+        "printedStart": 58,
+        "printedEnd": 58,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=60",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 65,
+        "pdfEnd": 65,
+        "printedStart": 63,
+        "printedEnd": 63,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=65",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 67,
+        "pdfEnd": 67,
+        "printedStart": 65,
+        "printedEnd": 65,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=67",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 80,
+        "pdfEnd": 80,
+        "printedStart": 78,
+        "printedEnd": 78,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 85,
+        "pdfEnd": 85,
+        "printedStart": 83,
+        "printedEnd": 83,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=85",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 89,
+        "pdfEnd": 89,
+        "printedStart": 87,
+        "printedEnd": 87,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=89",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 96,
+        "pdfEnd": 96,
+        "printedStart": 94,
+        "printedEnd": 94,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 98,
+        "pdfEnd": 98,
+        "printedStart": 96,
+        "printedEnd": 96,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=98",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 99,
+        "pdfEnd": 99,
+        "printedStart": 97,
+        "printedEnd": 97,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=99",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 100,
+        "pdfEnd": 100,
+        "printedStart": 98,
+        "printedEnd": 98,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-929b54e1bdc6",
+    "type": "method",
+    "label": "Modélisation",
+    "variants": [
+      "modélisation",
+      "modélisations"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p015",
+      "CR149-p021",
+      "CR149-p040",
+      "CR149-p064",
+      "CR149-p082",
+      "CR149-p104",
+      "CR149-p136"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 17,
+        "pdfEnd": 17,
+        "printedStart": 15,
+        "printedEnd": 15,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 26,
+        "pdfEnd": 26,
+        "printedStart": 24,
+        "printedEnd": 24,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=26",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 45,
+        "pdfEnd": 45,
+        "printedStart": 43,
+        "printedEnd": 43,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=45",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 66,
+        "pdfEnd": 66,
+        "printedStart": 64,
+        "printedEnd": 64,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 85,
+        "pdfEnd": 85,
+        "printedStart": 83,
+        "printedEnd": 83,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=85",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 108,
+        "pdfEnd": 108,
+        "printedStart": 106,
+        "printedEnd": 106,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=108",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 144,
+        "pdfEnd": 144,
+        "printedStart": 142,
+        "printedEnd": 142,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=144",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-2712cdf504b6",
+    "type": "method",
+    "label": "Résidence de recherche",
+    "variants": [
+      "résidence de recherche",
+      "résidence de recherche"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p018",
+      "CR149-p085"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 20,
+        "pdfEnd": 20,
+        "printedStart": 18,
+        "printedEnd": 18,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 89,
+        "pdfEnd": 89,
+        "printedStart": 87,
+        "printedEnd": 87,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=89",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 90,
+        "pdfEnd": 90,
+        "printedStart": 88,
+        "printedEnd": 88,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=90",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-60b15b58271c",
+    "type": "method",
+    "label": "Réconciliation de données",
+    "variants": [
+      "réconciliation",
+      "réconcilier"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p021",
+      "CR149-p119",
+      "CR149-p123"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 29,
+        "pdfEnd": 29,
+        "printedStart": 27,
+        "printedEnd": 27,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=29",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 123,
+        "pdfEnd": 123,
+        "printedStart": 121,
+        "printedEnd": 121,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=123",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 127,
+        "pdfEnd": 127,
+        "printedStart": 125,
+        "printedEnd": 125,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=127",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-f88654d59da5",
+    "type": "method",
+    "label": "Critique documentaire",
+    "variants": [
+      "critique documentaire"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p028"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 33,
+        "pdfEnd": 33,
+        "printedStart": 31,
+        "printedEnd": 31,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=33",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-eda909ad0216",
+    "type": "method",
+    "label": "Atelier-laboratoire",
+    "variants": [
+      "atelier-laboratoire",
+      "ateliers-laboratoires"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p032"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 34,
+        "pdfEnd": 34,
+        "printedStart": 32,
+        "printedEnd": 32,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-cc02b77ca68f",
+    "type": "method",
+    "label": "Recherche-action",
+    "variants": [
+      "recherche-action"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p040",
+      "CR149-p045",
+      "CR149-p052",
+      "CR149-p094",
+      "CR149-p136"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 45,
+        "pdfEnd": 45,
+        "printedStart": 43,
+        "printedEnd": 43,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=45",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 54,
+        "pdfEnd": 54,
+        "printedStart": 52,
+        "printedEnd": 52,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 98,
+        "pdfEnd": 98,
+        "printedStart": 96,
+        "printedEnd": 96,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=98",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 144,
+        "pdfEnd": 144,
+        "printedStart": 142,
+        "printedEnd": 142,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=144",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-17d33fae154e",
+    "type": "method",
+    "label": "Recherche filmique",
+    "variants": [
+      "exploration filmique",
+      "filmique"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p044",
+      "CR149-p074",
+      "CR149-p085"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 46,
+        "pdfEnd": 46,
+        "printedStart": 44,
+        "printedEnd": 44,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=46",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 78,
+        "pdfEnd": 78,
+        "printedStart": 76,
+        "printedEnd": 76,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=78",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 89,
+        "pdfEnd": 89,
+        "printedStart": 87,
+        "printedEnd": 87,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=89",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-79fd40d44ba2",
+    "type": "method",
+    "label": "Recherche participative",
+    "variants": [
+      "recherche participative"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p045",
+      "CR149-p078",
+      "CR149-p123"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 47,
+        "pdfEnd": 47,
+        "printedStart": 45,
+        "printedEnd": 45,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 83,
+        "pdfEnd": 83,
+        "printedStart": 81,
+        "printedEnd": 81,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=83",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 128,
+        "pdfEnd": 128,
+        "printedStart": 126,
+        "printedEnd": 126,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=128",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-97dd53600439",
+    "type": "method",
+    "label": "Enquête ethnographique",
+    "variants": [
+      "enquête ethnographique"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p052",
+      "CR149-p074"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 54,
+        "pdfEnd": 54,
+        "printedStart": 52,
+        "printedEnd": 52,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 77,
+        "pdfEnd": 77,
+        "printedStart": 75,
+        "printedEnd": 75,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=77",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-c5d461150c68",
+    "type": "method",
+    "label": "Arpentage",
+    "variants": [
+      "arpentage"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p052"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 54,
+        "pdfEnd": 54,
+        "printedStart": 52,
+        "printedEnd": 52,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 55,
+        "pdfEnd": 55,
+        "printedStart": 53,
+        "printedEnd": 53,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=55",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 56,
+        "pdfEnd": 56,
+        "printedStart": 54,
+        "printedEnd": 54,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=56",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 57,
+        "pdfEnd": 57,
+        "printedStart": 55,
+        "printedEnd": 55,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=57",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 58,
+        "pdfEnd": 58,
+        "printedStart": 56,
+        "printedEnd": 56,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=58",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-ed78ad4160ad",
+    "type": "method",
+    "label": "Méthodes mixtes",
+    "variants": [
+      "méthodes mixtes",
+      "approche mixte"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p064"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 67,
+        "pdfEnd": 67,
+        "printedStart": 65,
+        "printedEnd": 65,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=67",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 68,
+        "pdfEnd": 68,
+        "printedStart": 66,
+        "printedEnd": 66,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=68",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 69,
+        "pdfEnd": 69,
+        "printedStart": 67,
+        "printedEnd": 67,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=69",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-162b890728d2",
+    "type": "method",
+    "label": "Ateliers participatifs",
+    "variants": [
+      "ateliers participatifs"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p064"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 67,
+        "pdfEnd": 67,
+        "printedStart": 65,
+        "printedEnd": 65,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=67",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-d89e613fd6ed",
+    "type": "method",
+    "label": "Enquête-collecte",
+    "variants": [
+      "enquête-collecte"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p082"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 84,
+        "pdfEnd": 84,
+        "printedStart": 82,
+        "printedEnd": 82,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 85,
+        "pdfEnd": 85,
+        "printedStart": 83,
+        "printedEnd": 83,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=85",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-bd0046d33b54",
+    "type": "method",
+    "label": "Analyse des réseaux",
+    "variants": [
+      "analyse des réseaux",
+      "théorie des graphes"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p089"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 93,
+        "pdfEnd": 93,
+        "printedStart": 91,
+        "printedEnd": 91,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=93",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-f9751575f198",
+    "type": "method",
+    "label": "Analyse diachronique",
+    "variants": [
+      "diachronique"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p104"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 106,
+        "pdfEnd": 106,
+        "printedStart": 104,
+        "printedEnd": 104,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 107,
+        "pdfEnd": 107,
+        "printedStart": 105,
+        "printedEnd": 105,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=107",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 108,
+        "pdfEnd": 108,
+        "printedStart": 106,
+        "printedEnd": 106,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=108",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 109,
+        "pdfEnd": 109,
+        "printedStart": 107,
+        "printedEnd": 107,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=109",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-4d377559f1ee",
+    "type": "method",
+    "label": "Diarisation",
+    "variants": [
+      "diarization",
+      "diarisation"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p104"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 106,
+        "pdfEnd": 106,
+        "printedStart": 104,
+        "printedEnd": 104,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      },
+      {
+        "document": "CR149",
+        "pdfStart": 107,
+        "pdfEnd": 107,
+        "printedStart": 105,
+        "printedEnd": 105,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=107",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  },
+  {
+    "id": "method-4b13e284676f",
+    "type": "method",
+    "label": "Photographie en pose longue",
+    "variants": [
+      "pose longue",
+      "longues expositions"
+    ],
+    "externalIdentifiers": {},
+    "authorityStatus": "Vocabulaire local ; aucun alignement RAMEAU vérifié",
+    "status": "proposed",
+    "contributions": [
+      "CR149-p136"
+    ],
+    "sources": [
+      {
+        "document": "CR149",
+        "pdfStart": 141,
+        "pdfEnd": 141,
+        "printedStart": 139,
+        "printedEnd": 139,
+        "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=141",
+        "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+      }
+    ]
+  }
+]

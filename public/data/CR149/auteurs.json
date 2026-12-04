@@ -1,0 +1,3258 @@
+[
+  {
+    "id": "person-39bb0d400fb4",
+    "type": "author",
+    "label": "Naomi Peres",
+    "preferredForm": "Naomi Peres",
+    "givenName": "Naomi",
+    "familyName": "Peres",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directrice générale de la démocratie culturelle, des enseignements et de la recherche",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 3,
+          "pdfEnd": 3,
+          "printedStart": 1,
+          "printedEnd": 1,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=3",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p001"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 3,
+      "pdfEnd": 3,
+      "printedStart": 1,
+      "printedEnd": 1,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=3",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      447.8739929199219,
+      114.525634765625,
+      494.8229675292969,
+      126.04563903808594
+    ]
+  },
+  {
+    "id": "person-2b31146f8468",
+    "type": "author",
+    "label": "Catherine Graindorge",
+    "preferredForm": "Catherine Graindorge",
+    "givenName": "Catherine",
+    "familyName": "Graindorge",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Rédactrice en chef, Direction générale de la démocratie culturelle, des enseignements et de la recherche, Sous-direction des politiques transversales des enseignements, de la vie étudiante et de la recherche, Bureau de la recherche",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 6,
+          "pdfEnd": 6,
+          "printedStart": 4,
+          "printedEnd": 4,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=6",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p004"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 6,
+      "pdfEnd": 6,
+      "printedStart": 4,
+      "printedEnd": 4,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=6",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      451.06298828125,
+      298.01361083984375,
+      520.0150146484375,
+      307.2296142578125
+    ]
+  },
+  {
+    "id": "person-3ae17abb74b6",
+    "type": "author",
+    "label": "Aurélie Mosse",
+    "preferredForm": "Aurélie Mosse",
+    "givenName": "Aurélie",
+    "familyName": "Mosse",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "PhD, enseignante, codirectrice du groupe de recherche Soft Matters, EnsadLab, École des Arts Décoratifs – Paris Sciences & Lettres (PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 10,
+          "pdfEnd": 10,
+          "printedStart": 8,
+          "printedEnd": 8,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p008"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 10,
+      "pdfEnd": 10,
+      "printedStart": 8,
+      "printedEnd": 8,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      92.15969848632812,
+      343.4136047363281,
+      136.06289672851562,
+      352.6296081542969
+    ]
+  },
+  {
+    "id": "person-1e73a9c9b01c",
+    "type": "author",
+    "label": "Isabelle-Cécile Le Mée",
+    "preferredForm": "Isabelle-Cécile Le Mée",
+    "givenName": "Isabelle-Cécile",
+    "familyName": "Le Mée",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargée de mission pour la recherche sur le patrimoine et pour le patrimoine photographique, Délégation à l’inspection, à la recherche et à l’innovation, Direction générale du patrimoine et de l’architecture, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 13,
+          "pdfEnd": 13,
+          "printedStart": 11,
+          "printedEnd": 11,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p011"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 13,
+      "pdfEnd": 13,
+      "printedStart": 11,
+      "printedEnd": 11,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      411.51361083984375,
+      527.2765502929688,
+      420.7296142578125
+    ]
+  },
+  {
+    "id": "person-008cda6e2b88",
+    "type": "author",
+    "label": "Émilie Terrier",
+    "preferredForm": "Émilie Terrier",
+    "givenName": "Émilie",
+    "familyName": "Terrier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences en droit privé à l’Université Grenoble-Alpes",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 13,
+          "pdfEnd": 13,
+          "printedStart": 11,
+          "printedEnd": 11,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p011"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 13,
+      "pdfEnd": 13,
+      "printedStart": 11,
+      "printedEnd": 11,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      490.4176025390625,
+      501.964599609375,
+      499.63360595703125
+    ]
+  },
+  {
+    "id": "person-436a21acb89b",
+    "type": "author",
+    "label": "Maxime L’Héritier",
+    "preferredForm": "Maxime L’Héritier",
+    "givenName": "Maxime",
+    "familyName": "L’Héritier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maître de conférences en histoire médiévale, Université Paris 8, codirecteur du réseau thématique MAESTRO",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 17,
+          "pdfEnd": 17,
+          "printedStart": 15,
+          "printedEnd": 15,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p015"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 17,
+      "pdfEnd": 17,
+      "printedStart": 15,
+      "printedEnd": 15,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      468.26361083984375,
+      512.7725830078125,
+      477.4796142578125
+    ]
+  },
+  {
+    "id": "person-291cf39a3fad",
+    "type": "author",
+    "label": "Stéphanie Verdavaine",
+    "preferredForm": "Stéphanie Verdavaine",
+    "givenName": "Stéphanie",
+    "familyName": "Verdavaine",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Responsable de la bibliothèque Dominique Bozo du LaM",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 20,
+          "pdfEnd": 20,
+          "printedStart": 18,
+          "printedEnd": 18,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p018"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 20,
+      "pdfEnd": 20,
+      "printedStart": 18,
+      "printedEnd": 18,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      69.60790252685547,
+      388.8135986328125,
+      136.06390380859375,
+      398.02960205078125
+    ]
+  },
+  {
+    "id": "person-0220438a632c",
+    "type": "author",
+    "label": "Julie Verlaine",
+    "preferredForm": "Julie Verlaine",
+    "givenName": "Julie",
+    "familyName": "Verlaine",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeure d’histoire, université de Tours, Centre tourangeau d’histoire et d’étude des sources (CeTHiS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 20,
+          "pdfEnd": 20,
+          "printedStart": 18,
+          "printedEnd": 18,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p018"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 20,
+      "pdfEnd": 20,
+      "printedStart": 18,
+      "printedEnd": 18,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      92.67169952392578,
+      424.2174987792969,
+      136.06289672851562,
+      433.4335021972656
+    ]
+  },
+  {
+    "id": "person-edef7a100acd",
+    "type": "author",
+    "label": "Florence Clavaud",
+    "preferredForm": "Florence Clavaud",
+    "givenName": "Florence",
+    "familyName": "Clavaud",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Conservatrice générale du patrimoine, responsable du Lab aux Archives nationales de France (AnF), Direction du numérique et de la conservation",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 23,
+          "pdfEnd": 23,
+          "printedStart": 21,
+          "printedEnd": 21,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p021"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 23,
+      "pdfEnd": 23,
+      "printedStart": 21,
+      "printedEnd": 21,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      377.463623046875,
+      514.6358032226562,
+      386.67962646484375
+    ]
+  },
+  {
+    "id": "person-761f2717ed88",
+    "type": "author",
+    "label": "Jean-François Moufflet",
+    "preferredForm": "Jean-François Moufflet",
+    "givenName": "Jean-François",
+    "familyName": "Moufflet",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Conservateur en chef du patrimoine, responsable de fonds aux AnF, Direction des fonds, département du Moyen Âge et de l’Ancien Régime",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 23,
+          "pdfEnd": 23,
+          "printedStart": 21,
+          "printedEnd": 21,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p021"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 23,
+      "pdfEnd": 23,
+      "printedStart": 21,
+      "printedEnd": 21,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      430.26751708984375,
+      534.3486938476562,
+      439.4835205078125
+    ]
+  },
+  {
+    "id": "person-1c995c91e3c8",
+    "type": "author",
+    "label": "Caroline Muller",
+    "preferredForm": "Caroline Muller",
+    "givenName": "Caroline",
+    "familyName": "Muller",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences en histoire contemporaine, Université Rennes 2/Membre de l’Institut universitaire de France (IUF)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 30,
+          "pdfEnd": 30,
+          "printedStart": 28,
+          "printedEnd": 28,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p028"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 30,
+      "pdfEnd": 30,
+      "printedStart": 28,
+      "printedEnd": 28,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      84.52770233154297,
+      354.76361083984375,
+      136.06370544433594,
+      363.9796142578125
+    ]
+  },
+  {
+    "id": "person-a01148a1e029",
+    "type": "author",
+    "label": "Frédéric Clavert",
+    "preferredForm": "Frédéric Clavert",
+    "givenName": "Frédéric",
+    "familyName": "Clavert",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeur assistant à l’Université de Luxembourg, Centre pour l’histoire contemporaine et digitale (C2DH)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 30,
+          "pdfEnd": 30,
+          "printedStart": 28,
+          "printedEnd": 28,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p028"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 30,
+      "pdfEnd": 30,
+      "printedStart": 28,
+      "printedEnd": 28,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      83.30380249023438,
+      407.5675048828125,
+      136.30300903320312,
+      416.78350830078125
+    ]
+  },
+  {
+    "id": "person-d4da84f14b81",
+    "type": "author",
+    "label": "Clothilde Roullier",
+    "preferredForm": "Clothilde Roullier",
+    "givenName": "Clothilde",
+    "familyName": "Roullier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargée de mission partenariats scientifiques, stratégie et relations internationales, Archives nationales de France (AnF)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 34,
+          "pdfEnd": 34,
+          "printedStart": 32,
+          "printedEnd": 32,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p032"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 34,
+      "pdfEnd": 34,
+      "printedStart": 32,
+      "printedEnd": 32,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      76.95980072021484,
+      173.16363525390625,
+      136.0637969970703,
+      182.379638671875
+    ]
+  },
+  {
+    "id": "person-5e9268873394",
+    "type": "author",
+    "label": "Sarah Gensburger",
+    "preferredForm": "Sarah Gensburger",
+    "givenName": "Sarah",
+    "familyName": "Gensburger",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directrice de recherches CNRS, Centre de sociologie des organisations (CSO), Sciences Po Paris",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p033"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 35,
+      "pdfEnd": 35,
+      "printedStart": 33,
+      "printedEnd": 33,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      434.213623046875,
+      517.4285888671875,
+      443.42962646484375
+    ]
+  },
+  {
+    "id": "person-4e5aa61e229a",
+    "type": "author",
+    "label": "Valentin Guéry",
+    "preferredForm": "Valentin Guéry",
+    "givenName": "Valentin",
+    "familyName": "Guéry",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maître de conférences, Université Paris Nanterre, Institut des sciences sociales du politique (ISP)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p033"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 35,
+      "pdfEnd": 35,
+      "printedStart": 33,
+      "printedEnd": 33,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      478.3175048828125,
+      505.9557800292969,
+      487.53350830078125
+    ]
+  },
+  {
+    "id": "person-eeb96b3ab084",
+    "type": "author",
+    "label": "Julien Sorez",
+    "preferredForm": "Julien Sorez",
+    "givenName": "Julien",
+    "familyName": "Sorez",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeur des universités en histoire contemporaine, Université Paris Nanterre, Institutions et Dynamiques Historiques de l’Économie et de la Société (IDHES, UMR 8533)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p033"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 35,
+      "pdfEnd": 35,
+      "printedStart": 33,
+      "printedEnd": 33,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      522.4215087890625,
+      498.1557922363281,
+      531.6375122070312
+    ]
+  },
+  {
+    "id": "person-9e5104a838e3",
+    "type": "author",
+    "label": "Chloé Arnaud",
+    "preferredForm": "Chloé Arnaud",
+    "givenName": "Chloé",
+    "familyName": "Arnaud",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargée de mission Centres de développement chorégraphique nationaux, enseignement supérieur, recherche, culture chorégraphique, films de danse, numérique, Direction générale de la création artistique (DGCA), Délégation à la danse, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 42,
+          "pdfEnd": 42,
+          "printedStart": 40,
+          "printedEnd": 40,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p040"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 42,
+      "pdfEnd": 42,
+      "printedStart": 40,
+      "printedEnd": 40,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      93.3196029663086,
+      388.8135986328125,
+      136.0635986328125,
+      398.02960205078125
+    ]
+  },
+  {
+    "id": "person-30651d2d83e0",
+    "type": "author",
+    "label": "Catherine Courtet",
+    "preferredForm": "Catherine Courtet",
+    "givenName": "Catherine",
+    "familyName": "Courtet",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Responsable scientifique, Agence nationale de la recherche (ANR)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 42,
+          "pdfEnd": 42,
+          "printedStart": 40,
+          "printedEnd": 40,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p040"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 42,
+      "pdfEnd": 42,
+      "printedStart": 40,
+      "printedEnd": 40,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      78.47149658203125,
+      476.4175109863281,
+      136.30271911621094,
+      485.6335144042969
+    ]
+  },
+  {
+    "id": "person-9da3ebdb06f3",
+    "type": "author",
+    "label": "Dieynébou Fofana-Ballester",
+    "preferredForm": "Dieynébou Fofana-Ballester",
+    "givenName": "Dieynébou",
+    "familyName": "Fofana-Ballester",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences en sciences de l’édcation et de la formation, Université Paris-Est Créteil (UPEC), Laboratoire interdisciplinaire de recherche sur les transformations des pratiques éducatives et des pratiques sociales (LIRTES), UR 7313",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 46,
+          "pdfEnd": 46,
+          "printedStart": 44,
+          "printedEnd": 44,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=46",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p044"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 46,
+      "pdfEnd": 46,
+      "printedStart": 44,
+      "printedEnd": 44,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=46",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      48.28810119628906,
+      434.213623046875,
+      136.0633087158203,
+      443.42962646484375
+    ]
+  },
+  {
+    "id": "person-d263dada1f3e",
+    "type": "author",
+    "label": "Raphaël Besson",
+    "preferredForm": "Raphaël Besson",
+    "givenName": "Raphaël",
+    "familyName": "Besson",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur de Villes Innovations, chercheur associé à PACTE, laboratoire de sciences sociales (UMR 5194) du CNRS, de l’Université Grenoble-Alpes (UGA) et de Sciences Po Grenoble – UGA, cofondateur du Laboratoire d’usages Culture(s) Arts Société",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 47,
+          "pdfEnd": 47,
+          "printedStart": 45,
+          "printedEnd": 45,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p045"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 47,
+      "pdfEnd": 47,
+      "printedStart": 45,
+      "printedEnd": 45,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      422.8636169433594,
+      508.44378662109375,
+      432.0796203613281
+    ]
+  },
+  {
+    "id": "person-17260f448268",
+    "type": "author",
+    "label": "Frédéric Bonnet",
+    "preferredForm": "Frédéric Bonnet",
+    "givenName": "Frédéric",
+    "familyName": "Bonnet",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Architecte, professeur à l’École nationale supérieure d’architecture (ENSA) de Saint-Étienne, coresponsable scientifique du réseau « Perspectives rurales », août 2025",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 50,
+          "pdfEnd": 50,
+          "printedStart": 48,
+          "printedEnd": 48,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p048"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 50,
+      "pdfEnd": 50,
+      "printedStart": 48,
+      "printedEnd": 48,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      85.0636978149414,
+      445.5635986328125,
+      136.3037109375,
+      454.77960205078125
+    ]
+  },
+  {
+    "id": "person-d9efd8e3742b",
+    "type": "author",
+    "label": "Flore Coppin",
+    "preferredForm": "Flore Coppin",
+    "givenName": "Flore",
+    "familyName": "Coppin",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Responsable de la communication, cheffe de projet SECreTOUR, BIBRACTE EPCC",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 54,
+          "pdfEnd": 54,
+          "printedStart": 52,
+          "printedEnd": 52,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p052"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 54,
+      "pdfEnd": 54,
+      "printedStart": 52,
+      "printedEnd": 52,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      96.14340209960938,
+      309.36358642578125,
+      136.0634002685547,
+      318.57958984375
+    ]
+  },
+  {
+    "id": "person-5f26fd6e3263",
+    "type": "author",
+    "label": "Vincent Guichard",
+    "preferredForm": "Vincent Guichard",
+    "givenName": "Vincent",
+    "familyName": "Guichard",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "directeur général, BIBRACTE EPCC",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 54,
+          "pdfEnd": 54,
+          "printedStart": 52,
+          "printedEnd": 52,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p052"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 54,
+      "pdfEnd": 54,
+      "printedStart": 52,
+      "printedEnd": 52,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      81.46369934082031,
+      353.4674987792969,
+      136.06369018554688,
+      362.6835021972656
+    ]
+  },
+  {
+    "id": "person-78d592b036ba",
+    "type": "author",
+    "label": "Gaëlle Crenn",
+    "preferredForm": "Gaëlle Crenn",
+    "givenName": "Gaëlle",
+    "familyName": "Crenn",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences en sciences de l’information et de la communication, HdR en sciences de l’information et de la communication, Université de Lorraine, Centre de recherches sur les médiations (UR 3476)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 59,
+          "pdfEnd": 59,
+          "printedStart": 57,
+          "printedEnd": 57,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p057"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 59,
+      "pdfEnd": 59,
+      "printedStart": 57,
+      "printedEnd": 57,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      400.1636047363281,
+      500.4525451660156,
+      409.3796081542969
+    ]
+  },
+  {
+    "id": "person-32c4de050e79",
+    "type": "author",
+    "label": "Sandra Duhem",
+    "preferredForm": "Sandra Duhem",
+    "givenName": "Sandra",
+    "familyName": "Duhem",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directrice académique au Pôle France de l’Université de la Sarre, historienne de l’art",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 59,
+          "pdfEnd": 59,
+          "printedStart": 57,
+          "printedEnd": 57,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p057"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 59,
+      "pdfEnd": 59,
+      "printedStart": 57,
+      "printedEnd": 57,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      470.3675231933594,
+      503.628662109375,
+      479.5835266113281
+    ]
+  },
+  {
+    "id": "person-1a51ce531aa2",
+    "type": "author",
+    "label": "Thomas Mouzard",
+    "preferredForm": "Thomas Mouzard",
+    "givenName": "Thomas",
+    "familyName": "Mouzard",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargé de mission pour l’ethnologie et le patrimoine culturel immatériel, Délégation à l’inspection, à la recherche et à l’innovation, Direction générale du patrimoine et de l’architecture, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 63,
+          "pdfEnd": 63,
+          "printedStart": 61,
+          "printedEnd": 61,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=63",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p061"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 63,
+      "pdfEnd": 63,
+      "printedStart": 61,
+      "printedEnd": 61,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=63",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      377.463623046875,
+      512.3638305664062,
+      386.67962646484375
+    ]
+  },
+  {
+    "id": "person-94397513c511",
+    "type": "author",
+    "label": "Charlotte Heinzlef",
+    "preferredForm": "Charlotte Heinzlef",
+    "givenName": "Charlotte",
+    "familyName": "Heinzlef",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences sur les risques climatiques et stratégies de résilience, Laboratoire Cultures, Environnements, Arctique, Représentations, Climat (CEARC), Université Paris-Saclay – Université de Versailles Saint-Quentin-en-Yvelines",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 66,
+          "pdfEnd": 66,
+          "printedStart": 64,
+          "printedEnd": 64,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p064"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 66,
+      "pdfEnd": 66,
+      "printedStart": 64,
+      "printedEnd": 64,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      75.95960235595703,
+      422.8636169433594,
+      136.2635955810547,
+      432.0796203613281
+    ]
+  },
+  {
+    "id": "person-addd37226efe",
+    "type": "author",
+    "label": "Julie Aucagne",
+    "preferredForm": "Julie Aucagne",
+    "givenName": "Julie",
+    "familyName": "Aucagne",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Ingénieure de recherche, responsable de la plateforme technologique Huma-Num Loire, Maison des sciences sociales et des humanités (MSH) Ange-Guépin, Unité d’appui et de recherche (UAR) 3491",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 72,
+          "pdfEnd": 72,
+          "printedStart": 70,
+          "printedEnd": 70,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=72",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p070"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 72,
+      "pdfEnd": 72,
+      "printedStart": 70,
+      "printedEnd": 70,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=72",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      93.47949981689453,
+      502.3135986328125,
+      136.06350708007812,
+      511.52960205078125
+    ]
+  },
+  {
+    "id": "person-4e1f05e96785",
+    "type": "author",
+    "label": "Camilo Leon-Quijano",
+    "preferredForm": "Camilo Leon-Quijano",
+    "givenName": "Camilo",
+    "familyName": "Leon-Quijano",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Anthropologue et photographe, chargé de recherche au CNRS, laboratoire Ambiances Architectures Urbanités (AAU) – Centre de recherche sur l’espace sonore & l’environnement urbain (CRESSON), École nationale supérieure d’architecture (ENSA) de Grenoble – Université Grenoble-Alpes, référent du pôle photographique à la Fabrique des écritures ethnographiques",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 76,
+          "pdfEnd": 76,
+          "printedStart": 74,
+          "printedEnd": 74,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p074"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 76,
+      "pdfEnd": 76,
+      "printedStart": 74,
+      "printedEnd": 74,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      71.89569854736328,
+      411.51361083984375,
+      136.06288146972656,
+      420.7296142578125
+    ]
+  },
+  {
+    "id": "person-5d05bdf14907",
+    "type": "author",
+    "label": "Boris Pétric",
+    "preferredForm": "Boris Pétric",
+    "givenName": "Boris",
+    "familyName": "Pétric",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Anthropologue et réalisateur, directeur de recherche au CNRS au Centre Norbert Elias (UMR 8562), directeur de la Fabrique des écritures ethnographiques.",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 76,
+          "pdfEnd": 76,
+          "printedStart": 74,
+          "printedEnd": 74,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p074"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 76,
+      "pdfEnd": 76,
+      "printedStart": 74,
+      "printedEnd": 74,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      97.6156005859375,
+      516.517578125,
+      136.06320190429688,
+      525.7335815429688
+    ]
+  },
+  {
+    "id": "person-7fe7a14c757d",
+    "type": "author",
+    "label": "Laurent Devisme",
+    "preferredForm": "Laurent Devisme",
+    "givenName": "Laurent",
+    "familyName": "Devisme",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Enseignant-chercheur à l’École nationale supérieure d’architecture de Nantes, Centre de recherche nantais Architectures Urbanités (ENSAN, CRENAU), vice-président Transformation écologique et médiations scientifiques de Nantes Université",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 80,
+          "pdfEnd": 80,
+          "printedStart": 78,
+          "printedEnd": 78,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p078"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 80,
+      "pdfEnd": 80,
+      "printedStart": 78,
+      "printedEnd": 78,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      84.82379913330078,
+      422.8636169433594,
+      136.06300354003906,
+      432.0796203613281
+    ]
+  },
+  {
+    "id": "person-53e62f82af01",
+    "type": "author",
+    "label": "Laurence Bizien",
+    "preferredForm": "Laurence Bizien",
+    "givenName": "Laurence",
+    "familyName": "Bizien",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargée d’études documentaires du ministère de la Culture, personnel d’appui à la recherche du Centre de recherche nantais Architectures Urbanités (ENSAN, CRENAU), coorganisatrice des journées Faire·Dire (écritures alternatives de la recherche)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 80,
+          "pdfEnd": 80,
+          "printedStart": 78,
+          "printedEnd": 78,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p078"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 80,
+      "pdfEnd": 80,
+      "printedStart": 78,
+      "printedEnd": 78,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      87.19159698486328,
+      501.76751708984375,
+      136.0635986328125,
+      510.9835205078125
+    ]
+  },
+  {
+    "id": "person-eb82edd06e95",
+    "type": "author",
+    "label": "Vanessa Nicolazic",
+    "preferredForm": "Vanessa Nicolazic",
+    "givenName": "Vanessa",
+    "familyName": "Nicolazic",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Docteure en cinéma, chercheuse associée au Laboratoire Arts Pratiques et Poétique, Université Rennes 2, et au laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène (LITT&ARTS), Université Grenoble-Alpes (UGA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p082"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 84,
+      "pdfEnd": 84,
+      "printedStart": 82,
+      "printedEnd": 82,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      79.55169677734375,
+      377.463623046875,
+      136.06288146972656,
+      386.67962646484375
+    ]
+  },
+  {
+    "id": "person-d5ad8a292109",
+    "type": "author",
+    "label": "Vincent Sorrel",
+    "preferredForm": "Vincent Sorrel",
+    "givenName": "Vincent",
+    "familyName": "Sorrel",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Cinéaste et maître de conférences en cinéma, UGA, département Arts du spectacle, LITT&ARTS",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p082"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 84,
+      "pdfEnd": 84,
+      "printedStart": 82,
+      "printedEnd": 82,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      89.0635986328125,
+      456.3675231933594,
+      136.27960205078125,
+      465.5835266113281
+    ]
+  },
+  {
+    "id": "person-f13e8f6d581d",
+    "type": "author",
+    "label": "Nicolas Tixier",
+    "preferredForm": "Nicolas Tixier",
+    "givenName": "Nicolas",
+    "familyName": "Tixier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeur, École nationale supérieure d’architecture (ENSA) de Grenoble, UGA, laboratoire Ambiances Architectures Urbanités (AAU), Centre de recherche sur l’espace sonore et l’environnement urbain (CRESSON)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p082"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 84,
+      "pdfEnd": 84,
+      "printedStart": 82,
+      "printedEnd": 82,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      92.70359802246094,
+      500.4715270996094,
+      136.06358337402344,
+      509.6875305175781
+    ]
+  },
+  {
+    "id": "person-81de834d4c38",
+    "type": "author",
+    "label": "Lucinda Groueff",
+    "preferredForm": "Lucinda Groueff",
+    "givenName": "Lucinda",
+    "familyName": "Groueff",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Architecte, enseignante-chercheuse, docteure en urbanisme, Laboratoire de recherche en projet de paysage (LAREP) de l’École nationale supérieure de paysage",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p085"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 87,
+      "pdfEnd": 87,
+      "printedStart": 85,
+      "printedEnd": 85,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      195.86358642578125,
+      510.1086120605469,
+      205.07958984375
+    ]
+  },
+  {
+    "id": "person-a800ff620692",
+    "type": "author",
+    "label": "Florine Ballif",
+    "preferredForm": "Florine Ballif",
+    "givenName": "Florine",
+    "familyName": "Ballif",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences à l’École d’urbanisme de Paris, chercheuse au Centre de Recherche sur l’Habitat (CRH) – Laboratoire Architecture Ville Urbanisme Environnement (LAVUE, UMR 7218 CNRS) et à l’Université Paris-Est Créteil, LAB’URBA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p085"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 87,
+      "pdfEnd": 87,
+      "printedStart": 85,
+      "printedEnd": 85,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      257.36749267578125,
+      502.7086181640625,
+      266.58349609375
+    ]
+  },
+  {
+    "id": "person-e251c9068f4d",
+    "type": "author",
+    "label": "Mina Saïdi-Sharouz",
+    "preferredForm": "Mina Saïdi-Sharouz",
+    "givenName": "Mina",
+    "familyName": "Saïdi-Sharouz",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Enseignante en anthropologie et cinéma à l’École nationale supérieure d’architecture (ENSA) de Paris-La Villette, chercheuse au Laboratoire Architecture et Anthropologie (LAA) – Laboratoire Architecture Ville Urbanisme Environnement (LAVUE, UMR 7218 CNRS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p085"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 87,
+      "pdfEnd": 87,
+      "printedStart": 85,
+      "printedEnd": 85,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      336.27142333984375,
+      518.8999633789062,
+      345.4874267578125
+    ]
+  },
+  {
+    "id": "person-767a6b7d55dd",
+    "type": "author",
+    "label": "Xavier Lagurgue",
+    "preferredForm": "Xavier Lagurgue",
+    "givenName": "Xavier",
+    "familyName": "Lagurgue",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeur d’architecture à l’École nationale supérieure d’architecture de Paris-Val de Seine (ENSAPLV), Groupe d’études et de recherches Philosophie, Architecture, Urbain (GERPHAU) – Centre d’écologie et des sciences de la conservation (CESCO, UMR CNRS 7204, Muséum national d’histoire naturelle), associé agence XLGD",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 91,
+          "pdfEnd": 91,
+          "printedStart": 89,
+          "printedEnd": 89,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=91",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p089"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 91,
+      "pdfEnd": 91,
+      "printedStart": 89,
+      "printedEnd": 89,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=91",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      377.463623046875,
+      510.0357666015625,
+      386.67962646484375
+    ]
+  },
+  {
+    "id": "person-39b98182449d",
+    "type": "author",
+    "label": "Keith Zawistowski",
+    "preferredForm": "Keith Zawistowski",
+    "givenName": "Keith",
+    "familyName": "Zawistowski",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maître de conférences, architecte (Registered Architect [architecte agréé], États-Unis), École nationale supérieure d’architecture (ENSA) de Grenoble, Université Grenoble-Alpes, unité de recherche Architecture, environnement & cultures constructives (AE&CC), équipe CRAterre",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 96,
+          "pdfEnd": 96,
+          "printedStart": 94,
+          "printedEnd": 94,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p094"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 96,
+      "pdfEnd": 96,
+      "printedStart": 94,
+      "printedEnd": 94,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      79.35150146484375,
+      400.1636047363281,
+      136.06349182128906,
+      409.3796081542969
+    ]
+  },
+  {
+    "id": "person-c9fe7376dca9",
+    "type": "author",
+    "label": "Marie Zawistowski",
+    "preferredForm": "Marie Zawistowski",
+    "givenName": "Marie",
+    "familyName": "Zawistowski",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeure, architecte DPLG, École nationale supérieure d’architecture (ENSA) de Grenoble, Université Grenoble-Alpes, unité de recherche Architecture, environnement & cultures constructives (AE&CC), équipe CRAterre",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 96,
+          "pdfEnd": 96,
+          "printedStart": 94,
+          "printedEnd": 94,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p094"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 96,
+      "pdfEnd": 96,
+      "printedStart": 94,
+      "printedEnd": 94,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      78.11160278320312,
+      487.76751708984375,
+      136.06358337402344,
+      496.9835205078125
+    ]
+  },
+  {
+    "id": "person-fb70c91c233b",
+    "type": "author",
+    "label": "Maxime Bonnevie",
+    "preferredForm": "Maxime Bonnevie",
+    "givenName": "Maxime",
+    "familyName": "Bonnevie",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur général des Grands Ateliers Innovation Architecture (GAIA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 100,
+          "pdfEnd": 100,
+          "printedStart": 98,
+          "printedEnd": 98,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p098"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 100,
+      "pdfEnd": 100,
+      "printedStart": 98,
+      "printedEnd": 98,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      83.93569946289062,
+      502.3135986328125,
+      136.06370544433594,
+      511.52960205078125
+    ]
+  },
+  {
+    "id": "person-99f2a4330fdb",
+    "type": "author",
+    "label": "Valérie Wathier",
+    "preferredForm": "Valérie Wathier",
+    "givenName": "Valérie",
+    "familyName": "Wathier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chargée de mission, Direction générale de la démocratie culturelle, des enseignements et de la recherche, Sous- direction de l’enseignement supérieur et de la recherche en architecture et en paysage, Bureau de l’enseignement et de la recherche, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 100,
+          "pdfEnd": 100,
+          "printedStart": 98,
+          "printedEnd": 98,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p098"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 100,
+      "pdfEnd": 100,
+      "printedStart": 98,
+      "printedEnd": 98,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      87.5354995727539,
+      537.717529296875,
+      136.0642852783203,
+      546.9335327148438
+    ]
+  },
+  {
+    "id": "person-bbcd7afeec69",
+    "type": "author",
+    "label": "David Doukhan",
+    "preferredForm": "David Doukhan",
+    "givenName": "David",
+    "familyName": "Doukhan",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chercheur, Institut national de l’audiovisuel (INA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      90.15180206298828,
+      220.93450927734375,
+      136.06381225585938,
+      230.1505126953125
+    ]
+  },
+  {
+    "id": "person-95b555840a6a",
+    "type": "author",
+    "label": "Anissa-Claire Adgharouamane",
+    "preferredForm": "Anissa-Claire Adgharouamane",
+    "givenName": "Anissa-Claire",
+    "familyName": "Adgharouamane",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Documentaliste multimédia, INA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      93.70369720458984,
+      256.33843994140625,
+      137.4388885498047,
+      265.554443359375
+    ]
+  },
+  {
+    "id": "person-6cd4afc6816f",
+    "type": "author",
+    "label": "Marlène Coulomb-Gully",
+    "preferredForm": "Marlène Coulomb-Gully",
+    "givenName": "Marlène",
+    "familyName": "Coulomb-Gully",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeure émérite, Laboratoire d’études et de recherches appliquées en sciences sociales (LERASS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      61.34379959106445,
+      292.54229736328125,
+      136.2790069580078,
+      301.75830078125
+    ]
+  },
+  {
+    "id": "person-d45c7679e565",
+    "type": "author",
+    "label": "Simon Devauchelle",
+    "preferredForm": "Simon Devauchelle",
+    "givenName": "Simon",
+    "familyName": "Devauchelle",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Doctorant, INA – Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      76.91179656982422,
+      336.64630126953125,
+      136.06300354003906,
+      345.8623046875
+    ]
+  },
+  {
+    "id": "person-66be21419585",
+    "type": "author",
+    "label": "Benjamin Elie",
+    "preferredForm": "Benjamin Elie",
+    "givenName": "Benjamin",
+    "familyName": "Elie",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chercheur associé, University of Edinburgh, United Kingdom",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      94.35150146484375,
+      389.4502258300781,
+      136.06349182128906,
+      398.6662292480469
+    ]
+  },
+  {
+    "id": "person-6a749647de58",
+    "type": "author",
+    "label": "Antoine Laurent",
+    "preferredForm": "Antoine Laurent",
+    "givenName": "Antoine",
+    "familyName": "Laurent",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeur, Laboratoire d’informatique de l’Université du Mans (LIUM)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      85.15969848632812,
+      424.8542175292969,
+      136.30369567871094,
+      434.0702209472656
+    ]
+  },
+  {
+    "id": "person-799b24f6c8d1",
+    "type": "author",
+    "label": "Lucas Ondel Yang",
+    "preferredForm": "Lucas Ondel Yang",
+    "givenName": "Lucas",
+    "familyName": "Ondel Yang",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chercheur, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      82.12770080566406,
+      460.25811767578125,
+      136.06289672851562,
+      469.47412109375
+    ]
+  },
+  {
+    "id": "person-61c5d9e1a32b",
+    "type": "author",
+    "label": "Géraldine Poels",
+    "preferredForm": "Géraldine Poels",
+    "givenName": "Géraldine",
+    "familyName": "Poels",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Responsable du département Valorisation scientifique, INA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      85.57579803466797,
+      513.0621337890625,
+      136.06300354003906,
+      522.2781372070312
+    ]
+  },
+  {
+    "id": "person-f3757b6148f4",
+    "type": "author",
+    "label": "Albert Rilliard",
+    "preferredForm": "Albert Rilliard",
+    "givenName": "Albert",
+    "familyName": "Rilliard",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chercheur, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      88.35970306396484,
+      548.4660034179688,
+      136.06369018554688,
+      557.6820068359375
+    ]
+  },
+  {
+    "id": "person-948eeb0c074b",
+    "type": "author",
+    "label": "Marie Tahon",
+    "preferredForm": "Marie Tahon",
+    "givenName": "Marie",
+    "familyName": "Tahon",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Professeure, Laboratoire d’informatique de l’Université du Mans (LIUM)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      98.2874984741211,
+      601.2698974609375,
+      136.06349182128906,
+      610.4859008789062
+    ]
+  },
+  {
+    "id": "person-ade864868663",
+    "type": "author",
+    "label": "Rémi Uro",
+    "preferredForm": "Rémi Uro",
+    "givenName": "Rémi",
+    "familyName": "Uro",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Post-doctorant, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p104"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 106,
+      "printedStart": 104,
+      "printedEnd": 104,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      108.94349670410156,
+      636.6739501953125,
+      136.06349182128906,
+      645.8899536132812
+    ]
+  },
+  {
+    "id": "person-018b33336330",
+    "type": "author",
+    "label": "François Rastier",
+    "preferredForm": "François Rastier",
+    "givenName": "François",
+    "familyName": "Rastier",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur de recherche (honoraire) CNRS, Équipe textes, informatique, multilinguisme, Institut national des langues et civilisations orientales (INALCO)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 112,
+          "pdfEnd": 112,
+          "printedStart": 110,
+          "printedEnd": 110,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=112",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p110"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 112,
+      "pdfEnd": 112,
+      "printedStart": 110,
+      "printedEnd": 110,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=112",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      83.18379974365234,
+      298.01348876953125,
+      136.06300354003906,
+      307.2294921875
+    ]
+  },
+  {
+    "id": "person-cbcaf2634ae1",
+    "type": "author",
+    "label": "Astrid Guillaume",
+    "preferredForm": "Astrid Guillaume",
+    "givenName": "Astrid",
+    "familyName": "Guillaume",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maîtresse de conférences HDR, Sorbonne Université, Faculté des lettres, École doctorale 433 Concepts et langages, unité de recherche 4509 Sens, Texte, Informatique, Histoire (STIH), Présidente fondatrice de la Société française de zoosémiotique",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 115,
+          "pdfEnd": 115,
+          "printedStart": 113,
+          "printedEnd": 113,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=115",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p113"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 115,
+      "pdfEnd": 115,
+      "printedStart": 113,
+      "printedEnd": 113,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=115",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      377.463623046875,
+      512.5878295898438,
+      386.67962646484375
+    ]
+  },
+  {
+    "id": "person-5e852ba75fc5",
+    "type": "author",
+    "label": "Donato Severo",
+    "preferredForm": "Donato Severo",
+    "givenName": "Donato",
+    "familyName": "Severo",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Responsable scientifique de la chaire Archidessa, professeur HdR émérite, architecte, docteur en histoire de l’architecture, Université Paris 1 Panthéon-Sorbonne, École nationale supérieure d’architecture Paris-Val de Seine (ENSAPVS), chercheur au laboratoire Environnements numériques, cultures architecturales et urbaines (EVCAU)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p119"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 121,
+      "pdfEnd": 121,
+      "printedStart": 119,
+      "printedEnd": 119,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      343.4136047363281,
+      505.2926025390625,
+      352.6296081542969
+    ]
+  },
+  {
+    "id": "person-05e74fa9c7d7",
+    "type": "author",
+    "label": "Lila Bonneau",
+    "preferredForm": "Lila Bonneau",
+    "givenName": "Lila",
+    "familyName": "Bonneau",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Coordinatrice du comité de pilotage de la chaire Archidessa, enseignante- chercheuse, ENSAPVS, EVCAU, architecte (agence Maàpa)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p119"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 121,
+      "pdfEnd": 121,
+      "printedStart": 119,
+      "printedEnd": 119,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      448.4175109863281,
+      499.41180419921875,
+      457.6335144042969
+    ]
+  },
+  {
+    "id": "person-df55b82f99f9",
+    "type": "author",
+    "label": "Florent Paoli",
+    "preferredForm": "Florent Paoli",
+    "givenName": "Florent",
+    "familyName": "Paoli",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Membre du comité d’organisation de la chaire Archidessa, enseignant-chercheur, ENSAPVS, EVCAU, architecte (agence CAMPO architectures)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p119"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 121,
+      "pdfEnd": 121,
+      "printedStart": 119,
+      "printedEnd": 119,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      501.2215270996094,
+      501.1325988769531,
+      510.4375305175781
+    ]
+  },
+  {
+    "id": "person-069a504e6f18",
+    "type": "author",
+    "label": "Lisa Friedlander",
+    "preferredForm": "Lisa Friedlander",
+    "givenName": "Lisa",
+    "familyName": "Friedlander",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Coordinatrice scientifique chaire VULCA et Professeure des universités – Praticienne Hospitalière en Médecine Bucco-Dentaire, Institut Imagine/hôpital Necker-Enfants Malades, AP-HP",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p123"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 125,
+      "pdfEnd": 125,
+      "printedStart": 123,
+      "printedEnd": 123,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      490.963623046875,
+      510.97186279296875,
+      500.17962646484375
+    ]
+  },
+  {
+    "id": "person-131b939f33dd",
+    "type": "author",
+    "label": "Charlotte Jacquemot",
+    "preferredForm": "Charlotte Jacquemot",
+    "givenName": "Charlotte",
+    "familyName": "Jacquemot",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Coordinatrice scientifique chaire VULCA et directrice du Département d’études cognitives, École normale supérieure – Université Paris Sciences et Lettres (ENS-PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p123"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 125,
+      "pdfEnd": 125,
+      "printedStart": 123,
+      "printedEnd": 123,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      552.467529296875,
+      526.667724609375,
+      561.6835327148438
+    ]
+  },
+  {
+    "id": "person-6b1abb701b16",
+    "type": "author",
+    "label": "Sophie Larger",
+    "preferredForm": "Sophie Larger",
+    "givenName": "Sophie",
+    "familyName": "Larger",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Coordinatrice scientifique chaire VULCA, responsable du groupe de recherche Symbiose EnsadLab, enseignante design, designer, École des Arts Décoratifs – PSL",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p123"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 125,
+      "pdfEnd": 125,
+      "printedStart": 123,
+      "printedEnd": 123,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      613.9714965820312,
+      503.1318054199219,
+      623.1875
+    ]
+  },
+  {
+    "id": "person-87d4d986f1ab",
+    "type": "author",
+    "label": "Olaf Avenati",
+    "preferredForm": "Olaf Avenati",
+    "givenName": "Olaf",
+    "familyName": "Avenati",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Designer graphique, enseignant et chercheur à l’École supérieure d’art et de design (ÉSAD) de Reims, membre associé du cluster d’excellence Matters of Activity. Image Space Material/ Humboldt-Universität zu Berlin",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 130,
+          "pdfEnd": 130,
+          "printedStart": 128,
+          "printedEnd": 128,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=130",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p128"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 130,
+      "pdfEnd": 130,
+      "printedStart": 128,
+      "printedEnd": 128,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=130",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      97.81539916992188,
+      422.8636169433594,
+      136.06341552734375,
+      432.0796203613281
+    ]
+  },
+  {
+    "id": "person-b7dcfe1476cd",
+    "type": "author",
+    "label": "Emmanuel Mahé",
+    "preferredForm": "Emmanuel Mahé",
+    "givenName": "Emmanuel",
+    "familyName": "Mahé",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur de la recherche de l’École des Arts Décoratifs (ENSAD) – Université Paris Sciences et Lettres (PSL), directeur du laboratoire SACRe, EA 7410",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p132"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 134,
+      "pdfEnd": 134,
+      "printedStart": 132,
+      "printedEnd": 132,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      87.35169982910156,
+      422.8636169433594,
+      136.06289672851562,
+      432.0796203613281
+    ]
+  },
+  {
+    "id": "person-05a13f1d7456",
+    "type": "author",
+    "label": "Axel Belin",
+    "preferredForm": "Axel Belin",
+    "givenName": "Axel",
+    "familyName": "Belin",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Doctorant, EnsadLab, École des Arts Décoratifs-PSL, SACRe EA 7410",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p132"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 134,
+      "pdfEnd": 134,
+      "printedStart": 132,
+      "printedEnd": 132,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      104.6792984008789,
+      475.6675109863281,
+      136.06329345703125,
+      484.8835144042969
+    ]
+  },
+  {
+    "id": "person-7942959bf479",
+    "type": "author",
+    "label": "Salomé Gobbi",
+    "preferredForm": "Salomé Gobbi",
+    "givenName": "Salomé",
+    "familyName": "Gobbi",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Doctorante, École des Mines – PSL, Centre de robotique Mines-Paris Tech (CAOR), ED 621 Ingénierie des systèmes, matériaux, mécanique, énergétique (ISMME)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p132"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 134,
+      "pdfEnd": 134,
+      "printedStart": 132,
+      "printedEnd": 132,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      94.38349914550781,
+      511.0714111328125,
+      136.06349182128906,
+      520.2874145507812
+    ]
+  },
+  {
+    "id": "person-eda7a7ccfa74",
+    "type": "author",
+    "label": "Ondine Simonot-Bérenger",
+    "preferredForm": "Ondine Simonot-Bérenger",
+    "givenName": "Ondine",
+    "familyName": "Simonot-Bérenger",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Doctorante SACRe, Laboratoire de neurosciences cognitives et computationnelles (LNC2 – INSERM U960)/laboratoire SACRe (EA7410), École normale supérieure (ENS)- Université Paris Sciences et Lettres (PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 138,
+          "pdfEnd": 138,
+          "printedStart": 136,
+          "printedEnd": 136,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=138",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p136"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 138,
+      "pdfEnd": 138,
+      "printedStart": 136,
+      "printedEnd": 136,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=138",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      56.27220153808594,
+      434.213623046875,
+      136.06338500976562,
+      443.42962646484375
+    ]
+  },
+  {
+    "id": "person-c4431ae9216b",
+    "type": "author",
+    "label": "Nadine Guinefoleau",
+    "preferredForm": "Nadine Guinefoleau",
+    "givenName": "Nadine",
+    "familyName": "Guinefoleau",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directrice artistique, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p143"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 145,
+      "pdfEnd": 145,
+      "printedStart": 143,
+      "printedEnd": 143,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      366.1136169433594,
+      519.955810546875,
+      375.3296203613281
+    ]
+  },
+  {
+    "id": "person-576d3d3b4674",
+    "type": "author",
+    "label": "Chloé Moreau",
+    "preferredForm": "Chloé Moreau",
+    "givenName": "Chloé",
+    "familyName": "Moreau",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Coordinatrice du projet Alphabet de Feu, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p143"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 145,
+      "pdfEnd": 145,
+      "printedStart": 143,
+      "printedEnd": 143,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      401.51751708984375,
+      502.7237854003906,
+      410.7335205078125
+    ]
+  },
+  {
+    "id": "person-cb0b4db57c25",
+    "type": "author",
+    "label": "Ulrich Brunet",
+    "preferredForm": "Ulrich Brunet",
+    "givenName": "Ulrich",
+    "familyName": "Brunet",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur de production, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p143"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 145,
+      "pdfEnd": 145,
+      "printedStart": 143,
+      "printedEnd": 143,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      436.9214172363281,
+      503.6197814941406,
+      446.1374206542969
+    ]
+  },
+  {
+    "id": "person-37ccb6a82d69",
+    "type": "author",
+    "label": "Vincent Robin",
+    "preferredForm": "Vincent Robin",
+    "givenName": "Vincent",
+    "familyName": "Robin",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Maître de conférences, Institut Pprime (UPR 3346 CNRS), École nationale supérieure de mécanique et d’aérotechnique (ENSMA), Université de Poitiers",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p143"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 145,
+      "pdfEnd": 145,
+      "printedStart": 143,
+      "printedEnd": 143,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      472.3254089355469,
+      502.2926330566406,
+      481.5414123535156
+    ]
+  },
+  {
+    "id": "person-e89f4a432895",
+    "type": "author",
+    "label": "Bruno Lobé",
+    "preferredForm": "Bruno Lobé",
+    "givenName": "Bruno",
+    "familyName": "Lobé",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Directeur du Manège, scène nationale de Reims",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p147"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 149,
+      "pdfEnd": 149,
+      "printedStart": 147,
+      "printedEnd": 147,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      400.1636047363281,
+      494.5805969238281,
+      409.3796081542969
+    ]
+  },
+  {
+    "id": "person-2632dfb99625",
+    "type": "author",
+    "label": "Jérôme Marin",
+    "preferredForm": "Jérôme Marin",
+    "givenName": "Jérôme",
+    "familyName": "Marin",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Cabarettiste",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p147"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 149,
+      "pdfEnd": 149,
+      "printedStart": 147,
+      "printedEnd": 147,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      435.5675048828125,
+      501.4046325683594,
+      444.78350830078125
+    ]
+  },
+  {
+    "id": "person-bdebf71c95e1",
+    "type": "author",
+    "label": "Camille Paillet",
+    "preferredForm": "Camille Paillet",
+    "givenName": "Camille",
+    "familyName": "Paillet",
+    "variants": [],
+    "affiliations": [
+      {
+        "literal": "Chercheuse associée, Centre d’histoire sociale des mondes contemporains (CHS), Université Paris 1 Panthéon- Sorbonne/CNRS campus Condorcet",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "contributions": [
+      "CR149-p147"
+    ],
+    "externalIdentifiers": {},
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 149,
+      "pdfEnd": 149,
+      "printedStart": 147,
+      "printedEnd": 147,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "bylineBox": [
+      459.21258544921875,
+      462.2715148925781,
+      506.3485412597656,
+      471.4875183105469
+    ]
+  }
+]

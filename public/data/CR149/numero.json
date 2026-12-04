@@ -1,0 +1,23 @@
+{
+  "id": "CR149",
+  "number": 149,
+  "title": "La recherche indisciplinée",
+  "date": "automne-hiver 2025",
+  "publisher": "Ministère de la Culture",
+  "pdfPages": 156,
+  "printedPageOffset": 2,
+  "printedRange": [
+    1,
+    152
+  ],
+  "pdf": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4",
+  "officialPage": "https://www.culture.gouv.fr/thematiques/enseignement-superieur-et-recherche/la-revue-culture-et-recherche/la-recherche-indisciplinee",
+  "sourceSha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56",
+  "cover": "assets/couvertures/CR149.webp",
+  "coverCredit": "Cygnes, animaux liminaires et sentients, bois de Vincennes, septembre 2020 © Astrid Guillaume",
+  "coverAuthorization": {
+    "basis": "Déclaration du commanditaire en qualité de directeur de la publication et de la collection, Ministère de la Culture, dans la conversation du 4 décembre 2026.",
+    "scope": "Affichage de la couverture, animation de fragmentation et hébergement GitHub Pages demandés explicitement dans la question préalable.",
+    "licence": "Autorisation pour ce projet ; aucune licence de réutilisation générale des photographies inférée."
+  }
+}

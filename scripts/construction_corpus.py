@@ -1,0 +1,120 @@
+import json, re, hashlib, unicodedata, collections
+from pathlib import Path
+from editorial import BIB, PARTS, SUMMARIES
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'public/data/CR149'; OUT.mkdir(parents=True,exist_ok=True)
+PAGES=json.loads((ROOT/'private/extraction/pages.json').read_text(encoding='utf-8'))
+META=json.loads((ROOT/'private/extraction/metadata.json').read_text(encoding='utf-8'))
+PDF='https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4'
+LANDING='https://www.culture.gouv.fr/thematiques/enseignement-superieur-et-recherche/la-revue-culture-et-recherche/la-recherche-indisciplinee'
+def norm(s):
+    s=re.sub(r'\u00ad\s*','',s)
+    s=re.sub(r'([-‑])\s*\n\s*',r'\1',s).replace('‑','-').replace('’',"'").replace('–','-').replace('—','-')
+    return re.sub(r'\s+',' ',''.join(c for c in unicodedata.normalize('NFD',s) if unicodedata.category(c)!='Mn')).lower().strip()
+def clean(s):return re.sub(r'\s+',' ',s.replace('\u00ad\n','').replace('\u00ad','')).strip()
+def uid(kind,s):return kind+'-'+hashlib.sha256(norm(s).encode()).hexdigest()[:12]
+def write(name,obj): (OUT/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8')
+def source(page,end=None):return {'document':'CR149','pdfStart':page+2,'pdfEnd':(end or page)+2,'printedStart':page,'printedEnd':end or page,'url':PDF+'#page='+str(page+2),'sha256':META['sha256']}
+for p in PAGES:p['_normalized']=norm(p['text'])
+
+# Les listes sont des vocabulaires locaux ; aucune autorité externe n'est supposée.
+LEX={
+'discipline':[
+('Architecture',['architecture']),('Design',['design']),('Droit',['droit']),('Histoire',['histoire']),('Archivistique',['archivistique','archivistes']),('Muséologie',['muséologie']),('Sciences de l’information et de la communication',['sciences de l’information et de la communication']),('Sciences du langage',['sciences du langage','linguistique']),('Sciences de l’éducation',['sciences de l’éducation']),('Neurosciences',['neurosciences']),('Anthropologie',['anthropologie','anthropologues']),('Sociologie',['sociologie','sociologues']),('Écologie',['écologie']),('Informatique',['informatique']),('Psychologie',['psychologie']),('Histoire de l’art',['histoire de l’art']),('Ethnologie',['ethnologie']),('Phonétique',['phonétique']),('Acoustique',['acoustique']),('Sciences cognitives',['sciences cognitives']),('Études théâtrales',['études théâtrales']),('Physique',['physique']),('Chimie',['chimie']),('Urbanisme',['urbanisme','études urbaines']),('Archéologie',['archéologie']),('Philosophie',['philosophie']),('Médecine',['médecine']),('Cinéma',['cinéma']),('Arts plastiques',['arts plastiques'])],
+'concept':[
+('Recherche-création',['recherche-création','recherche‑création']),('Interdisciplinarité',['interdisciplinarité','interdisciplinaire']),('Indisciplinarité',['indisciplinarité','indisciplinaire','indisciplinée']),('Transdisciplinarité',['transdisciplinarité','transdisciplinaire']),('Design textile',['design textile']),('Matérialité',['matérialité']),('Savoirs situés',['savoirs situés','connaissances situées']),('Connaissances tacites',['tacite']),('Patrimoine culturel immatériel',['patrimoine culturel immatériel']),('Archives participatives',['archives « participatives »','archives participatives','collecte participative']),('Métadonnées',['métadonnées']),('Données liées',['données liées']),('Patrimoine',['patrimoine','patrimonial']),('Écritures alternatives',['écritures alternatives']),('Médiation scientifique',['médiation scientifique','médiations scientifiques']),('Science ouverte',['science ouverte']),('Résilience',['résilience']),('Changement climatique',['changement climatique','changements climatiques','dérèglement climatique','risques climatiques']),('Ruralités',['rural','ruralités']),('Paysage',['paysage','paysagère']),('Coopération',['coopération','coopérations']),('Corps et mouvement',['corps','mouvement']),('Éducation artistique et culturelle',['éducation artistique et culturelle']),('Expérience sensible',['sensible']),('Apprentissage expérientiel',['apprentissage expérientiel','expérientiel','expérientielle']),('Vulnérabilités',['vulnérabilité','vulnérabilités']),('Capabilités',['capabilité','capabilités']),('Santé',['santé']),('Soin',['soin','care']),('Neuroplasticité',['neuroplasticité']),('Zoosémiotique',['zoosémiotique']),('Sentience',['sentience','sentients']),('Émotions',['émotions','émotionnelles']),('Performance',['performance','performatif','performatives']),('Cabaret',['cabaret']),('Combustion',['combustion']),('Voix',['voix']),('Genre',['genre']),('Intelligence artificielle',['intelligence artificielle']),('Droit d’auteur',['droit d’auteur']),('Authenticité',['authenticité']),('Conservation-restauration',['restauration']),('Sérendipité',['sérendipité']),('Réflexivité',['réflexivité','réflexive']),('Habitabilité',['habitabilité']),('Muséobanque',['muséobanque','muséobanques']),('Frontières disciplinaires',['frontières disciplinaires'])],
+'method':[
+('Méthodes mixtes',['méthodes mixtes','approche mixte']),('Ateliers participatifs',['ateliers participatifs']),('Analyse des réseaux',['analyse des réseaux','théorie des graphes']),('Observation participante',['observation participante']),('Photographie en pose longue',['pose longue','longues expositions']),('Critique documentaire',['critique documentaire']),('Réconciliation de données',['réconciliation','réconcilier']),
+('Recherche par le design',['recherche par le design']),('Recherche-action',['recherche-action']),('Recherche participative',['recherche participative']),('Enquête ethnographique',['enquête ethnographique']),('Observation',['observation']),('Entretiens',['entretiens individuels','entretiens','entretien']),('Atelier-laboratoire',['atelier-laboratoire','ateliers-laboratoires']),('Coconstruction',['coconstruction','coconstruire']),('Enquête-collecte',['enquête-collecte']),('Recherche filmique',['exploration filmique','filmique']),('Designbuild',['designbuild']),('Expérimentation à l’échelle 1',['échelle 1','échelle  1','échelle réelle']),('Analyse diachronique',['diachronique']),('Diarisation',['diarization','diarisation']),('Modélisation',['modélisation','modélisations']),('Arpentage',['arpentage']),('Expérimentation matérielle',['expérimentation','expérimentations']),('Résidence de recherche',['résidence de recherche','résidence de recherche'])],
+'project':[
+('La photographie et le droit, perspectives contemporaines et historiques',['La photographie et le droit, perspectives contemporaines et historiques']),('Les petites affiches',['Les petites affiches']),('Garance',['Garance']),('Buridan',['Buridan']),('ArchiSport',['ArchiSport']),('Croquette',['Croquette']),('Laterality',['Laterality']),('LangPrimate',['LangPrimate']),('BABONTO',['BABONTO']),('Primavoice',['Primavoice']),('DYSTAC-MAP',['DYSTAC-MAP']),('Anchoring Foreign Language Learning (AnchorFL)',['AnchorFL']),('ODYSSEE',['ODYSSEE']),('COUDRIER',['COUDRIER']),('Co//ectif',['Co//ectif']),('FRESH',['FRESH','Film et recherche en sciences humaines']),('Science avec et pour la société (SAPS)',['SAPS']),('PNR ICCARE',['PNR ICCARE']),('BAUM',['BAUM']),('Frugacité',['Frugacité']),('Invites architecturales',['Invites architecturales']),('Ghost Lab',['Ghost Lab']),('Archi-Folies',['Archi-Folies']),('amàRéno',['amàRéno']),('ExpLearn',['ExpLearn']),('Peaux éthiques du corps',['Peaux éthiques du corps']),('Dr Tamed Cloud',['Dr Tamed Cloud']),('Figurer',['Figurer']),('EDITH',['EDITH']),('FaceWorld',['FaceWorld']),('VECTer',['VECTer']),('ArCANe',['ArCANe']),('Fugu',['Fugu']),('Écrire pour faire (sur)face',['Écrire pour faire (sur)face']),('Plasmart',['Plasmart']),
+('MAESTRO',['MAESTRO']),('ORESM',['ORESM']),('Archiver les récits d’objets',['Archiver les récits d’objets']),('Grande Collecte des archives du sport',['Grande Collecte des archives du sport']),('Danse en milieu scolaire',['Danse en milieu scolaire']),('Perspectives rurales',['Perspectives rurales']),('SECreTOUR',['SECreTOUR']),('MuseoGR',['MuseoGR']),('RETRACE',['RETRACE']),('Forger',['Forger']),('SCAENA',['SCAENA']),('Beauviatech',['Beauviatech']),('Penser l’urbain par l’image',['Penser l’urbain par l’image']),('Gender Equality Monitor (GEM)',['Gender Equality Monitor','projet GEM']),('Archidessa',['Archidessa']),('VULCA',['VULCA']),('Brain Roads',['Brain Roads']),('SACRe',['SACRe']),('Alphabet de Feu',['Alphabet de Feu'])],
+'institution':[
+('Ministère de la Culture',['ministère de la Culture']),('CNRS',['CNRS']),('EnsadLab',['EnsadLab']),('École des Arts Décoratifs – PSL',['École des Arts Décoratifs','École des arts décoratifs','Arts Décoratifs-PSL','ENSAD']),('Université Paris Sciences et Lettres (PSL)',['PSL','Paris Sciences et Lettres']),('Soft Matters',['Soft Matters']),('Université Grenoble-Alpes',['Université Grenoble-Alpes','UGA']),('Institut des sciences sociales du politique (ISP)',['Institut des sciences sociales du politique','ISP']),('Université Paris 8',['Université Paris 8','Université Paris-8','Université Paris-8']),('LaM',['LaM']),('Université de Tours',['université de Tours']),('Centre tourangeau d’histoire et d’étude des sources (CeTHiS)',['CeTHiS']),('Archives nationales de France',['Archives nationales','AnF']),('Bibliothèque interuniversitaire de la Sorbonne',['Bibliothèque interuniversitaire de la Sorbonne','BIS']),('Université Paris 1 Panthéon-Sorbonne',['Université Paris 1','Université Paris 1']),('Université Rennes 2',['Université Rennes 2','Université Rennes 2']),('Institut universitaire de France',['Institut universitaire de France','IUF']),('Université de Luxembourg',['Université de Luxembourg']),('Centre pour l’histoire contemporaine et digitale (C2DH)',['C2DH']),('Université Paris Lumières',['Université Paris Lumières']),('EUR ArTeC',['EUR ArTeC']),('Maisons de la sagesse-Traduire',['Maisons de la sagesse-Traduire']),('Musée Théodore-Monod',['Musée Théodore-Monod']),('Sciences Po Paris',['Sciences Po Paris']),('Centre de sociologie des organisations (CSO)',['CSO']),('Université Paris Nanterre',['Université Paris Nanterre']),('IDHES',['IDHES']),('Agence nationale de la recherche (ANR)',['Agence nationale de la recherche','Agence nationale de recherche','ANR']),('Direction générale de la création artistique (DGCA)',['DGCA','Direction générale de la création artistique']),('Université Paris-Est Créteil',['Université Paris-Est Créteil','UPEC']),('LIRTES',['LIRTES']),('Villes Innovations',['Villes Innovations']),('PACTE',['PACTE']),('LUCAS',['LUCAS']),('Culture·Co',['Culture·Co']),('Bureau des Possibles',['Bureau des Possibles']),('ENSA de Saint-Étienne',['ENSA de Saint-Étienne','(ENSA) de Saint-Étienne']),('BIBRACTE EPCC',['BIBRACTE EPCC','Bibracte']),('Université de Lorraine',['Université de Lorraine']),('Centre de recherches sur les médiations',['Centre de recherches sur les médiations']),('Université de la Sarre',['Université de la Sarre']),('EHESS',['EHESS','École des hautes études en sciences sociales']),('Salagon',['Salagon']),('CEARC',['CEARC']),('Université Paris-Saclay',['Université Paris-Saclay']),('Université de Versailles Saint-Quentin-en-Yvelines',['Université de Versailles Saint-Quentin-en-Yvelines']),('Belmont Forum',['Belmont Forum']),('MSH Ange-Guépin',['Ange-Guépin']),('Huma-Num Loire',['Huma-Num Loire']),('CRENAU',['CRENAU']),('Nantes Université',['Nantes Université']),('ENSA de Nantes',['ENSA de Nantes','École nationale supérieure d’architecture de Nantes','ENSAN']),('MUCEM',['MUCEM']),('AAU',['AAU','Ambiances Architectures Urbanités']),('CRESSON',['CRESSON']),('ENSA de Grenoble',['ENSA de Grenoble','(ENSA) de Grenoble','école d’architecture de Grenoble']),('Fabrique des écritures ethnographiques',['Fabrique des écritures ethnographiques']),('Centre Norbert Elias',['Centre Norbert Elias']),('LITT&ARTS',['LITT&ARTS','Litt&Arts']),('Cinémathèque de Grenoble',['Cinémathèque de Grenoble']),('LAREP',['LAREP']),('École nationale supérieure de paysage',['École nationale supérieure de paysage']),('LAVUE',['LAVUE']),('LAB’URBA',['LAB’URBA']),('ENSA de Paris-La Villette',['ENSA de Paris-La Villette','(ENSA) de Paris-La Villette']),('GERPHAU',['GERPHAU']),('CESCO',['CESCO']),('Muséum national d’histoire naturelle',['Muséum national d’histoire naturelle','MnHn']),('ENSAECO',['ENSAECO']),('CRAterre',['CRAterre']),('AE&CC',['AE&CC']),('Grands Ateliers Innovation Architecture (GAIA)',['Grands Ateliers','GAIA']),('Institut national de l’audiovisuel (INA)',['INA','Institut national de l’audiovisuel']),('LERASS',['LERASS']),('LISN',['LISN']),('University of Edinburgh',['University of Edinburgh']),('LIUM',['LIUM']),('INALCO',['INALCO']),('Sorbonne Université',['Sorbonne Université']),('Société française de zoosémiotique',['Société française de zoosémiotique']),('STIH',['STIH']),('ENSA Paris-Val de Seine',['ENSAPVS','ENSAPLV','École nationale supérieure d’architecture Paris-Val de Seine','École nationale supérieure d’architecture de Paris-Val de Seine']),('EVCAU',['EVCAU']),('Assistance publique-Hôpitaux de Paris (AP-HP)',['AP-HP','Assistance publique-Hôpitaux de Paris']),('Institut Imagine',['Institut Imagine']),('École normale supérieure – PSL',['ENS-PSL','École normale supérieure','(ENS)']),('Symbiose',['Symbiose']),('ÉSAD de Reims',['ÉSAD de Reims','(ÉSAD) de Reims']),('Humboldt-Universität zu Berlin',['Humboldt-Universität zu Berlin']),('Matters of Activity',['Matters of Activity']),('Charité – Universitätsmedizin Berlin',['Universitätsmedizin Berlin']),('Télécom SudParis',['Télécom SudParis']),('Weißensee Kunsthochschule Berlin',['Weißensee Kunsthochschule Berlin']),('SACRe',['SACRe']),('École des Mines – PSL',['École des Mines','Mines-Paris Tech']),('CAOR',['CAOR']),('LNC2',['LNC2']),('Compagnie Carabosse',['compagnie Carabosse','Carabosse']),('Institut Pprime',['Institut Pprime','laboratoire Pprime']),('ENSMA',['ENSMA']),('Université de Poitiers',['Université de Poitiers']),('Le Manège, scène nationale de Reims',['Manège']),('Centre d’histoire sociale des mondes contemporains (CHS)',['CHS','Centre d’histoire sociale des mondes contemporains'])]
+}
+
+def byline(page,name,next_names):
+    ls=page['lines']; n=norm(name).upper(); hit=None
+    for i,line in enumerate(ls):
+        joined=clean(' '.join(x['text'] for x in ls[i:i+2]))
+        if norm(line['text'])==norm(name) or norm(joined)==norm(name): hit=i; break
+    if hit is None:return '',[]
+    line=ls[hit]; x=(line['bbox'][0]+line['bbox'][2])/2; y=line['bbox'][3]
+    if norm(line['text'])!=norm(name):y=ls[hit+1]['bbox'][3]
+    cutoff=min([l['bbox'][1] for l in ls if l['bbox'][1]>y and abs((l['bbox'][0]+l['bbox'][2])/2-x)<90 and any(norm(l['text'])==norm(other) or norm(l['text'])==norm(other.split()[0]) for other in next_names)]+[800])
+    col=[l for l in ls if abs((l['bbox'][0]+l['bbox'][2])/2-x)<90 and y-1<=l['bbox'][1]<cutoff and abs(l['size']-7)<0.2]
+    col.sort(key=lambda l:l['bbox'][1]); arr=[]; prev=y
+    for l in col:
+        t=l['text'].strip()
+        if l['bbox'][1]-prev>19:break
+        if any(norm(t)==norm(other) or norm(t)==norm(other.split()[0]) for other in next_names):break
+        if t.startswith(('©','*')) or re.match(r'^\d+\.',t):break
+        if t.startswith('Les autrices remercient'):break
+        if t:arr.append(t)
+        prev=l['bbox'][3]
+    return clean(' '.join(arr)),line['bbox']
+
+nodes=[{'id':'CR149','type':'issue','label':'149','title':'La recherche indisciplinée','status':'attested','source':source(1,152)}]
+parts=[]
+for i,(label,title,start,end,color) in enumerate(PARTS,1):
+    part={'id':f'CR149-part-{i}','type':'part','label':label,'title':title,'printedStart':start,'printedEnd':end,'color':color,'status':'attested','source':source(start,end)}
+    parts.append(part);nodes.append(part)
+articles=[];authors=[];edges=[]; refs={k:{} for k in LEX}
+def edge(a,b,typ,src,status='attested',why='',evidence=None):
+    e={'id':uid('relation',a+'|'+b+'|'+typ),'source':a,'target':b,'type':typ,'status':status,'justification':why,'documentSource':src,'production':'extraction contrôlée' if status=='attested' else 'indexation IA / repérage lexical','validation':{'reviewer':None,'date':None}}
+    if evidence:e['evidence']=evidence
+    edges.append(e)
+for part in parts:edge('CR149',part['id'],'CONTIENT',part['source'],why='Partie attestée au sommaire imprimé pages 2–3 et par les pages d’ouverture.')
+for start,end,part,title,names in BIB:
+    aid=f'CR149-p{start:03}'; src=source(start,end); names=names.split('|')
+    pp=PAGES[start+1:end+2]; text='\n'.join(p['text'] for p in pp)
+    article={'id':aid,'type':'contribution','label':title,'title':title,'subtitle':None,'documentType':'Éditorial' if start==1 else 'Préface' if start==4 else 'Entretien' if start in [18,78,98] else 'Encadré' if start in [32,44] else 'Article','part':part,'issue':'CR149','date':'automne-hiver 2025','printedStart':start,'printedEnd':end,'pdfStart':start+2,'pdfEnd':end+2,'source':src,'status':'attested','analysisStatus':'proposed','summary':SUMMARIES[start],'summaryProduction':'Résumé documentaire généré par IA, à valider humainement','authors':[],'affiliations':[],'concepts':[],'disciplines':[],'institutions':[],'projects':[],'methods':[],'mainSubject':title,'secondarySubjects':[],'notes':{'sourcePages':[p['pdf'] for p in pp if any(re.match(r'^\d+\.\s',l['text']) for l in p['lines'])],'extraction':'Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral.'},'bibliography':{'sourcePages':[p['pdf'] for p in pp if re.search('bibliograph',p['text'],re.I)],'status':'Repérage automatique, à contrôler'},'illustrations':{'sourcePages':[p['pdf'] for p in pp if any('©' in l['text'] for l in p['lines'])],'status':'Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée.'},'existingAbstract':{'sourcePages':[start+2] if start not in [1,4,28,32,44] else [],'note':'Chapeau éditorial à consulter dans le PDF, non reproduit.'}}
+    for name in names:
+        authorid=uid('person',name)
+        aff,bbox=byline(PAGES[start+1],name,[n for n in names if n!=name])
+        if name=='Naomi Peres':aff='Directrice générale de la démocratie culturelle, des enseignements et de la recherche'
+        author={'id':authorid,'type':'author','label':name,'preferredForm':name,'givenName':name.split()[0],'familyName':' '.join(name.split()[1:]),'variants':[],'affiliations':[{'literal':aff,'source':source(start),'status':'attested'}] if aff else [],'contributions':[aid],'externalIdentifiers':{},'status':'attested','source':source(start),'bylineBox':bbox}
+        authors.append(author);article['authors'].append(authorid)
+        if aff:article['affiliations'].append({'author':authorid,'literal':aff,'source':source(start),'status':'attested'})
+        edge(aid,authorid,'A_POUR_AUTEUR',source(start),why='Signature de la contribution et entrée du sommaire imprimé pages 2–3.')
+    for kind,terms in LEX.items():
+        field={'concept':'concepts','discipline':'disciplines','institution':'institutions','project':'projects','method':'methods'}[kind]
+        for label,aliases in terms:
+            hits=[]
+            for p in pp:
+                nt=p['_normalized']
+                if any(re.search(r'(?<!\w)'+re.escape(norm(alias))+r'(?!\w)',nt) for alias in aliases):hits.append(p)
+            if not hits:continue
+            entid=uid(kind,label)
+            if entid not in refs[kind]:refs[kind][entid]={'id':entid,'type':kind,'label':label,'variants':aliases,'externalIdentifiers':{},'authorityStatus':'Vocabulaire local ; aucun alignement RAMEAU vérifié','status':'attested' if kind in ['institution','project'] else 'proposed','contributions':[],'sources':[]}
+            ent=refs[kind][entid];ent['contributions'].append(aid); ent['sources'].extend([source(p['pdf']-2) for p in hits])
+            article[field].append(entid)
+            first=hits[0]; np=norm(first['text']); matched=next(alias for alias in aliases if re.search(r'(?<!\w)'+re.escape(norm(alias))+r'(?!\w)',np))
+            esrc=source(first['pdf']-2)
+            typ={'concept':'TRAITE_DE','discipline':'MOBILISE_DISCIPLINE','institution':'MENTIONNE_INSTITUTION','project':'PRESENTE_PROJET','method':'DECRIT_METHODE'}[kind]
+            status='attested' if kind=='institution' else 'proposed'
+            edge(aid,entid,typ,esrc,status,why=f'Occurrence de « {matched} » dans cette contribution. '+('Mention uniquement ; ne prouve ni affiliation ni collaboration.' if kind=='institution' else 'Proposition d’indexation : pertinence analytique à confirmer, une occurrence peut relever d’une note ou référence.'),evidence={'term':matched,'pdfPage':first['pdf']})
+            if kind=='institution':
+                for a in authors[-len(names):]:
+                    if a['affiliations'] and any(re.search(r'(?<!\w)'+re.escape(norm(alias))+r'(?!\w)',norm(a['affiliations'][0]['literal'])) for alias in aliases):
+                        edge(a['id'],entid,'EST_AFFILIE_A',source(start),why='Organisme nommé dans la signature de l’auteur ; affiliation telle que publiée en 2025.',evidence={'literal':a['affiliations'][0]['literal'],'pdfPage':start+2})
+    article['secondarySubjects']=article['concepts'][:6]
+    articles.append(article);nodes.append({**article,'summary':article['summary']})
+    edge(parts[part-1]['id'] if part else 'CR149',aid,'CONTIENT',src,why='Rattachement éditorial attesté par le sommaire et les bornes des contributions ; pagination PDF = pagination imprimée + 2.')
+nodes+=authors
+for entities in refs.values():nodes+=list(entities.values())
+inventory=[]
+for p in PAGES:
+    n=p['pdf']; printed=n-2 if 3<=n<=154 else None
+    arts=[a['id'] for a in articles if a['pdfStart']<=n<=a['pdfEnd']]
+    typ='contribution' if arts else 'couverture' if n==1 else 'blanche' if not p['text'].strip() else 'sommaire' if n in [4,5] else 'ouverture de partie' if n in [8,9,40,41,70,71,110,111] else 'collection' if n in [152,153] else 'comité éditorial' if n==154 else 'présentation de la revue / colophon' if n in [155,156] else 'hors sommaire à contrôler'
+    inventory.append({'pdfPage':n,'printedPage':printed,'type':typ,'contributions':arts,'textCharacters':len(p['text']),'hasImagesOrCredits':bool('©' in p['text'])})
+numero={'id':'CR149','number':149,'title':'La recherche indisciplinée','date':'automne-hiver 2025','publisher':'Ministère de la Culture','pdfPages':156,'printedPageOffset':2,'printedRange':[1,152],'pdf':PDF,'officialPage':LANDING,'sourceSha256':META['sha256'],'cover':'assets/couvertures/CR149.webp','coverCredit':'Cygnes, animaux liminaires et sentients, bois de Vincennes, septembre 2020 © Astrid Guillaume','coverAuthorization':{'basis':'Déclaration du commanditaire en qualité de directeur de la publication et de la collection, Ministère de la Culture, dans la conversation du 4 décembre 2026.','scope':'Affichage de la couverture, animation de fragmentation et hébergement GitHub Pages demandés explicitement dans la question préalable.','licence':'Autorisation pour ce projet ; aucune licence de réutilisation générale des photographies inférée.'}}
+write('numero',numero);write('parties',parts);write('articles',articles);write('auteurs',authors)
+for kind,name in [('concept','concepts'),('discipline','disciplines'),('institution','institutions'),('project','projets'),('method','methodes')]:write(name,list(refs[kind].values()))
+write('graph',{'nodes':nodes,'edges':edges});write('inventaire-pages',inventory)
+corpus={'schemaVersion':'1.0','numero':numero,'parts':parts,'articles':articles,'authors':authors,'entities':{k:list(v.values()) for k,v in refs.items()},'graph':{'nodes':nodes,'edges':edges},'pageInventory':inventory,'validationLog':[]}
+write('corpus',corpus)
+(ROOT/'public/data/collection.json').write_text(json.dumps([{'id':'CR149','number':149,'title':numero['title'],'date':numero['date'],'corpus':'data/CR149/corpus.json'}],ensure_ascii=False,indent=2),encoding='utf-8')
+print('Corpus généré :',len(articles),'unités éditoriales,',len(authors),'signatures,',len(nodes),'nœuds,',len(edges),'relations.')

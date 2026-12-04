@@ -1,0 +1,78 @@
+[
+  {
+    "id": "CR149-part-1",
+    "type": "part",
+    "label": "Hybridations",
+    "title": "Dialoguer en hybridant disciplines et méthodologies",
+    "printedStart": 6,
+    "printedEnd": 37,
+    "color": "#0063CB",
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 8,
+      "pdfEnd": 39,
+      "printedStart": 6,
+      "printedEnd": 37,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=8",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    }
+  },
+  {
+    "id": "CR149-part-2",
+    "type": "part",
+    "label": "Territoires",
+    "title": "Faire corps avec les territoires : une mise en mouvement des frontières",
+    "printedStart": 38,
+    "printedEnd": 67,
+    "color": "#18753C",
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 40,
+      "pdfEnd": 69,
+      "printedStart": 38,
+      "printedEnd": 67,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=40",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    }
+  },
+  {
+    "id": "CR149-part-3",
+    "type": "part",
+    "label": "Expérimentations",
+    "title": "Expérimenter ensemble le hors-champ : du mot à l’objet situé",
+    "printedStart": 68,
+    "printedEnd": 107,
+    "color": "#B34000",
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 70,
+      "pdfEnd": 109,
+      "printedStart": 68,
+      "printedEnd": 107,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=70",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    }
+  },
+  {
+    "id": "CR149-part-4",
+    "type": "part",
+    "label": "Monde sensible",
+    "title": "Habiter un monde sensible : entre savoir expérientiel, incomplétude et création cognitive",
+    "printedStart": 108,
+    "printedEnd": 149,
+    "color": "#6E445A",
+    "status": "attested",
+    "source": {
+      "document": "CR149",
+      "pdfStart": 110,
+      "pdfEnd": 151,
+      "printedStart": 108,
+      "printedEnd": 149,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=110",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    }
+  }
+]

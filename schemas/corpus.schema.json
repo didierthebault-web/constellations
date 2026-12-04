@@ -1,0 +1,13 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema", "$id":"urn:constellations:corpus:1.0", "title":"Corpus Constellations 1.0", "type":"object",
+ "required":["schemaVersion","numero","parts","articles","authors","entities","graph","pageInventory","validationLog"],
+ "properties":{
+  "schemaVersion":{"const":"1.0"},"numero":{"type":"object","required":["id","number","title","pdfPages","pdf"]},
+  "parts":{"type":"array","items":{"$ref":"#/$defs/node"}},
+  "articles":{"type":"array","items":{"type":"object","required":["id","title","summary","authors","pdfStart","pdfEnd","source","analysisStatus"],"properties":{"id":{"type":"string"},"title":{"type":"string"},"summary":{"type":"string"},"pdfStart":{"type":"integer","minimum":1},"pdfEnd":{"type":"integer","minimum":1},"authors":{"type":"array","items":{"type":"string"}},"source":{"$ref":"#/$defs/source"}}}},
+  "authors":{"type":"array","items":{"$ref":"#/$defs/node"}},"entities":{"type":"object"},
+  "graph":{"type":"object","required":["nodes","edges"],"properties":{"nodes":{"type":"array","items":{"$ref":"#/$defs/node"}},"edges":{"type":"array","items":{"type":"object","required":["id","source","target","type","status","justification","documentSource","production","validation"],"properties":{"status":{"$ref":"#/$defs/status"},"documentSource":{"$ref":"#/$defs/source"}}}}}},
+  "pageInventory":{"type":"array"},"validationLog":{"type":"array"}
+ },
+ "$defs":{"status":{"enum":["attested","proposed","semantic","validated","rejected"]},"node":{"type":"object","required":["id","type","label","status"],"properties":{"id":{"type":"string"},"label":{"type":"string"},"type":{"enum":["issue","part","contribution","author","institution","discipline","concept","project","method"]},"status":{"$ref":"#/$defs/status"}}},"source":{"type":"object","required":["url","pdfStart"],"properties":{"url":{"type":"string","format":"uri"},"pdfStart":{"type":"integer","minimum":1}}}}
+}

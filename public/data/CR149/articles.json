@@ -1,0 +1,4648 @@
+[
+  {
+    "id": "CR149-p001",
+    "type": "contribution",
+    "label": "Édito",
+    "title": "Édito",
+    "subtitle": null,
+    "documentType": "Éditorial",
+    "part": 0,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 1,
+    "printedEnd": 1,
+    "pdfStart": 3,
+    "pdfEnd": 3,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 3,
+      "pdfEnd": 3,
+      "printedStart": 1,
+      "printedEnd": 1,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=3",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’éditorial situe le numéro dans le prolongement de la réflexion sur les politiques de recherche culturelle. Il rappelle la constitution historique des disciplines et les transformations provoquées par la complexité des enjeux contemporains. Les approches interdisciplinaires, pluridisciplinaires et transdisciplinaires servent de repères pour présenter une recherche qui déplace les frontières des savoirs. Quatre axes organisent le dossier : hybridation, territoires, expérimentation et monde sensible. Le texte souligne la dimension collective de la production des connaissances et la place d’une science conduite avec la société. Il introduit ainsi les contributions sans proposer de définition unique de leurs démarches.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-39bb0d400fb4"
+    ],
+    "affiliations": [
+      {
+        "author": "person-39bb0d400fb4",
+        "literal": "Directrice générale de la démocratie culturelle, des enseignements et de la recherche",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 3,
+          "pdfEnd": 3,
+          "printedStart": 1,
+          "printedEnd": 1,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=3",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-d377375fe77d",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4"
+    ],
+    "projects": [],
+    "methods": [],
+    "mainSubject": "Édito",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-d377375fe77d",
+      "concept-d8fa36a4b43d"
+    ],
+    "notes": {
+      "sourcePages": [],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        3
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p004",
+    "type": "contribution",
+    "label": "La recherche indisciplinée : entrecroiser les fils du savoir pour une autre matérialité de la connaissance",
+    "title": "La recherche indisciplinée : entrecroiser les fils du savoir pour une autre matérialité de la connaissance",
+    "subtitle": null,
+    "documentType": "Préface",
+    "part": 0,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 4,
+    "printedEnd": 5,
+    "pdfStart": 6,
+    "pdfEnd": 7,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 6,
+      "pdfEnd": 7,
+      "printedStart": 4,
+      "printedEnd": 5,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=6",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La préface retrace la formation des disciplines et examine les termes employés pour qualifier leurs interactions. Elle distingue les approches interdisciplinaire, pluridisciplinaire et transdisciplinaire avant de situer la recherche indisciplinée comme déplacement des frontières dans une démarche commune. La réflexivité, la sérendipité et la construction partagée des objets occupent une place centrale dans cette proposition. Le texte présente les quatre parties du dossier et leurs terrains, des archives au spectacle vivant. Il insiste sur la nécessité d’un vocabulaire partagé et d’un travail sur les concepts, ainsi que sur les tensions entre institutions spécialisées et hybridation des savoirs.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-2b31146f8468"
+    ],
+    "affiliations": [
+      {
+        "author": "person-2b31146f8468",
+        "literal": "Rédactrice en chef, Direction générale de la démocratie culturelle, des enseignements et de la recherche, Sous-direction des politiques transversales des enseignements, de la vie étudiante et de la recherche, Bureau de la recherche",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 6,
+          "pdfEnd": 6,
+          "printedStart": 4,
+          "printedEnd": 4,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=6",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-1ef8a0b0c08b",
+      "concept-5633202f8e02",
+      "concept-b8cbc700577c",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-fdc41f1eaffc",
+      "concept-4fe47baaa01a",
+      "concept-65b92fe9763e",
+      "concept-1652546e48a5",
+      "concept-1b350c521ddc",
+      "concept-4a1898716ef6",
+      "concept-4c552767f074",
+      "concept-01091e7ef1c3",
+      "concept-246445d969ab",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e",
+      "discipline-03cc7af87a30",
+      "discipline-331e9b63d605",
+      "discipline-124a66b955cc",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-ed90cbe1942b"
+    ],
+    "projects": [],
+    "methods": [
+      "method-772c6953848b",
+      "method-ce95d05b5bc3",
+      "method-1b4565a6c29a",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "La recherche indisciplinée : entrecroiser les fils du savoir pour une autre matérialité de la connaissance",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-1ef8a0b0c08b",
+      "concept-5633202f8e02",
+      "concept-b8cbc700577c"
+    ],
+    "notes": {
+      "sourcePages": [
+        7
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p008",
+    "type": "contribution",
+    "label": "La recherche en design textile : une recherche indisciplinée ?",
+    "title": "La recherche en design textile : une recherche indisciplinée ?",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 8,
+    "printedEnd": 10,
+    "pdfStart": 10,
+    "pdfEnd": 12,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 10,
+      "pdfEnd": 12,
+      "printedStart": 8,
+      "printedEnd": 10,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article examine la recherche par le design textile comme pratique de production de connaissances. Il situe le textile à la croisée des savoirs artistiques, artisanaux, techniques et scientifiques, puis décrit sa reconnaissance progressive dans le monde académique. La création textile y apparaît à la fois comme objet d’étude et comme moyen d’enquête. L’expérimentation matérielle, les gestes et les connaissances tacites permettent de questionner les frontières disciplinaires. Cette approche invite à reconnaître les formes de savoir inscrites dans les matériaux et dans les pratiques de fabrication, et à articuler leur mise en mots avec une recherche ancrée dans le faire.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-3ae17abb74b6"
+    ],
+    "affiliations": [
+      {
+        "author": "person-3ae17abb74b6",
+        "literal": "PhD, enseignante, codirectrice du groupe de recherche Soft Matters, EnsadLab, École des Arts Décoratifs – Paris Sciences & Lettres (PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 10,
+          "pdfEnd": 10,
+          "printedStart": 8,
+          "printedEnd": 8,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=10",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-62e3e02dd850",
+      "concept-1ef8a0b0c08b",
+      "concept-b8cbc700577c",
+      "concept-d377375fe77d"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e",
+      "discipline-fd40025b96c2",
+      "discipline-91693bb7e567",
+      "discipline-124a66b955cc"
+    ],
+    "institutions": [
+      "institution-19e889ddd4b5",
+      "institution-d64f9de564b3",
+      "institution-9a63abbf28ee",
+      "institution-6058d2ad0de5",
+      "institution-a9fa21553998"
+    ],
+    "projects": [
+      "project-ae4ed143ad3d",
+      "project-a9fa21553998"
+    ],
+    "methods": [
+      "method-3a096452ac6e",
+      "method-b8a679130703",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "La recherche en design textile : une recherche indisciplinée ?",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-62e3e02dd850",
+      "concept-1ef8a0b0c08b",
+      "concept-b8cbc700577c"
+    ],
+    "notes": {
+      "sourcePages": [
+        10,
+        11,
+        12
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        10,
+        12
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        11,
+        12
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        10
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p011",
+    "type": "contribution",
+    "label": "La photographie et le droit, perspectives contemporaines et historiques, regards croisés",
+    "title": "La photographie et le droit, perspectives contemporaines et historiques, regards croisés",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 11,
+    "printedEnd": 14,
+    "pdfStart": 13,
+    "pdfEnd": 16,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 13,
+      "pdfEnd": 16,
+      "printedStart": 11,
+      "printedEnd": 14,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La contribution présente un programme consacré aux rapports entre photographie et droit, dans leurs dimensions historiques et contemporaines. Elle interroge la diversité des supports photographiques, les rééditions, l’authenticité et les critères juridiques d’originalité. Le projet associe notamment des compétences en droit et en histoire afin de dépasser les incompréhensions entre producteurs d’images et professionnels du droit. L’étude des objets photographiques et de leurs usages met en relation matérialité, création et qualification juridique. L’article expose la genèse et les objectifs de cet espace de travail partagé, en soulignant l’intérêt d’une confrontation des méthodes et des vocabulaires disciplinaires.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-1e73a9c9b01c",
+      "person-008cda6e2b88"
+    ],
+    "affiliations": [
+      {
+        "author": "person-1e73a9c9b01c",
+        "literal": "Chargée de mission pour la recherche sur le patrimoine et pour le patrimoine photographique, Délégation à l’inspection, à la recherche et à l’innovation, Direction générale du patrimoine et de l’architecture, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 13,
+          "pdfEnd": 13,
+          "printedStart": 11,
+          "printedEnd": 11,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-008cda6e2b88",
+        "literal": "Maîtresse de conférences en droit privé à l’Université Grenoble-Alpes",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 13,
+          "pdfEnd": 13,
+          "printedStart": 11,
+          "printedEnd": 11,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=13",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d",
+      "concept-89b0cb5e5c40",
+      "concept-be739eed3150"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a6993f8f3f26",
+      "discipline-d15eec53207e"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-e019c246d9d3",
+      "institution-597950dd6566",
+      "institution-fcfa9381ed96"
+    ],
+    "projects": [
+      "project-d0a235e75899"
+    ],
+    "methods": [
+      "method-df03533b7f85"
+    ],
+    "mainSubject": "La photographie et le droit, perspectives contemporaines et historiques, regards croisés",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        13,
+        14,
+        15
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        13
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p015",
+    "type": "contribution",
+    "label": "Le réseau thématique CNRS/MC MAESTRO. « Appréhender les défis des grands monuments : matériaux, structures, environnements »",
+    "title": "Le réseau thématique CNRS/MC MAESTRO. « Appréhender les défis des grands monuments : matériaux, structures, environnements »",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 15,
+    "printedEnd": 17,
+    "pdfStart": 17,
+    "pdfEnd": 19,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 17,
+      "pdfEnd": 19,
+      "printedStart": 15,
+      "printedEnd": 17,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Le réseau thématique MAESTRO organise une approche collective des grands monuments en associant leurs dimensions matérielles et immatérielles. Inspiré du chantier scientifique de Notre-Dame de Paris, il propose d’adosser la recherche aux opérations de restauration. L’article décrit des axes portant sur les matériaux, les structures, les techniques de construction et les interactions avec l’environnement. Les expertises historiques, archéologiques et expérimentales doivent contribuer à la compréhension des édifices et aux décisions de conservation. Cette organisation nationale cherche à faciliter le dialogue entre chercheurs et responsables des chantiers, tout en ouvrant des questions scientifiques, écologiques, culturelles et sociétales.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-436a21acb89b"
+    ],
+    "affiliations": [
+      {
+        "author": "person-436a21acb89b",
+        "literal": "Maître de conférences en histoire médiévale, Université Paris 8, codirecteur du réseau thématique MAESTRO",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 17,
+          "pdfEnd": 17,
+          "printedStart": 15,
+          "printedEnd": 15,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=17",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-68b4ef7bd9ce",
+      "concept-e3ef726c0edf",
+      "concept-20f0dcb86e07",
+      "concept-fdc41f1eaffc",
+      "concept-1b350c521ddc",
+      "concept-7ba50ca7ad9c"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-83be91caa4f1"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-cf41ef5cc7c0"
+    ],
+    "projects": [
+      "project-233e1cded61a"
+    ],
+    "methods": [
+      "method-929b54e1bdc6",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Le réseau thématique CNRS/MC MAESTRO. « Appréhender les défis des grands monuments : matériaux, structures, environnements »",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-68b4ef7bd9ce",
+      "concept-e3ef726c0edf",
+      "concept-20f0dcb86e07",
+      "concept-fdc41f1eaffc"
+    ],
+    "notes": {
+      "sourcePages": [
+        17
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        19
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        17
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p018",
+    "type": "contribution",
+    "label": "Regards croisés sur les collections muséales. Retour d’expérience sur une résidence de recherche au LaM",
+    "title": "Regards croisés sur les collections muséales. Retour d’expérience sur une résidence de recherche au LaM",
+    "subtitle": null,
+    "documentType": "Entretien",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 18,
+    "printedEnd": 20,
+    "pdfStart": 20,
+    "pdfEnd": 22,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 20,
+      "pdfEnd": 22,
+      "printedStart": 18,
+      "printedEnd": 20,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Deux professionnelles reviennent sur une résidence de recherche accueillie au LaM au printemps 2023. Leur échange décrit la rencontre entre les questions d’une historienne et les besoins documentaires d’un musée, autour des collections, de la provenance des œuvres et du marché de l’art. La résidence offre du temps pour les enquêtes et les dépouillements, mais aussi un cadre de coopération avec les équipes du musée. Le retour d’expérience montre comment se construisent des objets de recherche communs. Il souligne les apports réciproques de cette proximité entre recherche universitaire, bibliothèque et institution muséale, ainsi que les conditions concrètes de ce travail partagé.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-291cf39a3fad",
+      "person-0220438a632c"
+    ],
+    "affiliations": [
+      {
+        "author": "person-291cf39a3fad",
+        "literal": "Responsable de la bibliothèque Dominique Bozo du LaM",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 20,
+          "pdfEnd": 20,
+          "printedStart": 18,
+          "printedEnd": 18,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-0220438a632c",
+        "literal": "Professeure d’histoire, université de Tours, Centre tourangeau d’histoire et d’étude des sources (CeTHiS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 20,
+          "pdfEnd": 20,
+          "printedStart": 18,
+          "printedEnd": 18,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=20",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-7ba50ca7ad9c"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-fd40025b96c2",
+      "discipline-43b55e38a19e"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-7f1b55b86059",
+      "institution-ff974692d28f",
+      "institution-cfabcbed44dd"
+    ],
+    "projects": [],
+    "methods": [
+      "method-cfd9cee7da5b",
+      "method-2712cdf504b6"
+    ],
+    "mainSubject": "Regards croisés sur les collections muséales. Retour d’expérience sur une résidence de recherche au LaM",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-7ba50ca7ad9c"
+    ],
+    "notes": {
+      "sourcePages": [
+        20,
+        21,
+        22
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        21,
+        22
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        20
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p021",
+    "type": "contribution",
+    "label": "La fabrique « indisciplinée » des données du portail ORESM selon la perspective des Archives nationales",
+    "title": "La fabrique « indisciplinée » des données du portail ORESM selon la perspective des Archives nationales",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 21,
+    "printedEnd": 27,
+    "pdfStart": 23,
+    "pdfEnd": 29,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 23,
+      "pdfEnd": 29,
+      "printedStart": 21,
+      "printedEnd": 27,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs présentent la fabrication des métadonnées archivistiques du projet ORESM depuis les Archives nationales. Le projet réunit des institutions de conservation et des chercheurs autour des archives de l’ancienne université de Paris et des collèges médiévaux. Il cherche à reconstituer des populations savantes, des trajectoires et des liens entre personnes et institutions à partir de documents dispersés. L’article décrit les opérations de description, de structuration et de diffusion des données, ainsi que les choix méthodologiques qu’elles impliquent. Il met en évidence la coopération entre archivistes et historiens et l’articulation des savoirs documentaires avec les outils numériques.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-edef7a100acd",
+      "person-761f2717ed88"
+    ],
+    "affiliations": [
+      {
+        "author": "person-edef7a100acd",
+        "literal": "Conservatrice générale du patrimoine, responsable du Lab aux Archives nationales de France (AnF), Direction du numérique et de la conservation",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 23,
+          "pdfEnd": 23,
+          "printedStart": 21,
+          "printedEnd": 21,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-761f2717ed88",
+        "literal": "Conservateur en chef du patrimoine, responsable de fonds aux AnF, Direction des fonds, département du Moyen Âge et de l’Ancien Régime",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 23,
+          "pdfEnd": 23,
+          "printedStart": 21,
+          "printedEnd": 21,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=23",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-da3144783f80",
+      "concept-fddf3dcc2f56",
+      "concept-e3ef726c0edf",
+      "concept-4856d20b49bc"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-03cc7af87a30",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-17152c9131c2",
+      "institution-6214a688c40f",
+      "institution-4bd252b2c34f"
+    ],
+    "projects": [
+      "project-0b8f4af5d0c0",
+      "project-29cf304a9cf5",
+      "project-d48398eab22e"
+    ],
+    "methods": [
+      "method-60b15b58271c",
+      "method-ce95d05b5bc3",
+      "method-929b54e1bdc6"
+    ],
+    "mainSubject": "La fabrique « indisciplinée » des données du portail ORESM selon la perspective des Archives nationales",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-da3144783f80",
+      "concept-fddf3dcc2f56",
+      "concept-e3ef726c0edf",
+      "concept-4856d20b49bc"
+    ],
+    "notes": {
+      "sourcePages": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        23
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p028",
+    "type": "contribution",
+    "label": "Naviguer, bricoler, braconner, cueillir : de quelques gestes de la recherche en histoire à l’ère numérique",
+    "title": "Naviguer, bricoler, braconner, cueillir : de quelques gestes de la recherche en histoire à l’ère numérique",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 28,
+    "printedEnd": 31,
+    "pdfStart": 30,
+    "pdfEnd": 33,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 30,
+      "pdfEnd": 33,
+      "printedStart": 28,
+      "printedEnd": 31,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La contribution examine les transformations du travail historien à l’ère numérique à partir de gestes concrets de recherche. Elle rapproche les habitudes documentaires anciennes des pratiques actuelles de navigation, de collecte et de classement. Les interfaces, appareils photographiques et outils informatiques modifient les manières de constituer et d’explorer les corpus. Les métaphores du bricolage, du braconnage et de la cueillette rendent compte de démarches parfois peu visibles dans les descriptions méthodologiques. L’article invite à prendre ces pratiques au sérieux et à expliciter leurs effets sur les sources, les parcours de découverte et la production des connaissances historiques.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-1c995c91e3c8",
+      "person-a01148a1e029"
+    ],
+    "affiliations": [
+      {
+        "author": "person-1c995c91e3c8",
+        "literal": "Maîtresse de conférences en histoire contemporaine, Université Rennes 2/Membre de l’Institut universitaire de France (IUF)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 30,
+          "pdfEnd": 30,
+          "printedStart": 28,
+          "printedEnd": 28,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-a01148a1e029",
+        "literal": "Professeur assistant à l’Université de Luxembourg, Centre pour l’histoire contemporaine et digitale (C2DH)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 30,
+          "pdfEnd": 30,
+          "printedStart": 28,
+          "printedEnd": 28,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=30",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-da3144783f80",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-9c42e3eab634",
+      "concept-dd882975dc87"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-03cc7af87a30",
+      "discipline-97d0f8b65803",
+      "discipline-06157b4d4818"
+    ],
+    "institutions": [
+      "institution-d825217e8352",
+      "institution-26f0834213db",
+      "institution-48c75c100ca4",
+      "institution-b51e10ec4f5d"
+    ],
+    "projects": [],
+    "methods": [
+      "method-f88654d59da5"
+    ],
+    "mainSubject": "Naviguer, bricoler, braconner, cueillir : de quelques gestes de la recherche en histoire à l’ère numérique",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-da3144783f80",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-9c42e3eab634",
+      "concept-dd882975dc87"
+    ],
+    "notes": {
+      "sourcePages": [
+        30,
+        31,
+        33
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        32
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p032",
+    "type": "contribution",
+    "label": "Archiver les récits d’objets : polyphonie documentaire et disciplinaire",
+    "title": "Archiver les récits d’objets : polyphonie documentaire et disciplinaire",
+    "subtitle": null,
+    "documentType": "Encadré",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 32,
+    "printedEnd": 32,
+    "pdfStart": 34,
+    "pdfEnd": 34,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 34,
+      "pdfEnd": 34,
+      "printedStart": 32,
+      "printedEnd": 32,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Le texte présente la participation des Archives nationales au projet « Archiver les récits d’objets ». Celui-ci expérimente des formes de documentation associant objets et témoignages, notamment à travers le dispositif de muséobanque. Le récit oral ou écrit devient une composante de la valeur et de la transmission de l’objet. Des ateliers-laboratoires réunissent étudiants, chercheurs et professionnels autour de collections et de traces de collecte. Films, dessins, sons et textes enrichissent les biographies des objets. La contribution interroge la place de cette pluralité documentaire dans les outils de description des institutions patrimoniales et dans les échanges entre disciplines.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-d4da84f14b81"
+    ],
+    "affiliations": [
+      {
+        "author": "person-d4da84f14b81",
+        "literal": "Chargée de mission partenariats scientifiques, stratégie et relations internationales, Archives nationales de France (AnF)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 34,
+          "pdfEnd": 34,
+          "printedStart": 32,
+          "printedEnd": 32,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=34",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-4856d20b49bc",
+      "concept-bc7cd3cc792b"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-d1bf43ccee9c",
+      "discipline-f7b6b7c583af",
+      "discipline-2e358994588c"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-cf41ef5cc7c0",
+      "institution-17152c9131c2",
+      "institution-60c3d5edfec8",
+      "institution-0397f672c072",
+      "institution-1253ff4226d6",
+      "institution-876470041753",
+      "institution-83334a94d3fc"
+    ],
+    "projects": [
+      "project-f06b8685686a"
+    ],
+    "methods": [
+      "method-eda909ad0216",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Archiver les récits d’objets : polyphonie documentaire et disciplinaire",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-4856d20b49bc",
+      "concept-bc7cd3cc792b"
+    ],
+    "notes": {
+      "sourcePages": [
+        34
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        34
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p033",
+    "type": "contribution",
+    "label": "Quelle(s) discipline(s) pour étudier les archives ? Retour sur la Grande Collecte des archives du sport",
+    "title": "Quelle(s) discipline(s) pour étudier les archives ? Retour sur la Grande Collecte des archives du sport",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 1,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 33,
+    "printedEnd": 37,
+    "pdfStart": 35,
+    "pdfEnd": 39,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 35,
+      "pdfEnd": 39,
+      "printedStart": 33,
+      "printedEnd": 37,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article prend la Grande Collecte des archives du sport comme terrain d’observation des nouvelles pratiques participatives du patrimoine. Cette opération, conduite entre 2022 et 2024, associe des enjeux de collecte archivistique, d’histoire du sport et de politique culturelle. Les auteurs décrivent l’intérêt d’une enquête menée en temps réel sur les acteurs, les dons et les attentes suscités par le dispositif. Le croisement de l’archivistique, de l’histoire et des sciences sociales permet d’interroger les rapports entre société et patrimoine. La contribution montre pourquoi l’étude de ces archives nécessite de déplacer les frontières professionnelles et disciplinaires habituelles.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-5e9268873394",
+      "person-4e5aa61e229a",
+      "person-eeb96b3ab084"
+    ],
+    "affiliations": [
+      {
+        "author": "person-5e9268873394",
+        "literal": "Directrice de recherches CNRS, Centre de sociologie des organisations (CSO), Sciences Po Paris",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-4e5aa61e229a",
+        "literal": "Maître de conférences, Université Paris Nanterre, Institut des sciences sociales du politique (ISP)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-eeb96b3ab084",
+        "literal": "Professeur des universités en histoire contemporaine, Université Paris Nanterre, Institutions et Dynamiques Historiques de l’Économie et de la Société (IDHES, UMR 8533)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 35,
+          "pdfEnd": 35,
+          "printedStart": 33,
+          "printedEnd": 33,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=35",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-615e1d1bee7e",
+      "concept-e3ef726c0edf",
+      "concept-15341b15739c",
+      "concept-4856d20b49bc"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-03cc7af87a30",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-597950dd6566",
+      "institution-43ee97c2c3f7",
+      "institution-dbf3645fc6ab",
+      "institution-75dcd41262dc",
+      "institution-ffd69a3603df",
+      "institution-2b6ff552ac85",
+      "institution-fcfa9381ed96",
+      "institution-3b535182cc8b"
+    ],
+    "projects": [
+      "project-f425653a917a",
+      "project-9738033f35cf"
+    ],
+    "methods": [
+      "method-df03533b7f85"
+    ],
+    "mainSubject": "Quelle(s) discipline(s) pour étudier les archives ? Retour sur la Grande Collecte des archives du sport",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-615e1d1bee7e",
+      "concept-e3ef726c0edf",
+      "concept-15341b15739c",
+      "concept-4856d20b49bc"
+    ],
+    "notes": {
+      "sourcePages": [
+        35,
+        36,
+        37,
+        39
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        37
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        35
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p040",
+    "type": "contribution",
+    "label": "Le chantier « Danse en milieu scolaire » : à la croisée de la recherche fondamentale et de l’expérience",
+    "title": "Le chantier « Danse en milieu scolaire » : à la croisée de la recherche fondamentale et de l’expérience",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 40,
+    "printedEnd": 43,
+    "pdfStart": 42,
+    "pdfEnd": 45,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 42,
+      "pdfEnd": 45,
+      "printedStart": 40,
+      "printedEnd": 43,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Le chantier « Danse en milieu scolaire » met en dialogue recherches scientifiques et expériences d’éducation artistique et culturelle. La contribution présente les apports de travaux sur le corps, le mouvement, les émotions, la perception et les apprentissages. Elle rapproche les perspectives de la psychologie, des neurosciences, de l’histoire et des sciences de l’éducation des savoirs des artistes et des pédagogues. L’objectif est de renouveler la compréhension des pratiques dansées et de leurs effets sur le développement de l’enfant et la socialisation. Le texte expose les conditions de cette rencontre entre recherche fondamentale, pratiques professionnelles et expérience vécue à l’école.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-9e5104a838e3",
+      "person-30651d2d83e0"
+    ],
+    "affiliations": [
+      {
+        "author": "person-9e5104a838e3",
+        "literal": "Chargée de mission Centres de développement chorégraphique nationaux, enseignement supérieur, recherche, culture chorégraphique, films de danse, numérique, Direction générale de la création artistique (DGCA), Délégation à la danse, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 42,
+          "pdfEnd": 42,
+          "printedStart": 40,
+          "printedEnd": 40,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-30651d2d83e0",
+        "literal": "Responsable scientifique, Agence nationale de la recherche (ANR)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 42,
+          "pdfEnd": 42,
+          "printedStart": 40,
+          "printedEnd": 40,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=42",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-ec755005378e",
+      "concept-1b350c521ddc"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-1f4a119a86e8",
+      "discipline-ba30e1020471",
+      "discipline-658af4d53a9d",
+      "discipline-b56e2b6f113d",
+      "discipline-0fb325ea7e26",
+      "discipline-f7b6b7c583af",
+      "discipline-a0a7cb78897e",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-ed90cbe1942b",
+      "institution-980b9d6ba136",
+      "institution-b4463db55c6b",
+      "institution-2b6ff552ac85"
+    ],
+    "projects": [
+      "project-177769ad1a76",
+      "project-d978e9cf96c2",
+      "project-61cb3d24da5f",
+      "project-2349da39270a",
+      "project-93dc436ea423",
+      "project-3485e3ab973f",
+      "project-a4b59c34ace4",
+      "project-3d65ab36197c",
+      "project-caa0ed335aa1"
+    ],
+    "methods": [
+      "method-cc02b77ca68f",
+      "method-772c6953848b",
+      "method-929b54e1bdc6",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Le chantier « Danse en milieu scolaire » : à la croisée de la recherche fondamentale et de l’expérience",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-ec755005378e"
+    ],
+    "notes": {
+      "sourcePages": [
+        42,
+        43,
+        44
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        42,
+        43,
+        45
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        42
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p044",
+    "type": "contribution",
+    "label": "Représenter le corps dansant à l’école : une recherche indisciplinée et une exploration filmique du mouvement au croisement de l’art et de l’éducation",
+    "title": "Représenter le corps dansant à l’école : une recherche indisciplinée et une exploration filmique du mouvement au croisement de l’art et de l’éducation",
+    "subtitle": null,
+    "documentType": "Encadré",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 44,
+    "printedEnd": 44,
+    "pdfStart": 46,
+    "pdfEnd": 46,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 46,
+      "pdfEnd": 46,
+      "printedStart": 44,
+      "printedEnd": 44,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=46",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Cette contribution décrit une recherche filmique sur la danse à l’école à partir du film Danse-toi !. La pratique dansée constitue simultanément un objet d’étude, un support d’expression et une méthode d’enquête. L’attention aux émotions, aux hésitations et aux ajustements collectifs permet d’aborder des dimensions que les évaluations classiques saisissent difficilement. L’autrice articule sciences de l’éducation, esthétique et sociologie des pratiques culturelles. Elle défend une production de connaissances attentive au sensible, au processus et à l’inachevé. Le corps des élèves est envisagé comme lieu de connaissance et comme archive vivante d’une expérience artistique partagée.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-9da3ebdb06f3"
+    ],
+    "affiliations": [
+      {
+        "author": "person-9da3ebdb06f3",
+        "literal": "Maîtresse de conférences en sciences de l’édcation et de la formation, Université Paris-Est Créteil (UPEC), Laboratoire interdisciplinaire de recherche sur les transformations des pratiques éducatives et des pratiques sociales (LIRTES), UR 7313",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 46,
+          "pdfEnd": 46,
+          "printedStart": 44,
+          "printedEnd": 44,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=46",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-ec755005378e",
+      "concept-d377375fe77d",
+      "concept-1b350c521ddc",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-ba30e1020471",
+      "discipline-b56e2b6f113d"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-980b9d6ba136",
+      "institution-b4463db55c6b",
+      "institution-8271c3bf7c37"
+    ],
+    "projects": [
+      "project-caa0ed335aa1"
+    ],
+    "methods": [
+      "method-17d33fae154e"
+    ],
+    "mainSubject": "Représenter le corps dansant à l’école : une recherche indisciplinée et une exploration filmique du mouvement au croisement de l’art et de l’éducation",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-ec755005378e",
+      "concept-d377375fe77d",
+      "concept-1b350c521ddc"
+    ],
+    "notes": {
+      "sourcePages": [
+        46
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        46
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p045",
+    "type": "contribution",
+    "label": "Repenser les établissements d’enseignement artistique. Apports et limites des recherches indisciplinées du LUCAS",
+    "title": "Repenser les établissements d’enseignement artistique. Apports et limites des recherches indisciplinées du LUCAS",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 45,
+    "printedEnd": 47,
+    "pdfStart": 47,
+    "pdfEnd": 49,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 47,
+      "pdfEnd": 49,
+      "printedStart": 45,
+      "printedEnd": 47,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La contribution examine les apports et les limites des démarches du LUCAS dans la transformation des établissements d’enseignement artistique. Le laboratoire associe immersion, observation, entretiens et ateliers de coconstruction pour accompagner des politiques culturelles territoriales. Ses méthodes relèvent de la recherche participative et de la recherche-action : elles visent à transformer les situations tout en produisant des connaissances sur ces transformations. L’article s’appuie sur l’accompagnement de schémas départementaux des enseignements artistiques. Il interroge les effets de ces coopérations et la difficulté de les évaluer lorsque les changements sont diffus, immatériels et inscrits dans des temporalités longues.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-d263dada1f3e"
+    ],
+    "affiliations": [
+      {
+        "author": "person-d263dada1f3e",
+        "literal": "Directeur de Villes Innovations, chercheur associé à PACTE, laboratoire de sciences sociales (UMR 5194) du CNRS, de l’Université Grenoble-Alpes (UGA) et de Sciences Po Grenoble – UGA, cofondateur du Laboratoire d’usages Culture(s) Arts Société",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 47,
+          "pdfEnd": 47,
+          "printedStart": 45,
+          "printedEnd": 45,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=47",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-0a3feb6af139",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c"
+    ],
+    "disciplines": [
+      "discipline-ba30e1020471",
+      "discipline-331e9b63d605",
+      "discipline-124a66b955cc"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-e019c246d9d3",
+      "institution-333d9de4df52",
+      "institution-316c76e8d0b9",
+      "institution-7cadab457ad8",
+      "institution-c1841032c699",
+      "institution-a7c84d12a145"
+    ],
+    "projects": [],
+    "methods": [
+      "method-cc02b77ca68f",
+      "method-79fd40d44ba2",
+      "method-772c6953848b",
+      "method-df03533b7f85",
+      "method-ce95d05b5bc3",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Repenser les établissements d’enseignement artistique. Apports et limites des recherches indisciplinées du LUCAS",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-0a3feb6af139",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c"
+    ],
+    "notes": {
+      "sourcePages": [
+        47,
+        48,
+        49
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        48,
+        49
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        47
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p048",
+    "type": "contribution",
+    "label": "Le réseau « Perspectives rurales » : pluralité, expérimentation et hybridation disciplinaire",
+    "title": "Le réseau « Perspectives rurales » : pluralité, expérimentation et hybridation disciplinaire",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 48,
+    "printedEnd": 51,
+    "pdfStart": 50,
+    "pdfEnd": 53,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 50,
+      "pdfEnd": 53,
+      "printedStart": 48,
+      "printedEnd": 51,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article présente le réseau « Perspectives rurales » comme un espace de recherche et d’expérimentation dont l’objet se précise par les échanges. L’étude des ruralités fait intervenir des compétences variées et prend en compte leurs relations avec les villes et les métropoles. Le retour sur les rencontres et publications du réseau montre un approfondissement progressif des questions, notamment autour des sols et des transformations des espaces habités. Les pratiques de projet, les enquêtes et les expérimentations participent à cette construction. La contribution souligne l’intérêt de croisements disciplinaires qui suivent la diversité des situations territoriales plutôt qu’un périmètre académique préétabli.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-17260f448268"
+    ],
+    "affiliations": [
+      {
+        "author": "person-17260f448268",
+        "literal": "Architecte, professeur à l’École nationale supérieure d’architecture (ENSA) de Saint-Étienne, coresponsable scientifique du réseau « Perspectives rurales », août 2025",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 50,
+          "pdfEnd": 50,
+          "printedStart": 48,
+          "printedEnd": 48,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=50",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-b8cbc700577c",
+      "concept-f6c933d25123",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-a6993f8f3f26",
+      "discipline-fd40025b96c2"
+    ],
+    "institutions": [
+      "institution-316c76e8d0b9",
+      "institution-81646d880a86"
+    ],
+    "projects": [
+      "project-70e142eace2d"
+    ],
+    "methods": [
+      "method-772c6953848b",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Le réseau « Perspectives rurales » : pluralité, expérimentation et hybridation disciplinaire",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-b8cbc700577c",
+      "concept-f6c933d25123",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c"
+    ],
+    "notes": {
+      "sourcePages": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        50
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p052",
+    "type": "contribution",
+    "label": "Une recherche buissonnière au fil des chemins du Morvan",
+    "title": "Une recherche buissonnière au fil des chemins du Morvan",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 52,
+    "printedEnd": 56,
+    "pdfStart": 54,
+    "pdfEnd": 58,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 54,
+      "pdfEnd": 58,
+      "printedStart": 52,
+      "printedEnd": 56,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs décrivent une recherche-action développée autour de Bibracte et du Morvan des Sommets. Les chemins constituent un support d’enquête, de rencontre et d’attachement partagé par les habitants. Une démarche paysagère relie les questions de biodiversité, de bien-être, d’accueil des visiteurs et de transformation des activités rurales. L’enquête ethnographique et les carnets d’arpentage permettent de recueillir des savoirs et des expériences sensibles du territoire. Le projet cherche à améliorer la situation locale tout en évaluant la pertinence de ses méthodes. La contribution montre comment des approches culturelles peuvent ouvrir des espaces de dialogue entre points de vue situés.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-d9efd8e3742b",
+      "person-5f26fd6e3263"
+    ],
+    "affiliations": [
+      {
+        "author": "person-d9efd8e3742b",
+        "literal": "Responsable de la communication, cheffe de projet SECreTOUR, BIBRACTE EPCC",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 54,
+          "pdfEnd": 54,
+          "printedStart": 52,
+          "printedEnd": 52,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-5f26fd6e3263",
+        "literal": "directeur général, BIBRACTE EPCC",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 54,
+          "pdfEnd": 54,
+          "printedStart": 52,
+          "printedEnd": 52,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=54",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-20f0dcb86e07",
+      "concept-f6c933d25123",
+      "concept-0a3feb6af139",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-4fe47baaa01a",
+      "concept-1b350c521ddc",
+      "concept-246445d969ab"
+    ],
+    "disciplines": [
+      "discipline-0fb325ea7e26"
+    ],
+    "institutions": [
+      "institution-ed90cbe1942b",
+      "institution-fed51e3df08a",
+      "institution-83334a94d3fc"
+    ],
+    "projects": [
+      "project-d4bcd77d0a2d",
+      "project-a5a22bf8f751",
+      "project-f082c685fb5d"
+    ],
+    "methods": [
+      "method-cc02b77ca68f",
+      "method-97dd53600439",
+      "method-c5d461150c68",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Une recherche buissonnière au fil des chemins du Morvan",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-20f0dcb86e07",
+      "concept-f6c933d25123",
+      "concept-0a3feb6af139"
+    ],
+    "notes": {
+      "sourcePages": [
+        54,
+        55,
+        56,
+        58
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        56
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        54,
+        55,
+        56
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        54
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p057",
+    "type": "contribution",
+    "label": "Confronter les disciplines, transcender les frontières : le projet MuseoGR",
+    "title": "Confronter les disciplines, transcender les frontières : le projet MuseoGR",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 57,
+    "printedEnd": 60,
+    "pdfStart": 59,
+    "pdfEnd": 62,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 59,
+      "pdfEnd": 62,
+      "printedStart": 57,
+      "printedEnd": 60,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "MuseoGR explore les possibilités et les limites de la coopération entre musées et institutions culturelles de la Grande Région transfrontalière. Né d’une rencontre universitaire à Sarrebruck, le projet associe sciences de l’information et de la communication, muséologie et histoire de l’art. Les autrices confrontent leurs approches dans un contexte où les disciplines et les métiers se sont structurés différemment en France et en Allemagne. Les frontières territoriales, linguistiques et culturelles deviennent des objets de réflexion autant que des contraintes de travail. Cette expérience conduit à envisager une recherche muséale transnationale attentive aux pratiques, aux institutions et aux circulations des savoirs.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-78d592b036ba",
+      "person-32c4de050e79"
+    ],
+    "affiliations": [
+      {
+        "author": "person-78d592b036ba",
+        "literal": "Maîtresse de conférences en sciences de l’information et de la communication, HdR en sciences de l’information et de la communication, Université de Lorraine, Centre de recherches sur les médiations (UR 3476)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 59,
+          "pdfEnd": 59,
+          "printedStart": 57,
+          "printedEnd": 57,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-32c4de050e79",
+        "literal": "Directrice académique au Pôle France de l’Université de la Sarre, historienne de l’art",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 59,
+          "pdfEnd": 59,
+          "printedStart": 57,
+          "printedEnd": 57,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=59",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-d1bf43ccee9c",
+      "discipline-6b07aadd98aa",
+      "discipline-f7b6b7c583af"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e019c246d9d3",
+      "institution-9700d6ea4c8e",
+      "institution-5503e2e23ae6",
+      "institution-d8cc171e577a"
+    ],
+    "projects": [
+      "project-ef811b072280",
+      "project-d0bfb554f9ab"
+    ],
+    "methods": [
+      "method-df03533b7f85"
+    ],
+    "mainSubject": "Confronter les disciplines, transcender les frontières : le projet MuseoGR",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        60,
+        61,
+        62
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        59
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p061",
+    "type": "contribution",
+    "label": "Ethnopôles, pour une recherche située et active",
+    "title": "Ethnopôles, pour une recherche située et active",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 61,
+    "printedEnd": 63,
+    "pdfStart": 63,
+    "pdfEnd": 65,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 63,
+      "pdfEnd": 65,
+      "printedStart": 61,
+      "printedEnd": 63,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=63",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article situe les ethnopôles dans l’histoire de l’ethnologie soutenue par le ministère de la Culture. Ce label relie recherche, médiation, formation et action culturelle dans des structures ancrées dans des territoires. Les coopérations réunissent chercheurs, professionnels du patrimoine, artistes et habitants autour de thèmes et de savoirs situés. Le texte souligne les apports de ces lieux à la production partagée des connaissances et à la sauvegarde du patrimoine culturel immatériel. Il interroge les usages sociaux de l’ethnologie et les formes de recherche conduites hors des cadres académiques habituels, tout en conservant une exigence scientifique et une responsabilité envers les interlocuteurs.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-1a51ce531aa2"
+    ],
+    "affiliations": [
+      {
+        "author": "person-1a51ce531aa2",
+        "literal": "Chargé de mission pour l’ethnologie et le patrimoine culturel immatériel, Délégation à l’inspection, à la recherche et à l’innovation, Direction générale du patrimoine et de l’architecture, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 63,
+          "pdfEnd": 63,
+          "printedStart": 61,
+          "printedEnd": 61,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=63",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-fbe67a22b4af",
+      "concept-68b4ef7bd9ce",
+      "concept-e3ef726c0edf",
+      "concept-5633202f8e02",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-4c552767f074",
+      "concept-246445d969ab"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a6993f8f3f26",
+      "discipline-d15eec53207e",
+      "discipline-d1bf43ccee9c",
+      "discipline-6b07aadd98aa",
+      "discipline-1f4a119a86e8",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d",
+      "discipline-001c8bc8ae0e"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-2b6ff552ac85",
+      "institution-e113b70ee763"
+    ],
+    "projects": [],
+    "methods": [
+      "method-df03533b7f85",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Ethnopôles, pour une recherche située et active",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-fbe67a22b4af",
+      "concept-68b4ef7bd9ce",
+      "concept-e3ef726c0edf",
+      "concept-5633202f8e02",
+      "concept-c8f405cbf138"
+    ],
+    "notes": {
+      "sourcePages": [
+        63,
+        64,
+        65
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        64,
+        65
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        63
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p064",
+    "type": "contribution",
+    "label": "Quelles résiliences face aux risques climatiques en Arctique et dans le Pacifique ? L’apport de la recherche interdisciplinée",
+    "title": "Quelles résiliences face aux risques climatiques en Arctique et dans le Pacifique ? L’apport de la recherche interdisciplinée",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 2,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 64,
+    "printedEnd": 67,
+    "pdfStart": 66,
+    "pdfEnd": 69,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 66,
+      "pdfEnd": 69,
+      "printedStart": 64,
+      "printedEnd": 67,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Le projet RETRACE étudie les résiliences face aux risques climatiques dans des communautés arctiques et pacifiques. La contribution expose une démarche qui associe connaissances scientifiques, savoirs situés et pratiques communautaires. Elle critique les limites d’outils standardisés trop éloignés des expériences vécues et propose une coconstruction des stratégies avec les populations concernées. Les dimensions culturelles, intrinsèques et intergénérationnelles de la résilience sont prises en compte. Le texte présente les positionnements théoriques et méthodologiques du projet et insiste sur les conditions d’un dialogue équitable entre chercheurs et communautés, afin de produire des dispositifs opérationnels, visuels et inclusifs.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-94397513c511"
+    ],
+    "affiliations": [
+      {
+        "author": "person-94397513c511",
+        "literal": "Maîtresse de conférences sur les risques climatiques et stratégies de résilience, Laboratoire Cultures, Environnements, Arctique, Représentations, Climat (CEARC), Université Paris-Saclay – Université de Versailles Saint-Quentin-en-Yvelines",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 66,
+          "pdfEnd": 66,
+          "printedStart": 64,
+          "printedEnd": 64,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=66",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-fbe67a22b4af",
+      "concept-e3ef726c0edf",
+      "concept-b8cbc700577c",
+      "concept-20f0dcb86e07",
+      "concept-15341b15739c",
+      "concept-fdc41f1eaffc",
+      "concept-4fe47baaa01a"
+    ],
+    "disciplines": [
+      "discipline-1f4a119a86e8",
+      "discipline-fd40025b96c2"
+    ],
+    "institutions": [
+      "institution-53f5d41723eb",
+      "institution-fcfa9381ed96",
+      "institution-db6e19a71f05",
+      "institution-b6c4ce0e84c1"
+    ],
+    "projects": [
+      "project-df349a092ad7"
+    ],
+    "methods": [
+      "method-ed78ad4160ad",
+      "method-162b890728d2",
+      "method-df03533b7f85",
+      "method-ce95d05b5bc3",
+      "method-929b54e1bdc6"
+    ],
+    "mainSubject": "Quelles résiliences face aux risques climatiques en Arctique et dans le Pacifique ? L’apport de la recherche interdisciplinée",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-fbe67a22b4af",
+      "concept-e3ef726c0edf",
+      "concept-b8cbc700577c",
+      "concept-20f0dcb86e07"
+    ],
+    "notes": {
+      "sourcePages": [
+        66,
+        67,
+        69
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        67,
+        68,
+        69
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        66
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p070",
+    "type": "contribution",
+    "label": "Les journées « Écritures alternatives de la recherche » à Nantes : retour sur quatre ans de partage",
+    "title": "Les journées « Écritures alternatives de la recherche » à Nantes : retour sur quatre ans de partage",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 70,
+    "printedEnd": 73,
+    "pdfStart": 72,
+    "pdfEnd": 75,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 72,
+      "pdfEnd": 75,
+      "printedStart": 70,
+      "printedEnd": 73,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=72",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La contribution revient sur quatre années de rencontres nantaises consacrées aux écritures alternatives de la recherche en sciences humaines et sociales. Organisées depuis 2022 par la MSH Ange-Guépin et le CRENAU, ces journées réunissent des pratiques de publication et de création aux formats divers. Films, sons, dessins ou dispositifs numériques sont envisagés comme moyens d’élaboration et de transmission des connaissances. L’article décrit l’origine des rencontres, le rôle des personnels d’appui et les questions soulevées par leur pérennisation. Il interroge la coexistence de ces formes avec les publications académiques et les critères habituels d’évaluation de la recherche.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-addd37226efe"
+    ],
+    "affiliations": [
+      {
+        "author": "person-addd37226efe",
+        "literal": "Ingénieure de recherche, responsable de la plateforme technologique Huma-Num Loire, Maison des sciences sociales et des humanités (MSH) Ange-Guépin, Unité d’appui et de recherche (UAR) 3491",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 72,
+          "pdfEnd": 72,
+          "printedStart": 70,
+          "printedEnd": 70,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=72",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-fbe67a22b4af",
+      "concept-7271366cec09",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139",
+      "concept-c8f405cbf138",
+      "concept-d377375fe77d",
+      "concept-4856d20b49bc",
+      "concept-01091e7ef1c3"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-d15eec53207e",
+      "discipline-b56e2b6f113d",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-ed90cbe1942b",
+      "institution-9f99068166e1",
+      "institution-43c887e75737",
+      "institution-53fef8079837",
+      "institution-ff0449596546",
+      "institution-83334a94d3fc"
+    ],
+    "projects": [
+      "project-d098ab5e44b9",
+      "project-a5a22bf8f751"
+    ],
+    "methods": [
+      "method-772c6953848b",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Les journées « Écritures alternatives de la recherche » à Nantes : retour sur quatre ans de partage",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-fbe67a22b4af",
+      "concept-7271366cec09",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139"
+    ],
+    "notes": {
+      "sourcePages": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        72,
+        73,
+        74,
+        75
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        72
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p074",
+    "type": "contribution",
+    "label": "À la rencontre des écritures alternatives : le Salon Focus",
+    "title": "À la rencontre des écritures alternatives : le Salon Focus",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 74,
+    "printedEnd": 77,
+    "pdfStart": 76,
+    "pdfEnd": 79,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 76,
+      "pdfEnd": 79,
+      "printedStart": 74,
+      "printedEnd": 77,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs présentent la création du Salon Focus et l’émergence des écritures alternatives dans les sciences sociales. La rencontre réunit chercheurs, créateurs et professionnels de la diffusion autour de productions associant textes, images et sons. Elle prolonge un travail collectif engagé au sein d’un groupement de recherche pour rompre l’isolement des pratiques audiovisuelles et transmédias. Le salon constitue un espace de discussion sur la fabrication, la présentation et la circulation de ces enquêtes. La contribution montre comment la rencontre avec l’économie créative et les disciplines artistiques peut renouveler les formes de recherche et leurs relations avec différents publics.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-4e1f05e96785",
+      "person-5d05bdf14907"
+    ],
+    "affiliations": [
+      {
+        "author": "person-4e1f05e96785",
+        "literal": "Anthropologue et photographe, chargé de recherche au CNRS, laboratoire Ambiances Architectures Urbanités (AAU) – Centre de recherche sur l’espace sonore & l’environnement urbain (CRESSON), École nationale supérieure d’architecture (ENSA) de Grenoble – Université Grenoble-Alpes, référent du pôle photographique à la Fabrique des écritures ethnographiques",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 76,
+          "pdfEnd": 76,
+          "printedStart": 74,
+          "printedEnd": 74,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-5d05bdf14907",
+        "literal": "Anthropologue et réalisateur, directeur de recherche au CNRS au Centre Norbert Elias (UMR 8562), directeur de la Fabrique des écritures ethnographiques.",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 76,
+          "pdfEnd": 76,
+          "printedStart": 74,
+          "printedEnd": 74,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=76",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-7271366cec09",
+      "concept-d377375fe77d",
+      "concept-4c552767f074",
+      "concept-dd882975dc87"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-e019c246d9d3",
+      "institution-2b6ff552ac85",
+      "institution-607135c9168d",
+      "institution-520f157f3d54",
+      "institution-870d2ba664ae",
+      "institution-b56fcfc02c78",
+      "institution-1c9805c689b4",
+      "institution-f2d20db6e4a1",
+      "institution-3d937ad70f1a"
+    ],
+    "projects": [
+      "project-51e6360932d1"
+    ],
+    "methods": [
+      "method-97dd53600439",
+      "method-772c6953848b",
+      "method-17d33fae154e"
+    ],
+    "mainSubject": "À la rencontre des écritures alternatives : le Salon Focus",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-7271366cec09",
+      "concept-d377375fe77d",
+      "concept-4c552767f074",
+      "concept-dd882975dc87"
+    ],
+    "notes": {
+      "sourcePages": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        76
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p078",
+    "type": "contribution",
+    "label": "Changement d’esprit, changement d’état d’esprit ?",
+    "title": "Changement d’esprit, changement d’état d’esprit ?",
+    "subtitle": null,
+    "documentType": "Entretien",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 78,
+    "printedEnd": 81,
+    "pdfStart": 80,
+    "pdfEnd": 83,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 80,
+      "pdfEnd": 83,
+      "printedStart": 78,
+      "printedEnd": 81,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Cet entretien porte sur l’interdisciplinarité et les médiations scientifiques à Nantes Université. Le programme « Science avec et pour la société » et le projet Forger servent de cadre à une réflexion sur les interfaces entre recherche et société. L’échange interroge la diversité des formats de transmission, l’ouverture des institutions et les conditions du débat public. Les enjeux de transformation écologique conduisent à rapprocher savoirs universitaires, pratiques créatives et expériences sociales. Le dialogue souligne que la coexistence de plusieurs disciplines ne suffit pas à produire une coopération : celle-ci implique un travail sur les questions communes, les publics et les modes de médiation.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-7fe7a14c757d",
+      "person-53e62f82af01"
+    ],
+    "affiliations": [
+      {
+        "author": "person-7fe7a14c757d",
+        "literal": "Enseignant-chercheur à l’École nationale supérieure d’architecture de Nantes, Centre de recherche nantais Architectures Urbanités (ENSAN, CRENAU), vice-président Transformation écologique et médiations scientifiques de Nantes Université",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 80,
+          "pdfEnd": 80,
+          "printedStart": 78,
+          "printedEnd": 78,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-53e62f82af01",
+        "literal": "Chargée d’études documentaires du ministère de la Culture, personnel d’appui à la recherche du Centre de recherche nantais Architectures Urbanités (ENSAN, CRENAU), coorganisatrice des journées Faire·Dire (écritures alternatives de la recherche)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 80,
+          "pdfEnd": 80,
+          "printedStart": 78,
+          "printedEnd": 78,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=80",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-7271366cec09",
+      "concept-5633202f8e02",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-246445d969ab"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d",
+      "discipline-aec193f1feec",
+      "discipline-331e9b63d605",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-53fef8079837",
+      "institution-ff0449596546",
+      "institution-ea972192bee5",
+      "institution-f2d20db6e4a1"
+    ],
+    "projects": [
+      "project-a5a22bf8f751",
+      "project-814ccdfae081"
+    ],
+    "methods": [
+      "method-79fd40d44ba2",
+      "method-df03533b7f85"
+    ],
+    "mainSubject": "Changement d’esprit, changement d’état d’esprit ?",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-7271366cec09",
+      "concept-5633202f8e02",
+      "concept-15341b15739c",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        80,
+        81,
+        82,
+        83
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        83
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        80
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p082",
+    "type": "contribution",
+    "label": "Enquêter Aaton, une fabrique de cinéma",
+    "title": "Enquêter Aaton, une fabrique de cinéma",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 82,
+    "printedEnd": 84,
+    "pdfStart": 84,
+    "pdfEnd": 86,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 84,
+      "pdfEnd": 86,
+      "printedStart": 82,
+      "printedEnd": 84,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La recherche consacrée à Aaton étudie les relations entre innovation cinématographique, espaces de travail et territoire grenoblois. L’histoire de l’entreprise et de ses machines est abordée à travers les techniques, l’architecture, les ambiances urbaines et la production d’images. L’enquête-collecte combine exploration des lieux, archives et entretiens avec les acteurs. Elle cherche à documenter les savoir-faire et les interactions entre ateliers et quartier. Les formes plastiques produites par la recherche prolongent cette investigation. La contribution montre comment un objet situé conduit à articuler plusieurs disciplines et à laisser une place aux découvertes imprévues dans le parcours d’enquête.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-eb82edd06e95",
+      "person-d5ad8a292109",
+      "person-f13e8f6d581d"
+    ],
+    "affiliations": [
+      {
+        "author": "person-eb82edd06e95",
+        "literal": "Docteure en cinéma, chercheuse associée au Laboratoire Arts Pratiques et Poétique, Université Rennes 2, et au laboratoire Arts et pratiques du texte, de l’image, de l’écran et de la scène (LITT&ARTS), Université Grenoble-Alpes (UGA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-d5ad8a292109",
+        "literal": "Cinéaste et maître de conférences en cinéma, UGA, département Arts du spectacle, LITT&ARTS",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-f13e8f6d581d",
+        "literal": "Professeur, École nationale supérieure d’architecture (ENSA) de Grenoble, UGA, laboratoire Ambiances Architectures Urbanités (AAU), Centre de recherche sur l’espace sonore et l’environnement urbain (CRESSON)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 84,
+          "pdfEnd": 84,
+          "printedStart": 82,
+          "printedEnd": 82,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=84",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-2a0823ed5124",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-01091e7ef1c3"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-d15eec53207e",
+      "discipline-0fb325ea7e26",
+      "discipline-f7b6b7c583af",
+      "discipline-06157b4d4818",
+      "discipline-331e9b63d605",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-e019c246d9d3",
+      "institution-d825217e8352",
+      "institution-ed90cbe1942b",
+      "institution-520f157f3d54",
+      "institution-870d2ba664ae",
+      "institution-b56fcfc02c78",
+      "institution-a00101d808b8",
+      "institution-3ef9bfb479f1"
+    ],
+    "projects": [
+      "project-43dd1e4f1284",
+      "project-95ac0aed6892"
+    ],
+    "methods": [
+      "method-df03533b7f85",
+      "method-d89e613fd6ed",
+      "method-929b54e1bdc6"
+    ],
+    "mainSubject": "Enquêter Aaton, une fabrique de cinéma",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-2a0823ed5124",
+      "concept-15341b15739c",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        84,
+        85,
+        86
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        85
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        84
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p085",
+    "type": "contribution",
+    "label": "Penser l’urbain par l’image : douze ans de recherche-création collective",
+    "title": "Penser l’urbain par l’image : douze ans de recherche-création collective",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 85,
+    "printedEnd": 88,
+    "pdfStart": 87,
+    "pdfEnd": 90,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 87,
+      "pdfEnd": 90,
+      "printedStart": 85,
+      "printedEnd": 88,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Le collectif « Penser l’urbain par l’image » revient sur une démarche de recherche-création conduite depuis 2012. Réunissant des chercheuses issues de plusieurs disciplines et pratiquant la photographie ou la vidéo, il considère l’image comme outil de production de connaissances. Les séminaires, résidences et expérimentations collectives déplacent les frontières entre pratiques artistiques et études urbaines. Le partage des regards nourrit un récit de la ville attentif aux expériences et aux positions des enquêtrices. La contribution expose les modalités de ces collaborations et leur dimension réflexive, en interrogeant la place de l’image dans l’investigation, l’écriture et la médiation de la recherche.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-81de834d4c38",
+      "person-a800ff620692",
+      "person-e251c9068f4d"
+    ],
+    "affiliations": [
+      {
+        "author": "person-81de834d4c38",
+        "literal": "Architecte, enseignante-chercheuse, docteure en urbanisme, Laboratoire de recherche en projet de paysage (LAREP) de l’École nationale supérieure de paysage",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-a800ff620692",
+        "literal": "Maîtresse de conférences à l’École d’urbanisme de Paris, chercheuse au Centre de Recherche sur l’Habitat (CRH) – Laboratoire Architecture Ville Urbanisme Environnement (LAVUE, UMR 7218 CNRS) et à l’Université Paris-Est Créteil, LAB’URBA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-e251c9068f4d",
+        "literal": "Enseignante en anthropologie et cinéma à l’École nationale supérieure d’architecture (ENSA) de Paris-La Villette, chercheuse au Laboratoire Architecture et Anthropologie (LAA) – Laboratoire Architecture Ville Urbanisme Environnement (LAVUE, UMR 7218 CNRS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 87,
+          "pdfEnd": 87,
+          "printedStart": 85,
+          "printedEnd": 85,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=87",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-b1ce96c3e0e9",
+      "concept-4a1898716ef6",
+      "concept-246445d969ab",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d",
+      "discipline-331e9b63d605",
+      "discipline-b815843425f6"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-b4463db55c6b",
+      "institution-5914739f4b5d",
+      "institution-e0ec1f712dab",
+      "institution-5a4172f0db08",
+      "institution-5b9c8cdba9e6",
+      "institution-d78cf40396e7"
+    ],
+    "projects": [
+      "project-151841b22607"
+    ],
+    "methods": [
+      "method-772c6953848b",
+      "method-df03533b7f85",
+      "method-17d33fae154e",
+      "method-cfd9cee7da5b",
+      "method-2712cdf504b6"
+    ],
+    "mainSubject": "Penser l’urbain par l’image : douze ans de recherche-création collective",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-b1ce96c3e0e9"
+    ],
+    "notes": {
+      "sourcePages": [
+        87,
+        90
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        87
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p089",
+    "type": "contribution",
+    "label": "Un éléphant blanc dans un jeu de quilles",
+    "title": "Un éléphant blanc dans un jeu de quilles",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 89,
+    "printedEnd": 93,
+    "pdfStart": 91,
+    "pdfEnd": 95,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 91,
+      "pdfEnd": 95,
+      "printedStart": 89,
+      "printedEnd": 93,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=91",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article examine les difficultés d’intégration de l’écologie fonctionnelle dans l’enseignement et la recherche en architecture. Il distingue les approches déjà consacrées à l’énergie, aux matériaux et aux usages d’une connaissance plus approfondie des systèmes vivants. Les travaux du réseau ENSAECO servent de point d’appui pour décrire la diversité des initiatives et les limites rencontrées. La contribution interroge les cadres disciplinaires des écoles et leurs conséquences sur les pratiques de projet. Elle invite à articuler compétences architecturales, approches écologiques et transformations des milieux, en tenant compte des tensions entre impératifs environnementaux, cultures professionnelles et organisation des enseignements.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-767a6b7d55dd"
+    ],
+    "affiliations": [
+      {
+        "author": "person-767a6b7d55dd",
+        "literal": "Professeur d’architecture à l’École nationale supérieure d’architecture de Paris-Val de Seine (ENSAPLV), Groupe d’études et de recherches Philosophie, Architecture, Urbain (GERPHAU) – Centre d’écologie et des sciences de la conservation (CESCO, UMR CNRS 7204, Muséum national d’histoire naturelle), associé agence XLGD",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 91,
+          "pdfEnd": 91,
+          "printedStart": 89,
+          "printedEnd": 89,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=91",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-d15eec53207e",
+      "discipline-aec193f1feec",
+      "discipline-97d0f8b65803",
+      "discipline-331e9b63d605",
+      "discipline-124a66b955cc",
+      "discipline-2e358994588c"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-8c11cd21691f",
+      "institution-22b131aff5c3",
+      "institution-83334a94d3fc",
+      "institution-ba0ff146aa2a",
+      "institution-299ddbe7d740"
+    ],
+    "projects": [
+      "project-86c9c198f7df",
+      "project-9a2e6f03eea8",
+      "project-095e95c888b5"
+    ],
+    "methods": [
+      "method-bd0046d33b54",
+      "method-772c6953848b",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Un éléphant blanc dans un jeu de quilles",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139"
+    ],
+    "notes": {
+      "sourcePages": [
+        91
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        95
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        92,
+        94,
+        95
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        91
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p094",
+    "type": "contribution",
+    "label": "No discipline ?",
+    "title": "No discipline ?",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 94,
+    "printedEnd": 97,
+    "pdfStart": 96,
+    "pdfEnd": 99,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 96,
+      "pdfEnd": 99,
+      "printedStart": 94,
+      "printedEnd": 97,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs interrogent la porosité des disciplines à partir de leurs pratiques d’architectes, d’enseignants et de chercheurs. L’approche designbuild associe conception et construction dans une même expérience et remet en question la séparation entre le projet et le chantier. Les exemples pédagogiques présentés font place au contact direct avec les matériaux, les lieux et les personnes. L’apprentissage expérientiel devient un moyen de développer une conscience technique, environnementale et sociale de l’architecture. La contribution examine ce que ces démarches font aux rôles professionnels et aux normes de formation, en soulignant la transmission de connaissances par le faire et la coopération.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-39b98182449d",
+      "person-c9fe7376dca9"
+    ],
+    "affiliations": [
+      {
+        "author": "person-39b98182449d",
+        "literal": "Maître de conférences, architecte (Registered Architect [architecte agréé], États-Unis), École nationale supérieure d’architecture (ENSA) de Grenoble, Université Grenoble-Alpes, unité de recherche Architecture, environnement & cultures constructives (AE&CC), équipe CRAterre",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 96,
+          "pdfEnd": 96,
+          "printedStart": 94,
+          "printedEnd": 94,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-c9fe7376dca9",
+        "literal": "Professeure, architecte DPLG, École nationale supérieure d’architecture (ENSA) de Grenoble, Université Grenoble-Alpes, unité de recherche Architecture, environnement & cultures constructives (AE&CC), équipe CRAterre",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 96,
+          "pdfEnd": 96,
+          "printedStart": 94,
+          "printedEnd": 94,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=96",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-f6c933d25123",
+      "concept-c8f405cbf138",
+      "concept-b1ce96c3e0e9",
+      "concept-4856d20b49bc",
+      "concept-246445d969ab"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e",
+      "discipline-06157b4d4818",
+      "discipline-124a66b955cc"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e019c246d9d3",
+      "institution-b56fcfc02c78",
+      "institution-93e6a8842990",
+      "institution-8706fd21afa7",
+      "institution-28ea97bb535e"
+    ],
+    "projects": [
+      "project-19dce5f68521",
+      "project-046031cd43f3"
+    ],
+    "methods": [
+      "method-cc02b77ca68f",
+      "method-df03533b7f85",
+      "method-1b4565a6c29a",
+      "method-b8a679130703",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "No discipline ?",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-f6c933d25123",
+      "concept-c8f405cbf138",
+      "concept-b1ce96c3e0e9",
+      "concept-4856d20b49bc",
+      "concept-246445d969ab"
+    ],
+    "notes": {
+      "sourcePages": [
+        96,
+        97,
+        98,
+        99
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        96,
+        97,
+        98,
+        99
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        96
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p098",
+    "type": "contribution",
+    "label": "L’expérientiel selon les Grands Ateliers Innovation Architecture (GAIA) : comment développer une recherche indisciplinée, de la théorie au faire en architecture ?",
+    "title": "L’expérientiel selon les Grands Ateliers Innovation Architecture (GAIA) : comment développer une recherche indisciplinée, de la théorie au faire en architecture ?",
+    "subtitle": null,
+    "documentType": "Entretien",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 98,
+    "printedEnd": 103,
+    "pdfStart": 100,
+    "pdfEnd": 105,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 100,
+      "pdfEnd": 105,
+      "printedStart": 98,
+      "printedEnd": 103,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Cet entretien retrace la création et le développement des Grands Ateliers Innovation Architecture. Le lieu permet aux étudiants et aux enseignants de rapprocher la conception de la mise en œuvre, notamment par l’expérimentation à l’échelle réelle. La manipulation des matériaux et l’engagement corporel complètent les apprentissages théoriques. L’échange revient sur les initiatives collectives, les partenariats et les événements qui ont préparé cette organisation pédagogique. Il présente l’expérientiel comme une démarche qui traverse les frontières entre architecture, ingénierie et art. Le texte interroge les conditions de transmission et de recherche rendues possibles par un espace partagé dédié au faire.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-fb70c91c233b",
+      "person-99f2a4330fdb"
+    ],
+    "affiliations": [
+      {
+        "author": "person-fb70c91c233b",
+        "literal": "Directeur général des Grands Ateliers Innovation Architecture (GAIA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 100,
+          "pdfEnd": 100,
+          "printedStart": 98,
+          "printedEnd": 98,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-99f2a4330fdb",
+        "literal": "Chargée de mission, Direction générale de la démocratie culturelle, des enseignements et de la recherche, Sous- direction de l’enseignement supérieur et de la recherche en architecture et en paysage, Bureau de l’enseignement et de la recherche, ministère de la Culture",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 100,
+          "pdfEnd": 100,
+          "printedStart": 98,
+          "printedEnd": 98,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=100",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-b1ce96c3e0e9"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-d15eec53207e"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-ea972192bee5",
+      "institution-b56fcfc02c78",
+      "institution-28ea97bb535e"
+    ],
+    "projects": [
+      "project-7a21478578d0",
+      "project-046031cd43f3"
+    ],
+    "methods": [
+      "method-df03533b7f85",
+      "method-b8a679130703",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "L’expérientiel selon les Grands Ateliers Innovation Architecture (GAIA) : comment développer une recherche indisciplinée, de la théorie au faire en architecture ?",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-15341b15739c",
+      "concept-b1ce96c3e0e9"
+    ],
+    "notes": {
+      "sourcePages": [
+        101,
+        102,
+        103
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        100
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p104",
+    "type": "contribution",
+    "label": "Voyage dans le temps : des archives télévision et radio pour observer l’évolution des voix",
+    "title": "Voyage dans le temps : des archives télévision et radio pour observer l’évolution des voix",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 3,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 104,
+    "printedEnd": 107,
+    "pdfStart": 106,
+    "pdfEnd": 109,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 106,
+      "pdfEnd": 109,
+      "printedStart": 104,
+      "printedEnd": 107,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article présente une exploitation des archives télévisuelles et radiophoniques de l’INA pour étudier l’évolution des voix depuis les années 1950. Le projet Gender Equality Monitor associe linguistique, sociologie, phonétique, acoustique et intelligence artificielle. Des méthodes de segmentation en locuteurs permettent d’isoler des prises de parole dans de grands volumes d’enregistrements. La comparaison diachronique nécessite de contrôler les effets de l’âge, du genre, des situations de parole et des techniques d’enregistrement. La contribution explique la constitution de cette ressource et les questions qu’elle rend accessibles, en distinguant les caractéristiques physiologiques des voix de leurs dimensions sociales et historiques.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-bbcd7afeec69",
+      "person-95b555840a6a",
+      "person-6cd4afc6816f",
+      "person-d45c7679e565",
+      "person-66be21419585",
+      "person-6a749647de58",
+      "person-799b24f6c8d1",
+      "person-61c5d9e1a32b",
+      "person-f3757b6148f4",
+      "person-948eeb0c074b",
+      "person-ade864868663"
+    ],
+    "affiliations": [
+      {
+        "author": "person-bbcd7afeec69",
+        "literal": "Chercheur, Institut national de l’audiovisuel (INA)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-95b555840a6a",
+        "literal": "Documentaliste multimédia, INA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-6cd4afc6816f",
+        "literal": "Professeure émérite, Laboratoire d’études et de recherches appliquées en sciences sociales (LERASS)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-d45c7679e565",
+        "literal": "Doctorant, INA – Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-66be21419585",
+        "literal": "Chercheur associé, University of Edinburgh, United Kingdom",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-6a749647de58",
+        "literal": "Professeur, Laboratoire d’informatique de l’Université du Mans (LIUM)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-799b24f6c8d1",
+        "literal": "Chercheur, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-61c5d9e1a32b",
+        "literal": "Responsable du département Valorisation scientifique, INA",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-f3757b6148f4",
+        "literal": "Chercheur, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-948eeb0c074b",
+        "literal": "Professeure, Laboratoire d’informatique de l’Université du Mans (LIUM)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-ade864868663",
+        "literal": "Post-doctorant, Université Paris-Saclay, Laboratoire interdisciplinaire des sciences du numérique (LISN), UMR CNRS 9015",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 106,
+          "pdfEnd": 106,
+          "printedStart": 104,
+          "printedEnd": 104,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=106",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-4fe47baaa01a",
+      "concept-4c552767f074",
+      "concept-4856d20b49bc",
+      "concept-dd882975dc87"
+    ],
+    "disciplines": [
+      "discipline-1f4a119a86e8",
+      "discipline-b56e2b6f113d",
+      "discipline-97d0f8b65803",
+      "discipline-a7515f385b13",
+      "discipline-83be91caa4f1"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-7cadab457ad8",
+      "institution-fcfa9381ed96",
+      "institution-870d2ba664ae",
+      "institution-f46b88478baf",
+      "institution-9f273f61f7cb",
+      "institution-5358dd781194",
+      "institution-9ffc21de60b3",
+      "institution-b0fecae0f6ed"
+    ],
+    "projects": [
+      "project-4cfbf05e4493",
+      "project-14a7a0b12457"
+    ],
+    "methods": [
+      "method-772c6953848b",
+      "method-f9751575f198",
+      "method-4d377559f1ee",
+      "method-929b54e1bdc6"
+    ],
+    "mainSubject": "Voyage dans le temps : des archives télévision et radio pour observer l’évolution des voix",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-4fe47baaa01a",
+      "concept-4c552767f074",
+      "concept-4856d20b49bc"
+    ],
+    "notes": {
+      "sourcePages": [
+        107,
+        108,
+        109
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        106
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p110",
+    "type": "contribution",
+    "label": "Épistémologie et (in)disciplines",
+    "title": "Épistémologie et (in)disciplines",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 110,
+    "printedEnd": 112,
+    "pdfStart": 112,
+    "pdfEnd": 114,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 112,
+      "pdfEnd": 114,
+      "printedStart": 110,
+      "printedEnd": 112,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=112",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "François Rastier examine les conditions épistémologiques de l’interdisciplinarité et de l’indisciplinarité. Les disciplines scientifiques sont décrites par leurs domaines d’objectivation, leurs méthodes et leurs communautés d’évaluation. La coopération ne suppose pas nécessairement leur fusion, mais peut reposer sur des fonctions complémentaires et des déplacements de frontières. Le texte discute les relations entre fins et moyens dans la recherche et la circulation des outils formels entre domaines. Il invite à préserver les exigences de rationalité et d’explicitation des méthodes. Cette réflexion critique éclaire les limites des discours de dépassement disciplinaire et les conditions d’une production de connaissances partageables.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-018b33336330"
+    ],
+    "affiliations": [
+      {
+        "author": "person-018b33336330",
+        "literal": "Directeur de recherche (honoraire) CNRS, Équipe textes, informatique, multilinguisme, Institut national des langues et civilisations orientales (INALCO)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 112,
+          "pdfEnd": 112,
+          "printedStart": 110,
+          "printedEnd": 110,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=112",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4856d20b49bc",
+      "concept-01091e7ef1c3"
+    ],
+    "disciplines": [
+      "discipline-a6993f8f3f26",
+      "discipline-d15eec53207e",
+      "discipline-1f4a119a86e8",
+      "discipline-b56e2b6f113d",
+      "discipline-97d0f8b65803",
+      "discipline-0fb325ea7e26",
+      "discipline-a0a7cb78897e",
+      "discipline-06157b4d4818",
+      "discipline-43b55e38a19e",
+      "discipline-91693bb7e567",
+      "discipline-124a66b955cc"
+    ],
+    "institutions": [
+      "institution-e6405787e8a9",
+      "institution-7cadab457ad8",
+      "institution-3d937ad70f1a"
+    ],
+    "projects": [],
+    "methods": [],
+    "mainSubject": "Épistémologie et (in)disciplines",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9"
+    ],
+    "notes": {
+      "sourcePages": [
+        113,
+        114
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        114
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        113
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        112
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p113",
+    "type": "contribution",
+    "label": "La zoosémiotique en sciences du langage. Une recherche (in)disciplinée",
+    "title": "La zoosémiotique en sciences du langage. Une recherche (in)disciplinée",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 113,
+    "printedEnd": 118,
+    "pdfStart": 115,
+    "pdfEnd": 120,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 115,
+      "pdfEnd": 120,
+      "printedStart": 113,
+      "printedEnd": 118,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=115",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’article présente l’entrée des animaux vivants dans les sciences du langage à travers la zoosémiotique. L’autrice associe observations de terrain, innovations théoriques et travail lexical pour étudier les expressions, les émotions et les échanges entre animaux ou avec les humains. Elle interroge les différences entre les cadres de la recherche innovante et ceux de l’enseignement universitaire. La traversée des frontières disciplinaires est envisagée comme une prise de risque scientifique nécessitant des méthodes et une explicitation des concepts. La contribution situe cette démarche dans une écoute des transformations sociales et dans une réflexion sur les langages, la traduction et le vivant.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-cbcaf2634ae1"
+    ],
+    "affiliations": [
+      {
+        "author": "person-cbcaf2634ae1",
+        "literal": "Maîtresse de conférences HDR, Sorbonne Université, Faculté des lettres, École doctorale 433 Concepts et langages, unité de recherche 4509 Sens, Texte, Informatique, Histoire (STIH), Présidente fondatrice de la Société française de zoosémiotique",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 115,
+          "pdfEnd": 115,
+          "printedStart": 113,
+          "printedEnd": 113,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=115",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-1652546e48a5",
+      "concept-6bea0b791710",
+      "concept-1b350c521ddc",
+      "concept-dd882975dc87",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-a6993f8f3f26",
+      "discipline-d15eec53207e",
+      "discipline-1f4a119a86e8",
+      "discipline-fd40025b96c2",
+      "discipline-b56e2b6f113d",
+      "discipline-97d0f8b65803",
+      "discipline-0fb325ea7e26",
+      "discipline-f7b6b7c583af",
+      "discipline-a7515f385b13",
+      "discipline-124a66b955cc",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-3b535182cc8b",
+      "institution-282f03d30cac",
+      "institution-3a8a72ac7937"
+    ],
+    "projects": [],
+    "methods": [
+      "method-772c6953848b"
+    ],
+    "mainSubject": "La zoosémiotique en sciences du langage. Une recherche (in)disciplinée",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-2a0823ed5124",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        115
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p119",
+    "type": "contribution",
+    "label": "La recherche et son double : architecture et santé. La chaire Archidessa à l’œuvre",
+    "title": "La recherche et son double : architecture et santé. La chaire Archidessa à l’œuvre",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 119,
+    "printedEnd": 122,
+    "pdfStart": 121,
+    "pdfEnd": 124,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 121,
+      "pdfEnd": 124,
+      "printedStart": 119,
+      "printedEnd": 122,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La chaire Archidessa articule architecture, design et santé pour interroger les espaces de soin et leurs transformations. L’article présente son origine, ses partenariats et son ancrage pédagogique à l’École nationale supérieure d’architecture Paris-Val de Seine. Les projets rapprochent connaissances techniques, usages et dimensions sociales et culturelles de l’habitabilité. Les besoins des patients et des personnels occupent une place centrale dans cette réflexion. La contribution aborde notamment les transformations de sites hospitaliers et les relations entre recherche, enseignement et pratiques professionnelles. Elle décrit une pensée du projet tournée vers l’anticipation et l’amélioration des conditions de vie.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-5e852ba75fc5",
+      "person-05e74fa9c7d7",
+      "person-df55b82f99f9"
+    ],
+    "affiliations": [
+      {
+        "author": "person-5e852ba75fc5",
+        "literal": "Responsable scientifique de la chaire Archidessa, professeur HdR émérite, architecte, docteur en histoire de l’architecture, Université Paris 1 Panthéon-Sorbonne, École nationale supérieure d’architecture Paris-Val de Seine (ENSAPVS), chercheur au laboratoire Environnements numériques, cultures architecturales et urbaines (EVCAU)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-05e74fa9c7d7",
+        "literal": "Coordinatrice du comité de pilotage de la chaire Archidessa, enseignante- chercheuse, ENSAPVS, EVCAU, architecte (agence Maàpa)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-df55b82f99f9",
+        "literal": "Membre du comité d’organisation de la chaire Archidessa, enseignant-chercheur, ENSAPVS, EVCAU, architecte (agence CAMPO architectures)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 121,
+          "pdfEnd": 121,
+          "printedStart": 119,
+          "printedEnd": 119,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=121",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4fe47baaa01a",
+      "concept-9c42e3eab634",
+      "concept-5f2793c5bde0"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e",
+      "discipline-658af4d53a9d",
+      "discipline-b56e2b6f113d",
+      "discipline-124a66b955cc",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-4bd252b2c34f",
+      "institution-299ddbe7d740",
+      "institution-ba7ee4550cf5",
+      "institution-6ee524d447e6"
+    ],
+    "projects": [
+      "project-87f99e38b950"
+    ],
+    "methods": [
+      "method-60b15b58271c"
+    ],
+    "mainSubject": "La recherche et son double : architecture et santé. La chaire Archidessa à l’œuvre",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-e3ef726c0edf",
+      "concept-0a3feb6af139",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9"
+    ],
+    "notes": {
+      "sourcePages": [
+        121,
+        122,
+        123,
+        124
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        124
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        121,
+        122
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        121
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p123",
+    "type": "contribution",
+    "label": "Vivre avec une maladie génétique rare : penser les vulnérabilités, activer les capabilités. La chaire VULCA",
+    "title": "Vivre avec une maladie génétique rare : penser les vulnérabilités, activer les capabilités. La chaire VULCA",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 123,
+    "printedEnd": 127,
+    "pdfStart": 125,
+    "pdfEnd": 129,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 125,
+      "pdfEnd": 129,
+      "printedStart": 123,
+      "printedEnd": 127,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La chaire VULCA associe médecine, design, sciences cognitives et sciences humaines autour de la vie avec une maladie génétique rare. Elle entend répondre aux difficultés quotidiennes que les seules réponses médicales ne permettent pas toujours de résoudre. L’écoute des personnes concernées, les récits et la coconstruction orientent les expérimentations. La notion de capabilité déplace l’attention des limitations vers les possibilités réelles d’agir, de choisir et de se projeter. La contribution présente cette coopération entre institutions et savoirs, en insistant sur la qualité de vie, les relations de soin et la place des expériences vécues dans la recherche.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-069a504e6f18",
+      "person-131b939f33dd",
+      "person-6b1abb701b16"
+    ],
+    "affiliations": [
+      {
+        "author": "person-069a504e6f18",
+        "literal": "Coordinatrice scientifique chaire VULCA et Professeure des universités – Praticienne Hospitalière en Médecine Bucco-Dentaire, Institut Imagine/hôpital Necker-Enfants Malades, AP-HP",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-131b939f33dd",
+        "literal": "Coordinatrice scientifique chaire VULCA et directrice du Département d’études cognitives, École normale supérieure – Université Paris Sciences et Lettres (ENS-PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-6b1abb701b16",
+        "literal": "Coordinatrice scientifique chaire VULCA, responsable du groupe de recherche Symbiose EnsadLab, enseignante design, designer, École des Arts Décoratifs – PSL",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 125,
+          "pdfEnd": 125,
+          "printedStart": 123,
+          "printedEnd": 123,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=125",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-fdc41f1eaffc",
+      "concept-54c8b0dbf40a",
+      "concept-4fe47baaa01a",
+      "concept-9c42e3eab634",
+      "concept-1b350c521ddc",
+      "concept-4c552767f074",
+      "concept-dd882975dc87"
+    ],
+    "disciplines": [
+      "discipline-a77de8a6daa1",
+      "discipline-658af4d53a9d",
+      "discipline-0fb325ea7e26",
+      "discipline-a0a7cb78897e",
+      "discipline-124a66b955cc",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-19e889ddd4b5",
+      "institution-d64f9de564b3",
+      "institution-9a63abbf28ee",
+      "institution-6ee524d447e6",
+      "institution-957e1a802b7e",
+      "institution-017612b90e14",
+      "institution-596f9e943dd5"
+    ],
+    "projects": [
+      "project-d5bae728782c",
+      "project-a2dfb8add345",
+      "project-514f3802e68c",
+      "project-4cfbf05e4493",
+      "project-36737760a183",
+      "project-eb52c13b1d98",
+      "project-25b380d8dad7",
+      "project-bd3a92d8ddd3",
+      "project-d9c9ffaef1a4",
+      "project-d54d4cb5442b"
+    ],
+    "methods": [
+      "method-60b15b58271c",
+      "method-79fd40d44ba2",
+      "method-ce95d05b5bc3",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Vivre avec une maladie génétique rare : penser les vulnérabilités, activer les capabilités. La chaire VULCA",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c8f405cbf138",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9"
+    ],
+    "notes": {
+      "sourcePages": [
+        127,
+        129
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [
+        129
+      ],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        125,
+        126,
+        127,
+        128,
+        129
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        125
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p128",
+    "type": "contribution",
+    "label": "Brain Roads. Vers une diplomatie interdisciplinaire pour dessiner la neuroplasticité",
+    "title": "Brain Roads. Vers une diplomatie interdisciplinaire pour dessiner la neuroplasticité",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 128,
+    "printedEnd": 131,
+    "pdfStart": 130,
+    "pdfEnd": 133,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 130,
+      "pdfEnd": 133,
+      "printedStart": 128,
+      "printedEnd": 131,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=130",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Brain Roads réunit art, design graphique, informatique, sciences sociales, neurosciences et neurochirurgie autour des représentations du cerveau. Le projet cherche à concevoir de nouvelles images de la neuroplasticité et des outils interactifs d’exploration de la matière blanche. L’article interroge les conventions visuelles et les limites des images issues de dispositifs et de traitements algorithmiques. Le travail collectif nécessite un espace de discussion où les connaissances et les objectifs sont partagés entre disciplines. La contribution présente cette démarche comme une diplomatie de recherche attentive aux incertitudes de la représentation et aux usages des images dans les pratiques scientifiques et cliniques.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-87d4d986f1ab"
+    ],
+    "affiliations": [
+      {
+        "author": "person-87d4d986f1ab",
+        "literal": "Designer graphique, enseignant et chercheur à l’École supérieure d’art et de design (ÉSAD) de Reims, membre associé du cluster d’excellence Matters of Activity. Image Space Material/ Humboldt-Universität zu Berlin",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 130,
+          "pdfEnd": 130,
+          "printedStart": 128,
+          "printedEnd": 128,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=130",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-65b92fe9763e",
+      "concept-1b350c521ddc"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-a77de8a6daa1",
+      "discipline-658af4d53a9d",
+      "discipline-97d0f8b65803",
+      "discipline-01c34cf1082c"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-cf41ef5cc7c0",
+      "institution-ed7a93288f32",
+      "institution-0823c4918aee",
+      "institution-e6200a6e91f3",
+      "institution-fb5ab1faca8b",
+      "institution-b87a311f13a3",
+      "institution-977b2af299fd"
+    ],
+    "projects": [
+      "project-4028988604f9"
+    ],
+    "methods": [
+      "method-772c6953848b"
+    ],
+    "mainSubject": "Brain Roads. Vers une diplomatie interdisciplinaire pour dessiner la neuroplasticité",
+    "secondarySubjects": [
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-65b92fe9763e"
+    ],
+    "notes": {
+      "sourcePages": [
+        130,
+        131,
+        132,
+        133
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        131,
+        132,
+        133
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        130
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p132",
+    "type": "contribution",
+    "label": "« Recherches indisciplinées » dans le champ académique : contradiction, supercherie ou nécessité ?",
+    "title": "« Recherches indisciplinées » dans le champ académique : contradiction, supercherie ou nécessité ?",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 132,
+    "printedEnd": 135,
+    "pdfStart": 134,
+    "pdfEnd": 137,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 134,
+      "pdfEnd": 137,
+      "printedStart": 132,
+      "printedEnd": 135,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs interrogent la place des recherches indisciplinées dans les transformations du monde académique. L’indisciplinarité est abordée comme une position critique permettant de travailler des objets et des frictions méthodologiques difficiles à classer. Le texte examine aussi le risque de convertir cette ouverture en norme institutionnelle ou en critère de reconnaissance. Le doctorat SACRe et des démarches de recherche-création servent de points d’appui à la réflexion. La contribution met en discussion les conditions de légitimation de formes spécifiques de connaissance et la nécessité d’une rigueur située, tout en maintenant des échanges avec d’autres disciplines et des critères explicites de recherche.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-b7dcfe1476cd",
+      "person-05a13f1d7456",
+      "person-7942959bf479"
+    ],
+    "affiliations": [
+      {
+        "author": "person-b7dcfe1476cd",
+        "literal": "Directeur de la recherche de l’École des Arts Décoratifs (ENSAD) – Université Paris Sciences et Lettres (PSL), directeur du laboratoire SACRe, EA 7410",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-05a13f1d7456",
+        "literal": "Doctorant, EnsadLab, École des Arts Décoratifs-PSL, SACRe EA 7410",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-7942959bf479",
+        "literal": "Doctorante, École des Mines – PSL, Centre de robotique Mines-Paris Tech (CAOR), ED 621 Ingénierie des systèmes, matériaux, mécanique, énergétique (ISMME)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 134,
+          "pdfEnd": 134,
+          "printedStart": 132,
+          "printedEnd": 132,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=134",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-dd882975dc87",
+      "concept-d8fa36a4b43d"
+    ],
+    "disciplines": [
+      "discipline-a77de8a6daa1",
+      "discipline-b56e2b6f113d",
+      "discipline-97d0f8b65803"
+    ],
+    "institutions": [
+      "institution-19e889ddd4b5",
+      "institution-d64f9de564b3",
+      "institution-9a63abbf28ee",
+      "institution-a9fa21553998",
+      "institution-2b018ca52710",
+      "institution-cf3657c9d0dc"
+    ],
+    "projects": [
+      "project-4cfbf05e4493",
+      "project-a9fa21553998"
+    ],
+    "methods": [
+      "method-3a096452ac6e",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "« Recherches indisciplinées » dans le champ académique : contradiction, supercherie ou nécessité ?",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-c25d8f1d28bd",
+      "concept-15341b15739c",
+      "concept-d377375fe77d"
+    ],
+    "notes": {
+      "sourcePages": [
+        134,
+        135,
+        136,
+        137
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        135,
+        136,
+        137
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        134
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p136",
+    "type": "contribution",
+    "label": "Un regard qui se faufile dans des interstices : trajectoire indisciplinée entre actes scientifiques et artistiques",
+    "title": "Un regard qui se faufile dans des interstices : trajectoire indisciplinée entre actes scientifiques et artistiques",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 136,
+    "printedEnd": 142,
+    "pdfStart": 138,
+    "pdfEnd": 144,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 138,
+      "pdfEnd": 144,
+      "printedStart": 136,
+      "printedEnd": 142,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=138",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "L’autrice présente une trajectoire de recherche associant sciences cognitives, études théâtrales et pratiques artistiques. Son enquête doctorale porte sur les dynamiques émotionnelles collectives au théâtre et leur influence sur la réception des représentations. L’objet, situé et éphémère, appelle plusieurs perspectives sans se laisser réduire à l’une d’elles. Le texte défend une spécialisation guidée par la question étudiée, qui ajuste les outils et les méthodes à ses besoins. La position de la chercheuse, entre participation et observation, devient une ressource réflexive. La contribution explore les possibilités et les difficultés de ce travail dans les interstices des appartenances disciplinaires.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-eda7a7ccfa74"
+    ],
+    "affiliations": [
+      {
+        "author": "person-eda7a7ccfa74",
+        "literal": "Doctorante SACRe, Laboratoire de neurosciences cognitives et computationnelles (LNC2 – INSERM U960)/laboratoire SACRe (EA7410), École normale supérieure (ENS)- Université Paris Sciences et Lettres (PSL)",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 138,
+          "pdfEnd": 138,
+          "printedStart": 136,
+          "printedEnd": 136,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=138",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-5633202f8e02",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-1b350c521ddc"
+    ],
+    "disciplines": [
+      "discipline-4ca303a3bf7d",
+      "discipline-d15eec53207e",
+      "discipline-658af4d53a9d",
+      "discipline-b56e2b6f113d",
+      "discipline-aec193f1feec",
+      "discipline-97d0f8b65803",
+      "discipline-0fb325ea7e26",
+      "discipline-a0a7cb78897e",
+      "discipline-eaf1a640c1c1",
+      "discipline-124a66b955cc"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-9a63abbf28ee",
+      "institution-ed90cbe1942b",
+      "institution-017612b90e14",
+      "institution-a9fa21553998",
+      "institution-a52db8e59b6a"
+    ],
+    "projects": [
+      "project-a9fa21553998"
+    ],
+    "methods": [
+      "method-4b13e284676f",
+      "method-cc02b77ca68f",
+      "method-ce95d05b5bc3",
+      "method-929b54e1bdc6",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Un regard qui se faufile dans des interstices : trajectoire indisciplinée entre actes scientifiques et artistiques",
+    "secondarySubjects": [
+      "concept-6f1b76eb7e6e",
+      "concept-cdad1586aa03",
+      "concept-8655b04b497a",
+      "concept-1ef8a0b0c08b",
+      "concept-5633202f8e02",
+      "concept-15341b15739c"
+    ],
+    "notes": {
+      "sourcePages": [
+        138,
+        143,
+        144
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        139,
+        141,
+        142,
+        143,
+        144
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        138
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p143",
+    "type": "contribution",
+    "label": "La flamme et la poésie de la combustion : rencontres indisciplinées",
+    "title": "La flamme et la poésie de la combustion : rencontres indisciplinées",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 143,
+    "printedEnd": 146,
+    "pdfStart": 145,
+    "pdfEnd": 148,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 145,
+      "pdfEnd": 148,
+      "printedStart": 143,
+      "printedEnd": 146,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "La compagnie Carabosse et l’Institut Pprime coopèrent dans le projet « Alphabet de Feu » pour explorer la combustion et ses formes artistiques. Le savoir empirique des installations-spectacles rencontre des méthodes scientifiques d’analyse et d’expérimentation. L’article retrace la mise en relation des équipes, la construction d’un langage partagé et l’élaboration progressive d’une méthodologie. Les variations de durée, de couleur et de forme des flammes deviennent des questions communes. Cette recherche articule scénographie, physique et chimie, avec une attention aux combustibles et aux pratiques. Elle montre comment la confiance et les échanges transforment un objet sensible en terrain de coopération.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-c4431ae9216b",
+      "person-576d3d3b4674",
+      "person-cb0b4db57c25",
+      "person-37ccb6a82d69"
+    ],
+    "affiliations": [
+      {
+        "author": "person-c4431ae9216b",
+        "literal": "Directrice artistique, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-576d3d3b4674",
+        "literal": "Coordinatrice du projet Alphabet de Feu, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-cb0b4db57c25",
+        "literal": "Directeur de production, compagnie Carabosse",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-37ccb6a82d69",
+        "literal": "Maître de conférences, Institut Pprime (UPR 3346 CNRS), École nationale supérieure de mécanique et d’aérotechnique (ENSMA), Université de Poitiers",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 145,
+          "pdfEnd": 145,
+          "printedStart": 143,
+          "printedEnd": 143,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=145",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4a1898716ef6",
+      "concept-93a4dca2fb2e"
+    ],
+    "disciplines": [
+      "discipline-d15eec53207e",
+      "discipline-06157b4d4818",
+      "discipline-43b55e38a19e",
+      "discipline-2e358994588c"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-980b9d6ba136",
+      "institution-6c0f2dad4198",
+      "institution-861f6e70cfe5",
+      "institution-07aaa489dd73",
+      "institution-b6ac785e2a2e"
+    ],
+    "projects": [
+      "project-98044788ffcf",
+      "project-940c3b10439e"
+    ],
+    "methods": [
+      "method-772c6953848b",
+      "method-ce95d05b5bc3",
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "La flamme et la poésie de la combustion : rencontres indisciplinées",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4a1898716ef6",
+      "concept-93a4dca2fb2e"
+    ],
+    "notes": {
+      "sourcePages": [
+        146
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        145,
+        146,
+        147,
+        148
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        145
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  },
+  {
+    "id": "CR149-p147",
+    "type": "contribution",
+    "label": "Penser l’indiscipline : le cabaret comme laboratoire de recherche",
+    "title": "Penser l’indiscipline : le cabaret comme laboratoire de recherche",
+    "subtitle": null,
+    "documentType": "Article",
+    "part": 4,
+    "issue": "CR149",
+    "date": "automne-hiver 2025",
+    "printedStart": 147,
+    "printedEnd": 149,
+    "pdfStart": 149,
+    "pdfEnd": 151,
+    "source": {
+      "document": "CR149",
+      "pdfStart": 149,
+      "pdfEnd": 151,
+      "printedStart": 147,
+      "printedEnd": 149,
+      "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+      "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+    },
+    "status": "attested",
+    "analysisStatus": "proposed",
+    "summary": "Les auteurs envisagent le cabaret comme un terrain de recherche qui déplace les catégories artistiques et scientifiques. Sa variété formelle, son rapport au public et sa dimension subversive appellent des outils attentifs à la discontinuité et à la performance. La rencontre « Indiscipliné cabaret », organisée à Reims en 2025, sert de cadre à une réflexion sur les lieux, l’impertinence et la transmission. L’article examine le mouvement de reconnaissance institutionnelle et les tensions qu’il suscite. Il interroge la possibilité de soutenir et d’enseigner le cabaret tout en préservant les formes d’indiscipline qui participent de son histoire et de sa création.",
+    "summaryProduction": "Résumé documentaire généré par IA, à valider humainement",
+    "authors": [
+      "person-e89f4a432895",
+      "person-2632dfb99625",
+      "person-bdebf71c95e1"
+    ],
+    "affiliations": [
+      {
+        "author": "person-e89f4a432895",
+        "literal": "Directeur du Manège, scène nationale de Reims",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-2632dfb99625",
+        "literal": "Cabarettiste",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      },
+      {
+        "author": "person-bdebf71c95e1",
+        "literal": "Chercheuse associée, Centre d’histoire sociale des mondes contemporains (CHS), Université Paris 1 Panthéon- Sorbonne/CNRS campus Condorcet",
+        "source": {
+          "document": "CR149",
+          "pdfStart": 149,
+          "pdfEnd": 149,
+          "printedStart": 147,
+          "printedEnd": 147,
+          "url": "https://www.culture.gouv.fr/mc/content/download/381549/pdf_file/C%26R-149.pdf?inLanguage=fre-FR&version=4#page=149",
+          "sha256": "08bcf149bce85ea3c40d439211f3ccf179d4247f15318afc3a0e86b41af34a56"
+        },
+        "status": "attested"
+      }
+    ],
+    "concepts": [
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4a1898716ef6",
+      "concept-6fe52dc23f7a",
+      "concept-4856d20b49bc",
+      "concept-246445d969ab"
+    ],
+    "disciplines": [
+      "discipline-a77de8a6daa1",
+      "discipline-d15eec53207e"
+    ],
+    "institutions": [
+      "institution-a4dd1bcf9da4",
+      "institution-e6405787e8a9",
+      "institution-4bd252b2c34f",
+      "institution-980b9d6ba136",
+      "institution-c3a4a1d8c8e8",
+      "institution-7325583378c8"
+    ],
+    "projects": [],
+    "methods": [
+      "method-cfd9cee7da5b"
+    ],
+    "mainSubject": "Penser l’indiscipline : le cabaret comme laboratoire de recherche",
+    "secondarySubjects": [
+      "concept-8655b04b497a",
+      "concept-15341b15739c",
+      "concept-d377375fe77d",
+      "concept-b1ce96c3e0e9",
+      "concept-4a1898716ef6",
+      "concept-6fe52dc23f7a"
+    ],
+    "notes": {
+      "sourcePages": [
+        149,
+        151
+      ],
+      "extraction": "Texte et coordonnées conservés dans le dossier privé ; consulter la publication pour le contenu intégral."
+    },
+    "bibliography": {
+      "sourcePages": [],
+      "status": "Repérage automatique, à contrôler"
+    },
+    "illustrations": {
+      "sourcePages": [
+        149,
+        150,
+        151
+      ],
+      "status": "Localisateurs des légendes et crédits ; aucune illustration redistribuée hors couverture autorisée."
+    },
+    "existingAbstract": {
+      "sourcePages": [
+        149
+      ],
+      "note": "Chapeau éditorial à consulter dans le PDF, non reproduit."
+    }
+  }
+]

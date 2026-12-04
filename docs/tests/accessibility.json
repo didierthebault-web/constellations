@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-04T11:04:56.535Z",
+  "standard": "WCAG 2 A/AA et 2.1 AA — contrôle automatisé axe uniquement, pas un audit RGAA",
+  "views": [
+    {
+      "name": "Introduction",
+      "violations": []
+    },
+    {
+      "name": "Structure et notice",
+      "violations": []
+    },
+    {
+      "name": "Réseau des savoirs",
+      "violations": []
+    },
+    {
+      "name": "Réseau des acteurs",
+      "violations": []
+    },
+    {
+      "name": "Catalogue",
+      "violations": []
+    },
+    {
+      "name": "audit",
+      "violations": []
+    },
+    {
+      "name": "validation",
+      "violations": []
+    },
+    {
+      "name": "exports",
+      "violations": []
+    },
+    {
+      "name": "collection",
+      "violations": []
+    },
+    {
+      "name": "about",
+      "violations": []
+    },
+    {
+      "name": "Introduction mobile",
+      "violations": []
+    }
+  ],
+  "violations": 0
+}
